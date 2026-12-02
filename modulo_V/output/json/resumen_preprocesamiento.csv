@@ -1,0 +1,6 @@
+archivo,lineas,tokens,vocabulario,mediana_tokens_por_linea
+back_to_the_future_esp.txt,1307,7979,1784,6
+et_the_extraterrestrial_esp.txt,827,3671,1190,4
+jurassic_park_III_esp.txt,707,3923,1298,5
+stargate_esp.txt,743,3519,1203,4
+terminator_esp.txt,553,3629,1265,6

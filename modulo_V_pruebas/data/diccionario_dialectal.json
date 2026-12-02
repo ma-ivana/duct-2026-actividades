@@ -1,0 +1,987 @@
+
+{
+  "version": "1.0",
+  "idioma": "es",
+  "paises": {
+    "Argentina": {
+      "marcadores": [
+        {
+          "marcador": "che",
+          "categoria": "pragmatica",
+          "fenomeno": "vocativo",
+          "patrones": ["\\bche\\b"],
+          "peso": 2,
+          "ambiguedad": "compartido",
+          "observaciones": "Vocativo conversacional rioplatense."
+        },
+        {
+          "marcador": "vos",
+          "categoria": "gramatical",
+          "fenomeno": "pronombre personal",
+          "patrones": ["\\bvos\\b"],
+          "peso": 2,
+          "ambiguedad": "compartido",
+          "observaciones": "También aparece en Colombia y otras regiones."
+        },
+        {
+          "marcador": "voseo verbal",
+          "categoria": "morfologica",
+          "fenomeno": "conjugacion verbal",
+          "patrones": [
+            "\\b(tenés|querés|sabés|podés|podés|hacés|comés|bebés|corrés|perdés|entendés)\\b",
+            "\\b(hablás|mirás|cantás|estás|andás|jugás|pensás|trabajás|buscás|pasás)\\b",
+            "\\b(vivís|salís|venís|dormís|sentís|abrís|decidís)\\b"
+          ],
+          "peso": 2,
+          "ambiguedad": "compartido",
+          "observaciones": "Formas voseantes también presentes en Colombia y otras variedades."
+        },
+        {
+          "marcador": "sos",
+          "categoria": "gramatical",
+          "fenomeno": "verbo ser en voseo",
+          "patrones": ["\\bsos\\b"],
+          "peso": 2,
+          "ambiguedad": "compartido",
+          "observaciones": "Indicador de voseo, no exclusivo de Argentina."
+        },
+        {
+          "marcador": "imperativos voseantes",
+          "categoria": "morfologica",
+          "fenomeno": "imperativo afirmativo",
+          "patrones": [
+            "\\b(vení|mirá|hablá|andá|decí|poné|salí|volvé|comé|tomá|pasá|esperá|contá|buscá|pensá|quedate|fijate|sentate)\\b",
+            "\\b(decime|contame|mostrame|decime|decile|avisame|ayudame|escuchame)\\b"
+          ],
+          "peso": 2,
+          "ambiguedad": "compartido",
+          "observaciones": "Las formas imperativas pueden variar regionalmente."
+        },
+        {
+          "marcador": "che",
+          "categoria": "lexica",
+          "fenomeno": "interjeccion",
+          "patrones": ["\\bche\\b"],
+          "peso": 2,
+          "ambiguedad": "compartido",
+          "observaciones": "También se utiliza como vocativo."
+        },
+        {
+          "marcador": "laburo",
+          "categoria": "lexica",
+          "fenomeno": "sustantivo coloquial",
+          "patrones": ["\\blaburo(s)?\\b"],
+          "peso": 2,
+          "ambiguedad": "regional",
+          "observaciones": "Trabajo."
+        },
+        {
+          "marcador": "laburar",
+          "categoria": "lexica",
+          "fenomeno": "verbo coloquial",
+          "patrones": ["\\blabur(ar|o|ás|ás|amos|an|ando)\\b"],
+          "peso": 2,
+          "ambiguedad": "regional",
+          "observaciones": "Trabajar."
+        },
+        {
+          "marcador": "copado",
+          "categoria": "lexica",
+          "fenomeno": "adjetivo coloquial",
+          "patrones": ["\\bcopad[oa]s?\\b"],
+          "peso": 2,
+          "ambiguedad": "regional",
+          "observaciones": "Algo agradable o interesante."
+        },
+        {
+          "marcador": "pibe",
+          "categoria": "lexica",
+          "fenomeno": "sustantivo coloquial",
+          "patrones": ["\\bpib[ea]s?\\b"],
+          "peso": 2,
+          "ambiguedad": "regional",
+          "observaciones": "Joven o niño."
+        },
+        {
+          "marcador": "macanudo",
+          "categoria": "lexica",
+          "fenomeno": "adjetivo coloquial",
+          "patrones": ["\\bmacanud[oa]s?\\b"],
+          "peso": 2,
+          "ambiguedad": "regional",
+          "observaciones": "Bueno, agradable."
+        },
+        {
+          "marcador": "posta",
+          "categoria": "lexica",
+          "fenomeno": "adverbio o sustantivo coloquial",
+          "patrones": ["\\bposta\\b"],
+          "peso": 2,
+          "ambiguedad": "regional",
+          "observaciones": "Verdaderamente o en serio."
+        },
+        {
+          "marcador": "canchero",
+          "categoria": "lexica",
+          "fenomeno": "adjetivo coloquial",
+          "patrones": ["\\bcancher[oa]s?\\b"],
+          "peso": 1,
+          "ambiguedad": "compartido",
+          "observaciones": "Puede significar hábil, seguro o presumido."
+        },
+        {
+          "marcador": "morfar",
+          "categoria": "lexica",
+          "fenomeno": "verbo coloquial",
+          "patrones": ["\\bmorf(ar|o|ás|a|amos|an)\\b"],
+          "peso": 2,
+          "ambiguedad": "regional",
+          "observaciones": "Comer."
+        },
+        {
+          "marcador": "re",
+          "categoria": "morfologica",
+          "fenomeno": "prefijo intensificador",
+          "patrones": ["\\bre\\s+\\w+"],
+          "peso": 1,
+          "ambiguedad": "compartido",
+          "observaciones": "Analizar como intensificador, no contar todas las apariciones de re."
+        },
+        {
+          "marcador": "bondi",
+          "categoria": "lexica",
+          "fenomeno": "sustantivo coloquial",
+          "patrones": ["\\bbondi(s)?\\b"],
+          "peso": 2,
+          "ambiguedad": "regional",
+          "observaciones": "Autobús."
+        },
+        {
+          "marcador": "guita",
+          "categoria": "lexica",
+          "fenomeno": "sustantivo coloquial",
+          "patrones": ["\\bguita\\b"],
+          "peso": 2,
+          "ambiguedad": "regional",
+          "observaciones": "Dinero."
+        },
+        {
+          "marcador": "chamuyo",
+          "categoria": "lexica",
+          "fenomeno": "sustantivo coloquial",
+          "patrones": ["\\bchamuyo\\b"],
+          "peso": 2,
+          "ambiguedad": "regional",
+          "observaciones": "Discurso persuasivo o engañoso."
+        },
+        {
+          "marcador": "bardo",
+          "categoria": "lexica",
+          "fenomeno": "sustantivo coloquial",
+          "patrones": ["\\bbardo\\b"],
+          "peso": 2,
+          "ambiguedad": "regional",
+          "observaciones": "Problema, conflicto o desorden."
+        },
+        {
+          "marcador": "fiaca",
+          "categoria": "lexica",
+          "fenomeno": "sustantivo coloquial",
+          "patrones": ["\\bfiaca\\b"],
+          "peso": 2,
+          "ambiguedad": "regional",
+          "observaciones": "Pereza."
+        },
+        {
+          "marcador": "zarpado",
+          "categoria": "lexica",
+          "fenomeno": "adjetivo coloquial",
+          "patrones": ["\\bzarpad[oa]s?\\b"],
+          "peso": 2,
+          "ambiguedad": "regional",
+          "observaciones": "Puede expresar exceso, intensidad o admiración."
+        },
+        {
+          "marcador": "pichon",
+          "categoria": "lexica",
+          "fenomeno": "vocativo o sustantivo",
+          "patrones": ["\\bpich[oó]n(es)?\\b"],
+          "peso": 1,
+          "ambiguedad": "compartido",
+          "observaciones": "Depende del contexto."
+        },
+        {
+          "marcador": "chabon",
+          "categoria": "lexica",
+          "fenomeno": "sustantivo coloquial",
+          "patrones": ["\\bchab[oó]n(es)?\\b"],
+          "peso": 2,
+          "ambiguedad": "regional",
+          "observaciones": "Persona, hombre."
+        },
+        {
+          "marcador": "cheto",
+          "categoria": "lexica",
+          "fenomeno": "adjetivo coloquial",
+          "patrones": ["\\bchet[oa]s?\\b"],
+          "peso": 2,
+          "ambiguedad": "regional",
+          "observaciones": "Asociado a una posición socioeconómica o estilo."
+        },
+        {
+          "marcador": "gamba",
+          "categoria": "lexica",
+          "fenomeno": "sustantivo coloquial",
+          "patrones": ["\\bgamba(s)?\\b"],
+          "peso": 1,
+          "ambiguedad": "contextual",
+          "observaciones": "Puede referirse a dinero, piernas o ayuda."
+        },
+        {
+          "marcador": "guacho",
+          "categoria": "lexica",
+          "fenomeno": "vocativo coloquial",
+          "patrones": ["\\bguach[oa]s?\\b"],
+          "peso": 2,
+          "ambiguedad": "compartido",
+          "observaciones": "Puede tener distintos sentidos regionales."
+        },
+        {
+          "marcador": "trucho",
+          "categoria": "lexica",
+          "fenomeno": "adjetivo coloquial",
+          "patrones": ["\\btruch[oa]s?\\b"],
+          "peso": 1,
+          "ambiguedad": "compartido",
+          "observaciones": "Falso o de mala calidad."
+        },
+        {
+          "marcador": "ortiva",
+          "categoria": "lexica",
+          "fenomeno": "adjetivo coloquial",
+          "patrones": ["\\bortiva(s)?\\b"],
+          "peso": 2,
+          "ambiguedad": "regional",
+          "observaciones": "Persona antipática o poco colaborativa."
+        },
+        {
+          "marcador": "grasa",
+          "categoria": "lexica",
+          "fenomeno": "adjetivo coloquial",
+          "patrones": ["\\bgrasa\\b"],
+          "peso": 1,
+          "ambiguedad": "contextual",
+          "observaciones": "Puede ser un calificativo social o tener sentido literal."
+        },
+        {
+          "marcador": "corta",
+          "categoria": "pragmatica",
+          "fenomeno": "formula discursiva",
+          "patrones": ["\\bla\\s+corta\\b"],
+          "peso": 2,
+          "ambiguedad": "regional",
+          "observaciones": "Fórmula de cierre o síntesis."
+        },
+        {
+          "marcador": "viste",
+          "categoria": "pragmatica",
+          "fenomeno": "marcador discursivo",
+          "patrones": ["\\bviste\\b"],
+          "peso": 1,
+          "ambiguedad": "compartido",
+          "observaciones": "Contar solo cuando funciona como muletilla."
+        },
+        {
+          "marcador": "dale",
+          "categoria": "pragmatica",
+          "fenomeno": "aceptacion o exhortacion",
+          "patrones": ["\\bdale\\b"],
+          "peso": 1,
+          "ambiguedad": "compartido",
+          "observaciones": "Muy extendido en el español."
+        },
+        {
+          "marcador": "andá",
+          "categoria": "morfologica",
+          "fenomeno": "imperativo voseante",
+          "patrones": ["\\bandá\\b"],
+          "peso": 2,
+          "ambiguedad": "compartido",
+          "observaciones": "Forma voseante."
+        },
+        {
+          "marcador": "ni en pedo",
+          "categoria": "fraseologica",
+          "fenomeno": "expresion coloquial",
+          "patrones": ["\\bni\\s+en\\s+pedo\\b"],
+          "peso": 3,
+          "ambiguedad": "regional",
+          "observaciones": "Negación enfática."
+        },
+        {
+          "marcador": "de una",
+          "categoria": "fraseologica",
+          "fenomeno": "expresion coloquial",
+          "patrones": ["\\bde\\s+una\\b"],
+          "peso": 1,
+          "ambiguedad": "compartido",
+          "observaciones": "También frecuente en Colombia."
+        }
+      ]
+    },
+
+    "Colombia": {
+      "marcadores": [
+        {
+          "marcador": "parce",
+          "categoria": "lexica",
+          "fenomeno": "vocativo coloquial",
+          "patrones": ["\\bparce(s)?\\b"],
+          "peso": 3,
+          "ambiguedad": "regional",
+          "observaciones": "Vocativo informal."
+        },
+        {
+          "marcador": "parcero",
+          "categoria": "lexica",
+          "fenomeno": "sustantivo coloquial",
+          "patrones": ["\\bparcer[oa]s?\\b"],
+          "peso": 3,
+          "ambiguedad": "regional",
+          "observaciones": "Amigo o compañero."
+        },
+        {
+          "marcador": "bacano",
+          "categoria": "lexica",
+          "fenomeno": "adjetivo coloquial",
+          "patrones": ["\\bbacan[oa]s?\\b"],
+          "peso": 3,
+          "ambiguedad": "regional",
+          "observaciones": "Bueno, agradable o interesante."
+        },
+        {
+          "marcador": "chévere",
+          "categoria": "lexica",
+          "fenomeno": "adjetivo coloquial",
+          "patrones": ["\\bchévere(s)?\\b"],
+          "peso": 1,
+          "ambiguedad": "compartido",
+          "observaciones": "También se utiliza en otros países latinoamericanos."
+        },
+        {
+          "marcador": "vaina",
+          "categoria": "lexica",
+          "fenomeno": "sustantivo coloquial",
+          "patrones": ["\\bvaina(s)?\\b"],
+          "peso": 2,
+          "ambiguedad": "compartido",
+          "observaciones": "Objeto, situación o asunto."
+        },
+        {
+          "marcador": "paila",
+          "categoria": "lexica",
+          "fenomeno": "expresion coloquial",
+          "patrones": ["\\bpaila\\b"],
+          "peso": 2,
+          "ambiguedad": "regional",
+          "observaciones": "Puede indicar que algo salió mal."
+        },
+        {
+          "marcador": "tinto",
+          "categoria": "lexica",
+          "fenomeno": "sustantivo",
+          "patrones": ["\\btinto\\b"],
+          "peso": 1,
+          "ambiguedad": "contextual",
+          "observaciones": "Café negro en Colombia; distinguir de otros sentidos."
+        },
+        {
+          "marcador": "chicharrón",
+          "categoria": "lexica",
+          "fenomeno": "sustantivo",
+          "patrones": ["\\bchicharr[oó]n(es)?\\b"],
+          "peso": 1,
+          "ambiguedad": "compartido",
+          "observaciones": "También puede designar un problema."
+        },
+        {
+          "marcador": "guayabo",
+          "categoria": "lexica",
+          "fenomeno": "sustantivo coloquial",
+          "patrones": ["\\bguayabo(s)?\\b"],
+          "peso": 2,
+          "ambiguedad": "compartido",
+          "observaciones": "Resaca o tristeza, según contexto."
+        },
+        {
+          "marcador": "camellar",
+          "categoria": "lexica",
+          "fenomeno": "verbo coloquial",
+          "patrones": ["\\bcamell(ar|o|a|amos|an|ando)\\b"],
+          "peso": 2,
+          "ambiguedad": "regional",
+          "observaciones": "Trabajar."
+        },
+        {
+          "marcador": "camello",
+          "categoria": "lexica",
+          "fenomeno": "sustantivo coloquial",
+          "patrones": ["\\bcamello(s)?\\b"],
+          "peso": 2,
+          "ambiguedad": "contextual",
+          "observaciones": "Trabajo o empleo."
+        },
+        {
+          "marcador": "pola",
+          "categoria": "lexica",
+          "fenomeno": "sustantivo coloquial",
+          "patrones": ["\\bpola(s)?\\b"],
+          "peso": 2,
+          "ambiguedad": "regional",
+          "observaciones": "Cerveza."
+        },
+        {
+          "marcador": "chuspa",
+          "categoria": "lexica",
+          "fenomeno": "sustantivo regional",
+          "patrones": ["\\bchuspa(s)?\\b"],
+          "peso": 1,
+          "ambiguedad": "regional",
+          "observaciones": "Bolsa; distribución regional variable."
+        },
+        {
+          "marcador": "amañado",
+          "categoria": "lexica",
+          "fenomeno": "adjetivo coloquial",
+          "patrones": ["\\bamañad[oa]s?\\b"],
+          "peso": 2,
+          "ambiguedad": "regional",
+          "observaciones": "Estar cómodo o adaptado a un lugar."
+        },
+        {
+          "marcador": "berraco",
+          "categoria": "lexica",
+          "fenomeno": "adjetivo coloquial",
+          "patrones": ["\\bberrac[oa]s?\\b"],
+          "peso": 2,
+          "ambiguedad": "regional",
+          "observaciones": "Puede expresar admiración, dificultad o enojo."
+        },
+        {
+          "marcador": "chichipato",
+          "categoria": "lexica",
+          "fenomeno": "adjetivo coloquial",
+          "patrones": ["\\bchichipat[oa]s?\\b"],
+          "peso": 2,
+          "ambiguedad": "regional",
+          "observaciones": "Persona tacaña o cosa de poca calidad."
+        },
+        {
+          "marcador": "maluco",
+          "categoria": "lexica",
+          "fenomeno": "adjetivo coloquial",
+          "patrones": ["\\bmaluc[oa]s?\\b"],
+          "peso": 1,
+          "ambiguedad": "compartido",
+          "observaciones": "Malo, desagradable o incómodo."
+        },
+        {
+          "marcador": "mono",
+          "categoria": "lexica",
+          "fenomeno": "sustantivo o adjetivo",
+          "patrones": ["\\bmon[oa]s?\\b"],
+          "peso": 1,
+          "ambiguedad": "contextual",
+          "observaciones": "Puede referirse a una persona rubia; también tiene otros sentidos."
+        },
+        {
+          "marcador": "pelado",
+          "categoria": "lexica",
+          "fenomeno": "sustantivo coloquial",
+          "patrones": ["\\bpelad[oa]s?\\b"],
+          "peso": 1,
+          "ambiguedad": "compartido",
+          "observaciones": "Joven o niño, según contexto."
+        },
+        {
+          "marcador": "rumba",
+          "categoria": "lexica",
+          "fenomeno": "sustantivo coloquial",
+          "patrones": ["\\brumba(s)?\\b"],
+          "peso": 1,
+          "ambiguedad": "compartido",
+          "observaciones": "Fiesta o actividad nocturna."
+        },
+        {
+          "marcador": "socio",
+          "categoria": "pragmatica",
+          "fenomeno": "vocativo",
+          "patrones": ["\\bsocio\\b"],
+          "peso": 1,
+          "ambiguedad": "compartido",
+          "observaciones": "Puede funcionar como tratamiento informal."
+        },
+        {
+          "marcador": "tragado",
+          "categoria": "lexica",
+          "fenomeno": "adjetivo coloquial",
+          "patrones": ["\\btragad[oa]s?\\b"],
+          "peso": 2,
+          "ambiguedad": "regional",
+          "observaciones": "Enamorado."
+        },
+        {
+          "marcador": "parcerito",
+          "categoria": "lexica",
+          "fenomeno": "diminutivo coloquial",
+          "patrones": ["\\bparcerit[oa]s?\\b"],
+          "peso": 3,
+          "ambiguedad": "regional",
+          "observaciones": "Diminutivo de parcero."
+        },
+        {
+          "marcador": "chusco",
+          "categoria": "lexica",
+          "fenomeno": "adjetivo coloquial",
+          "patrones": ["\\bchusc[oa]s?\\b"],
+          "peso": 1,
+          "ambiguedad": "contextual",
+          "observaciones": "Su sentido varía regionalmente."
+        },
+        {
+          "marcador": "guambra",
+          "categoria": "lexica",
+          "fenomeno": "sustantivo regional",
+          "patrones": ["\\bguambra(s)?\\b"],
+          "peso": 0,
+          "ambiguedad": "geografica",
+          "observaciones": "Marcador principalmente ecuatoriano; no atribuir automáticamente a Colombia."
+        },
+        {
+          "marcador": "pueblo",
+          "categoria": "lexica",
+          "fenomeno": "sustantivo general",
+          "patrones": ["\\bpueblo(s)?\\b"],
+          "peso": 0,
+          "ambiguedad": "general",
+          "observaciones": "No es un marcador dialectal identificativo."
+        },
+        {
+          "marcador": "recoger",
+          "categoria": "lexica",
+          "fenomeno": "verbo general",
+          "patrones": ["\\brecog(er|o|e|emos|en)\\b"],
+          "peso": 0,
+          "ambiguedad": "general",
+          "observaciones": "No es un marcador dialectal por sí solo."
+        },
+        {
+          "marcador": "desparchado",
+          "categoria": "lexica",
+          "fenomeno": "adjetivo coloquial",
+          "patrones": ["\\bdesparchad[oa]s?\\b"],
+          "peso": 2,
+          "ambiguedad": "regional",
+          "observaciones": "Sin plan o actividad, aburrido."
+        },
+        {
+          "marcador": "chimba",
+          "categoria": "lexica",
+          "fenomeno": "sustantivo o adjetivo coloquial",
+          "patrones": ["\\bchimba\\b"],
+          "peso": 3,
+          "ambiguedad": "regional",
+          "observaciones": "Puede expresar algo excelente o funcionar como vulgarismo."
+        },
+        {
+          "marcador": "usted",
+          "categoria": "gramatical",
+          "fenomeno": "pronombre personal",
+          "patrones": ["\\busted(es)?\\b"],
+          "peso": 1,
+          "ambiguedad": "compartido",
+          "observaciones": "El uso entre personas cercanas requiere contexto conversacional."
+        },
+        {
+          "marcador": "pues final",
+          "categoria": "pragmatica",
+          "fenomeno": "marcador discursivo",
+          "patrones": ["\\bpues[.!?,…]*$"],
+          "peso": 2,
+          "ambiguedad": "compartido",
+          "observaciones": "Su posición final puede aportar información dialectal."
+        },
+        {
+          "marcador": "qué pena",
+          "categoria": "fraseologica",
+          "fenomeno": "formula de cortesia",
+          "patrones": ["\\bqué\\s+pena\\b"],
+          "peso": 2,
+          "ambiguedad": "compartido",
+          "observaciones": "Disculpa, permiso o expresión de cortesía."
+        },
+        {
+          "marcador": "a la orden",
+          "categoria": "fraseologica",
+          "fenomeno": "formula de cortesia",
+          "patrones": ["\\ba\\s+la\\s+orden\\b"],
+          "peso": 3,
+          "ambiguedad": "regional",
+          "observaciones": "Fórmula de disponibilidad y servicio."
+        },
+        {
+          "marcador": "hágale",
+          "categoria": "pragmatica",
+          "fenomeno": "imperativo coloquial",
+          "patrones": ["\\bhágale\\b"],
+          "peso": 2,
+          "ambiguedad": "regional",
+          "observaciones": "Invitación a actuar o continuar."
+        },
+        {
+          "marcador": "voseo colombiano",
+          "categoria": "morfologica",
+          "fenomeno": "conjugacion verbal",
+          "patrones": [
+            "\\b(tenés|querés|sabés|podés|sos|hablás|mirás|venís|vivís)\\b"
+          ],
+          "peso": 1,
+          "ambiguedad": "compartido",
+          "observaciones": "Presente en regiones como Antioquia y Valle del Cauca."
+        }
+      ]
+    },
+
+    "México": {
+      "marcadores": [
+        {
+          "marcador": "chamba",
+          "categoria": "lexica",
+          "fenomeno": "sustantivo coloquial",
+          "patrones": ["\\bchamba(s)?\\b"],
+          "peso": 3,
+          "ambiguedad": "regional",
+          "observaciones": "Trabajo."
+        },
+        {
+          "marcador": "chavo",
+          "categoria": "lexica",
+          "fenomeno": "sustantivo coloquial",
+          "patrones": ["\\bchav[oa]s?\\b"],
+          "peso": 2,
+          "ambiguedad": "regional",
+          "observaciones": "Joven."
+        },
+        {
+          "marcador": "chamaco",
+          "categoria": "lexica",
+          "fenomeno": "sustantivo coloquial",
+          "patrones": ["\\bchamac[oa]s?\\b"],
+          "peso": 2,
+          "ambiguedad": "regional",
+          "observaciones": "Niño o joven."
+        },
+        {
+          "marcador": "chingón",
+          "categoria": "lexica",
+          "fenomeno": "adjetivo coloquial",
+          "patrones": ["\\bching[oó]n[ae]s?\\b"],
+          "peso": 3,
+          "ambiguedad": "regional",
+          "observaciones": "Excelente, hábil o impresionante."
+        },
+        {
+          "marcador": "naco",
+          "categoria": "lexica",
+          "fenomeno": "adjetivo coloquial",
+          "patrones": ["\\bnac[oa]s?\\b"],
+          "peso": 2,
+          "ambiguedad": "regional",
+          "observaciones": "Calificativo social despectivo."
+        },
+        {
+          "marcador": "güey",
+          "categoria": "lexica",
+          "fenomeno": "vocativo coloquial",
+          "patrones": ["\\b(güey|wey|buey)\\b"],
+          "peso": 3,
+          "ambiguedad": "regional",
+          "observaciones": "Vocativo informal; buey requiere desambiguación."
+        },
+        {
+          "marcador": "compa",
+          "categoria": "pragmatica",
+          "fenomeno": "vocativo coloquial",
+          "patrones": ["\\bcompa(s)?\\b"],
+          "peso": 1,
+          "ambiguedad": "compartido",
+          "observaciones": "Amigo o compañero."
+        },
+        {
+          "marcador": "morro",
+          "categoria": "lexica",
+          "fenomeno": "sustantivo coloquial",
+          "patrones": ["\\bmorr[oa]s?\\b"],
+          "peso": 2,
+          "ambiguedad": "regional",
+          "observaciones": "Joven o niño."
+        },
+        {
+          "marcador": "chido",
+          "categoria": "lexica",
+          "fenomeno": "adjetivo coloquial",
+          "patrones": ["\\bchid[oa]s?\\b"],
+          "peso": 3,
+          "ambiguedad": "regional",
+          "observaciones": "Bueno o agradable."
+        },
+        {
+          "marcador": "vato",
+          "categoria": "lexica",
+          "fenomeno": "sustantivo coloquial",
+          "patrones": ["\\bvat[oa]s?\\b"],
+          "peso": 3,
+          "ambiguedad": "regional",
+          "observaciones": "Hombre o persona."
+        },
+        {
+          "marcador": "chale",
+          "categoria": "pragmatica",
+          "fenomeno": "interjeccion",
+          "patrones": ["\\bchale\\b"],
+          "peso": 3,
+          "ambiguedad": "regional",
+          "observaciones": "Expresa sorpresa, decepción o desacuerdo."
+        },
+        {
+          "marcador": "lonche",
+          "categoria": "lexica",
+          "fenomeno": "sustantivo coloquial",
+          "patrones": ["\\blonche(s)?\\b"],
+          "peso": 2,
+          "ambiguedad": "regional",
+          "observaciones": "Comida o almuerzo; distribución regional variable."
+        },
+        {
+          "marcador": "camión",
+          "categoria": "lexica",
+          "fenomeno": "sustantivo",
+          "patrones": ["\\bcami[oó]n(es)?\\b"],
+          "peso": 1,
+          "ambiguedad": "contextual",
+          "observaciones": "Puede referirse al autobús en México."
+        },
+        {
+          "marcador": "troca",
+          "categoria": "lexica",
+          "fenomeno": "sustantivo coloquial",
+          "patrones": ["\\btroca(s)?\\b"],
+          "peso": 3,
+          "ambiguedad": "regional",
+          "observaciones": "Camioneta o vehículo tipo pickup."
+        },
+        {
+          "marcador": "chilaquiles",
+          "categoria": "lexica",
+          "fenomeno": "gastronomia",
+          "patrones": ["\\bchilaquiles\\b"],
+          "peso": 1,
+          "ambiguedad": "contextual",
+          "observaciones": "Referencia gastronómica, no necesariamente habla coloquial."
+        },
+        {
+          "marcador": "chesco",
+          "categoria": "lexica",
+          "fenomeno": "sustantivo coloquial",
+          "patrones": ["\\bchesco(s)?\\b"],
+          "peso": 2,
+          "ambiguedad": "regional",
+          "observaciones": "Refresco, especialmente en algunas regiones."
+        },
+        {
+          "marcador": "popote",
+          "categoria": "lexica",
+          "fenomeno": "sustantivo",
+          "patrones": ["\\bpopote(s)?\\b"],
+          "peso": 2,
+          "ambiguedad": "regional",
+          "observaciones": "Pajita o sorbete."
+        },
+        {
+          "marcador": "fresa",
+          "categoria": "lexica",
+          "fenomeno": "adjetivo coloquial",
+          "patrones": ["\\bfresa(s)?\\b"],
+          "peso": 1,
+          "ambiguedad": "contextual",
+          "observaciones": "Puede describir un estilo social o significar la fruta."
+        },
+        {
+          "marcador": "qué padre",
+          "categoria": "fraseologica",
+          "fenomeno": "expresion de aprobacion",
+          "patrones": ["\\bqué\\s+padre\\b"],
+          "peso": 3,
+          "ambiguedad": "regional",
+          "observaciones": "Expresa agrado o admiración."
+        },
+        {
+          "marcador": "qué onda",
+          "categoria": "fraseologica",
+          "fenomeno": "saludo o pregunta coloquial",
+          "patrones": ["\\bqué\\s+onda\\b"],
+          "peso": 3,
+          "ambiguedad": "regional",
+          "observaciones": "Saludo o pregunta por una situación."
+        },
+        {
+          "marcador": "a poco",
+          "categoria": "pragmatica",
+          "fenomeno": "expresion de sorpresa",
+          "patrones": ["\\ba\\s+poco\\b"],
+          "peso": 2,
+          "ambiguedad": "regional",
+          "observaciones": "Puede funcionar como pregunta de incredulidad."
+        },
+        {
+          "marcador": "aguas",
+          "categoria": "pragmatica",
+          "fenomeno": "interjeccion de advertencia",
+          "patrones": ["\\baguas\\b"],
+          "peso": 3,
+          "ambiguedad": "regional",
+          "observaciones": "Advertencia equivalente a cuidado."
+        },
+        {
+          "marcador": "neta",
+          "categoria": "pragmatica",
+          "fenomeno": "marcador de veracidad",
+          "patrones": ["\\bneta\\b"],
+          "peso": 3,
+          "ambiguedad": "regional",
+          "observaciones": "En serio o verdad."
+        },
+        {
+          "marcador": "chambear",
+          "categoria": "lexica",
+          "fenomeno": "verbo coloquial",
+          "patrones": ["\\bchambe(ar|o|as|a|amos|an|ando)\\b"],
+          "peso": 3,
+          "ambiguedad": "regional",
+          "observaciones": "Trabajar."
+        },
+        {
+          "marcador": "gacho",
+          "categoria": "lexica",
+          "fenomeno": "adjetivo coloquial",
+          "patrones": ["\\bgach[oa]s?\\b"],
+          "peso": 2,
+          "ambiguedad": "regional",
+          "observaciones": "Malo, desagradable o injusto."
+        },
+        {
+          "marcador": "desmadre",
+          "categoria": "lexica",
+          "fenomeno": "sustantivo coloquial",
+          "patrones": ["\\bdesmadre(s)?\\b"],
+          "peso": 2,
+          "ambiguedad": "compartido",
+          "observaciones": "Desorden o situación caótica."
+        },
+        {
+          "marcador": "padrísimo",
+          "categoria": "lexica",
+          "fenomeno": "adjetivo intensificador",
+          "patrones": ["\\bpadr[ií]sim[oa]s?\\b"],
+          "peso": 3,
+          "ambiguedad": "regional",
+          "observaciones": "Muy bueno o excelente."
+        },
+        {
+          "marcador": "malacopa",
+          "categoria": "lexica",
+          "fenomeno": "adjetivo coloquial",
+          "patrones": ["\\bmalacopa(s)?\\b"],
+          "peso": 2,
+          "ambiguedad": "regional",
+          "observaciones": "Persona que se comporta mal al beber."
+        },
+        {
+          "marcador": "ahorita",
+          "categoria": "morfologica",
+          "fenomeno": "diminutivo lexicalizado",
+          "patrones": ["\\bahorita\\b"],
+          "peso": 3,
+          "ambiguedad": "compartido",
+          "observaciones": "Muy frecuente en México; su referencia temporal varía."
+        },
+        {
+          "marcador": "órale",
+          "categoria": "pragmatica",
+          "fenomeno": "interjeccion",
+          "patrones": ["\\bórale\\b"],
+          "peso": 3,
+          "ambiguedad": "regional",
+          "observaciones": "Sorpresa, aprobación o exhortación."
+        },
+        {
+          "marcador": "ándale",
+          "categoria": "pragmatica",
+          "fenomeno": "interjeccion",
+          "patrones": ["\\bándale\\b"],
+          "peso": 3,
+          "ambiguedad": "regional",
+          "observaciones": "Aprobación, exhortación o sorpresa."
+        },
+        {
+          "marcador": "no manches",
+          "categoria": "fraseologica",
+          "fenomeno": "expresion de sorpresa",
+          "patrones": ["\\bno\\s+manches\\b"],
+          "peso": 3,
+          "ambiguedad": "regional",
+          "observaciones": "Expresa incredulidad o sorpresa."
+        },
+        {
+          "marcador": "mande",
+          "categoria": "pragmatica",
+          "fenomeno": "formula de respuesta",
+          "patrones": ["\\bmande\\b"],
+          "peso": 2,
+          "ambiguedad": "compartido",
+          "observaciones": "Respuesta para pedir repetición o atención."
+        },
+        {
+          "marcador": "tantito",
+          "categoria": "morfologica",
+          "fenomeno": "diminutivo lexicalizado",
+          "patrones": ["\\btantito(s)?\\b"],
+          "peso": 3,
+          "ambiguedad": "compartido",
+          "observaciones": "Cantidad pequeña o breve intervalo."
+        },
+        {
+          "marcador": "diminutivos",
+          "categoria": "morfologica",
+          "fenomeno": "sufijacion apreciativa",
+          "patrones": [
+            "\\b\\w+(ito|ita|itos|itas)\\b",
+            "\\b\\w+(ecito|ecita|cita|cito|citos|citas)\\b"
+          ],
+          "peso": 1,
+          "ambiguedad": "general",
+          "observaciones": "Rasgo extendido en el español. No atribuir México sin otros indicadores."
+        },
+        {
+          "marcador": "ustedes",
+          "categoria": "gramatical",
+          "fenomeno": "pronombre personal plural",
+          "patrones": ["\\bustedes\\b"],
+          "peso": 0,
+          "ambiguedad": "general",
+          "observaciones": "Su presencia no identifica México; analizar frecuencias y ausencia de vosotros a nivel de corpus."
+        }
+      ]
+    }
+  }
+}

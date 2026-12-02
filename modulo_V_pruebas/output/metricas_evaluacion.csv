@@ -1,0 +1,5 @@
+﻿variedad,precision,recall,f1_score,soporte
+MX,0.663,0.1961,0.3027,311
+AR,0.6494,0.8475,0.7353,59
+CO,0.451,0.2323,0.3067,99
+NEUTRO,0.0,0.0,0.0,0
