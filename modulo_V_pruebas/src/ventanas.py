@@ -6,6 +6,7 @@ unidad de análisis de todo el proyecto (léxico, LLM y métricas).
 
 Lee  : output/json/<pelicula>.json   (salida del Paso 1)
 Escribe: output/ventanas.json         (todas las películas)
+         data/subtitulos.json          (mismo contenido; es la entrada de main.py)
          output/ventanas_resumen.csv
 
 Uso:
@@ -23,6 +24,7 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parents[1]
 DIR_JSON = RAIZ / "output" / "json"
 DIR_OUT = RAIZ / "output"
+DIR_DATA = RAIZ / "data"
 
 TAM_DEFECTO = 10
 SOLAPE_DEFECTO = 0
@@ -65,7 +67,8 @@ def crear_ventanas(subs: list[str], tam: int = TAM_DEFECTO, solape: int = SOLAPE
 
 
 def procesar(dir_json: Path = DIR_JSON, dir_out: Path = DIR_OUT,
-             tam: int = TAM_DEFECTO, solape: int = SOLAPE_DEFECTO) -> list[dict]:
+             tam: int = TAM_DEFECTO, solape: int = SOLAPE_DEFECTO,
+             dir_data: Path = DIR_DATA) -> list[dict]:
     archivos = sorted(p for p in dir_json.glob("*.json"))
     if not archivos:
         print(f"No encontré JSON en {dir_json}. ¿Corriste el Paso 1?")
@@ -84,9 +87,11 @@ def procesar(dir_json: Path = DIR_JSON, dir_out: Path = DIR_OUT,
             "tokens_max": max(tokens),
         })
 
+    contenido = json.dumps(todas, ensure_ascii=False, indent=2)
     dir_out.mkdir(parents=True, exist_ok=True)
-    (dir_out / "ventanas.json").write_text(
-        json.dumps(todas, ensure_ascii=False, indent=2), encoding="utf-8")
+    dir_data.mkdir(parents=True, exist_ok=True)
+    (dir_out / "ventanas.json").write_text(contenido, encoding="utf-8")
+    (dir_data / "subtitulos.json").write_text(contenido, encoding="utf-8")
     with (dir_out / "ventanas_resumen.csv").open("w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=filas[0].keys())
         w.writeheader()
