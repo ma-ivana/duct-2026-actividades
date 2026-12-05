@@ -26,8 +26,9 @@ DIR_JSON = RAIZ / "output" / "json"
 
 ENCODINGS = ("utf-8-sig", "utf-8", "cp1252", "latin-1")
 
+# Acepta "00:01:02,000 --> 00:01:04,500" (SRT) y "00:00:03 - 00:00:05" (exportaciones tipo NoteGPT)
 RE_TIEMPO = re.compile(
-    r"\d{1,2}:\d{2}:\d{2}[,.]\d{1,3}\s*-->\s*\d{1,2}:\d{2}:\d{2}[,.]\d{1,3}"
+    r"\d{1,2}:\d{2}:\d{2}(?:[,.]\d{1,3})?\s*(?:-->|-)\s*\d{1,2}:\d{2}:\d{2}(?:[,.]\d{1,3})?"
 )
 RE_HTML = re.compile(r"<[^>]+>")                 # <i>, </i>, <font ...>
 RE_ASS = re.compile(r"\{[^}]*\}")                # {\an8}

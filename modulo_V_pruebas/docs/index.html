@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Marcadores dialectales en subtítulos · Módulo V</title>
+<style>
+:root{--bg:#eafaf6;--card:#fff;--ink:#0c3b3a;--mut:#4d7f7c;--a:#14b8a6;--a2:#7fe9d3;--a3:#0b7f78;--line:#cdeee8}
+@media(prefers-color-scheme:dark){:root{--bg:#07201f;--card:#0d2f2e;--ink:#dff8f3;--mut:#8cc7c0;--line:#1a4a47}}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+header{padding:28px 20px 56px;background:linear-gradient(135deg,#0b7f78,#14b8a6 55%,#7fe9d3);color:#fff}
+header h1{margin:0 0 4px;font-size:clamp(20px,4vw,30px)}header p{margin:0;opacity:.92}
+main{max-width:1000px;margin:-36px auto 40px;padding:0 14px}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+nav button{border:0;padding:9px 16px;border-radius:999px;background:var(--card);color:var(--a3);font-weight:600;cursor:pointer;box-shadow:0 2px 8px #0b7f7822}
+nav button.on{background:var(--a3);color:#fff}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin-bottom:14px;box-shadow:0 4px 18px #0b7f7814}
+h2{margin:0 0 6px;font-size:18px;color:var(--a3)}.mut{color:var(--mut);font-size:13px}
+.row{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:10px 0}
+button.b{border:0;border-radius:10px;padding:8px 14px;background:var(--a);color:#04302d;font-weight:700;cursor:pointer}
+button.b.s{background:var(--a2)}
+input[type=file]{font-size:13px}input[type=number]{width:64px;padding:5px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+textarea{width:100%;height:150px;border-radius:10px;border:1px solid var(--line);padding:8px;background:var(--bg);color:var(--ink);font:12px/1.4 ui-monospace,monospace}
+.g3{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+table{width:100%;border-collapse:collapse;font-size:13px}th,td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:right}
+th:first-child,td:first-child{text-align:left}th{color:var(--a3)}
+svg{width:100%;height:auto}.t{font-size:11px;fill:var(--mut)}.v{font-size:12px;font-weight:700}
+.leg span{display:inline-flex;align-items:center;gap:5px;margin-right:12px;font-size:12px}.leg i{width:11px;height:11px;border-radius:3px;display:inline-block}
+.kpi{display:flex;gap:10px;flex-wrap:wrap}.kpi div{flex:1;min-width:120px;background:var(--bg);border-radius:12px;padding:10px;text-align:center}.kpi b{display:block;font-size:22px;color:var(--a3)}
+mark{background:var(--a2);color:#04302d;border-radius:4px;padding:0 3px}
+section{display:none}section.on{display:block}
+</style>
+</head>
+<body>
+<header><h1>Marcadores dialectales en subtítulos</h1><p>Módulo V · México · Argentina · Colombia · todo se calcula en tu navegador</p></header>
+<main>
+<nav>
+ <button data-t="t4" class="on">Resultados del proyecto</button>
+ <button data-t="t1">1 · Datos y ventanas</button>
+ <button data-t="t2">2 · Léxico</button>
+ <button data-t="t3">3 · Evaluación</button>
+</nav>
+
+<section id="t1">
+ <div class="card"><h2>Cargar subtítulos</h2>
+  <p class="mut">Subí tus .srt / .txt (mismo preprocesamiento que <code>preprocesar.py</code>) o los .json ya limpios (lista de strings).</p>
+  <div class="row"><input id="f1" type="file" multiple accept=".srt,.txt,.json"><button class="b s" id="ej">Cargar ejemplo</button></div>
+  <table id="st"></table></div>
+ <div class="card"><h2>Ventanas</h2>
+  <div class="row">Subtítulos por ventana <input id="tam" type="number" min="1" max="40" value="10"> Solape <input id="sol" type="number" min="0" value="0">
+  <button class="b" id="dl1">Descargar ventanas.json</button></div>
+  <div class="kpi" id="k1"></div><div id="h1"></div></div>
+</section>
+
+<section id="t2">
+ <div class="card"><h2>Léxico por país</h2>
+  <p class="mut">Una línea por marcador: <code>término ; peso</code> (1 débil · 3 fuerte). Frases permitidas, <code>*</code> al final = prefijo. Editá libremente y volvé a clasificar.</p>
+  <div class="g3"><div><b>🇲🇽 MX</b><textarea id="lMX"></textarea></div><div><b>🇦🇷 AR</b><textarea id="lAR"></textarea></div><div><b>🇨🇴 CO</b><textarea id="lCO"></textarea></div></div>
+  <div class="row">Umbral mínimo <input id="um" type="number" value="2" min="1"> Margen sobre el 2.º <input id="ma" type="number" value="1" min="0">
+  <button class="b" id="cl">Clasificar ventanas</button></div>
+  <p class="mut">Si ningún país llega al umbral, o la diferencia con el segundo es menor al margen, la ventana queda como NEUTRO.</p></div>
+ <div id="r2"></div>
+</section>
+
+<section id="t3">
+ <div class="card"><h2>Evaluación contra gold standard</h2>
+  <p class="mut">Gold: JSON <code>[{"id","texto","etiqueta"}]</code> con etiquetas MX/AR/CO/NEUTRO. Predicciones del LLM (opcional): <code>[{"id","variante"}]</code>. Sin predicciones se evalúa el léxico.</p>
+  <div class="row">Gold <input id="fg" type="file" accept=".json"> LLM <input id="fp" type="file" accept=".json"></div>
+  <div class="row"><button class="b s" id="demo">Usar demo (ejemplos inventados)</button><button class="b" id="ev">Evaluar</button></div></div>
+ <div id="r3"></div>
+</section>
+<section id="t4" class="on">
+ <div class="card"><h2>Resultados del pipeline (Python)</h2>
+  <p class="mut">Datos de tu última corrida de <code>main.py</code> y <code>evaluar_modelo.py</code>. Para actualizarlos, subí tus CSV de <code>output/</code>: <code>resumen_por_pelicula</code>, <code>metricas_evaluacion</code>, <code>matriz_confusion</code> y <code>frecuencias_marcadores</code>.</p>
+  <div class="row"><input id="f4" type="file" multiple accept=".csv"></div><div class="kpi" id="k4"></div></div>
+ <div class="card"><h2>Ventanas por variedad detectada</h2><div id="c4a"></div></div>
+ <div class="card"><h2>Precisión, recall y F1 por clase</h2><div id="c4b"></div>
+  <p class="mut">⚠ <code>pais_real</code> es el país de la película, así que todas sus ventanas cuentan como MX, AR o CO y NEUTRO queda con soporte 0. Los resultados miden "detectar el origen de la película", no "la ventana tiene marcas". Para métricas por ventana hace falta anotar a mano una muestra con NEUTRO incluido.</p></div>
+ <div class="card"><h2>Matriz de confusión</h2><div id="c4c"></div></div>
+ <div class="card"><h2>Marcadores más frecuentes</h2><div id="c4d"></div></div>
+</section>
+</main>
+<script>
+const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const K=['MX','AR','CO','NEUTRO'],C={MX:'#14b8a6',AR:'#38bdf8',CO:'#f4b740',NEUTRO:'#9db8b5'};
+let films={},wins=[],gold=null,pred=null;
+/* ---- preprocesamiento (port de src/preprocesar.py) ---- */
+const TIEMPO=/\d{1,2}:\d{2}:\d{2}(?:[,.]\d{1,3})?\s*(?:-->|-)\s*\d{1,2}:\d{2}:\d{2}(?:[,.]\d{1,3})?/;
+const limpiar=l=>l.replace(/<[^>]+>/g,' ').replace(/\{[^}]*\}/g,' ').replace(/\[[^\]]*\]|\([^)]*\)/g,' ')
+ .replace(/^\s*[A-ZÁÉÍÓÚÑÜ][A-ZÁÉÍÓÚÑÜ .'-]{1,20}:\s*/,'').toLowerCase().replace(/[^\p{L}\p{N}\s]|_/gu,' ').replace(/\s+/g,' ').trim();
+function aSubs(t){t=t.replace(/\r\n?/g,'\n');let bl;
+ if(TIEMPO.test(t))bl=t.split(/\n\s*\n/).map(b=>{let L=b.split('\n').filter(x=>x.trim());if(L.length&&/^\d+$/.test(L[0].trim()))L.shift();return L.filter(x=>!TIEMPO.test(x))});
+ else bl=t.split('\n').filter(x=>x.trim()).map(x=>[x]);
+ return bl.map(L=>L.map(limpiar).join(' ').replace(/\s+/g,' ').trim()).filter(Boolean)}
+const nt=s=>s.split(/\s+/).filter(Boolean).length;
+/* ---- ventanas (port de src/ventanas.py) ---- */
+function ventanas(subs,tam,sol){const paso=tam-sol,R=[];let i=0;while(i<subs.length){const f=Math.min(i+tam,subs.length);R.push([i,f]);if(f==subs.length)break;i+=paso}
+ if(R.length>1&&R[R.length-1][1]-R[R.length-1][0]<tam/2){const r=R.pop();R[R.length-1][1]=r[1]}
+ return R.map(([d,h])=>({desde:d,hasta:h,n_subtitulos:h-d,n_tokens:subs.slice(d,h).reduce((a,s)=>a+nt(s),0),texto:subs.slice(d,h).join('\n')}))}
+/* ---- gráficos SVG ---- */
+function bars(el,labels,series,o={}){const W=640,H=250,m={l:42,b:48,t:12,r:8},pw=W-m.l-m.r,ph=H-m.t-m.b,fmt=o.fmt||(v=>Number.isInteger(v)?v:v.toFixed(2));
+ const mx=o.max||Math.max(1,...series.flatMap(s=>s.v)),g=pw/labels.length,bw=Math.min(38,g*.8/series.length);
+ let s=series.length>1?'<div class="leg">'+series.map(x=>`<span><i style="background:${x.c}"></i>${x.n}</span>`).join('')+'</div>':'';
+ s+=`<svg viewBox="0 0 ${W} ${H}">`;
+ for(let i=0;i<=4;i++){const y=m.t+ph*(1-i/4);s+=`<line x1="${m.l}" x2="${W-m.r}" y1="${y}" y2="${y}" stroke="var(--line)"/><text x="${m.l-6}" y="${y+4}" text-anchor="end" class="t">${fmt(mx*i/4)}</text>`}
+ labels.forEach((l,i)=>{const x0=m.l+g*i+(g-bw*series.length)/2,cx=m.l+g*i+g/2;
+  series.forEach((se,j)=>{const v=se.v[i],h=ph*v/mx,c=Array.isArray(se.c)?se.c[i]:se.c;s+=`<rect x="${x0+bw*j}" y="${m.t+ph-h}" width="${bw-2}" height="${h}" rx="3" fill="${c}"><title>${esc(l)}: ${fmt(v)}</title></rect>`});
+  s+=`<text x="${cx}" y="${H-m.b+15}" text-anchor="${labels.length>7?'end':'middle'}" class="t" transform="rotate(${labels.length>7?-30:0} ${cx} ${H-m.b+15})">${esc(l)}</text>`});
+ el.innerHTML=s+'</svg>'}
+function stack(el,rows){const W=640,rh=34,H=rows.length*rh+10,x0=150,pw=W-x0-10;
+ let s='<div class="leg">'+K.map(k=>`<span><i style="background:${C[k]}"></i>${k}</span>`).join('')+`</div><svg viewBox="0 0 ${W} ${H}">`;
+ rows.forEach((r,i)=>{const tot=K.reduce((a,k)=>a+r.v[k],0)||1;let x=x0;s+=`<text x="${x0-8}" y="${i*rh+22}" text-anchor="end" class="t">${esc(r.l.slice(0,24))}</text>`;
+  K.forEach(k=>{const w=pw*r.v[k]/tot;if(w>0){s+=`<rect x="${x}" y="${i*rh+6}" width="${w}" height="24" fill="${C[k]}"><title>${k}: ${r.v[k]} (${(100*r.v[k]/tot).toFixed(1)}%)</title></rect>`;if(w>34)s+=`<text x="${x+w/2}" y="${i*rh+22}" text-anchor="middle" class="v" fill="#04302d">${Math.round(100*r.v[k]/tot)}%</text>`}x+=w})});
+ el.innerHTML=s+'</svg>'}
+function heat(el,M){const c=70,x0=90,y0=36,W=x0+c*4+10,H=y0+c*4+24;let s=`<svg viewBox="0 0 ${W} ${H}" style="max-width:420px"><text x="${x0+c*2}" y="12" text-anchor="middle" class="t">predicho</text>`;
+ K.forEach((k,i)=>{s+=`<text x="${x0+c*i+c/2}" y="${y0-8}" text-anchor="middle" class="t">${k}</text><text x="${x0-8}" y="${y0+c*i+c/2+4}" text-anchor="end" class="t">real ${k}</text>`;
+  const rs=M[i].reduce((a,b)=>a+b,0)||1;K.forEach((_,j)=>{s+=`<rect x="${x0+c*j}" y="${y0+c*i}" width="${c-3}" height="${c-3}" rx="8" fill="#14b8a6" fill-opacity="${.08+.85*M[i][j]/rs}"/><text x="${x0+c*j+c/2}" y="${y0+c*i+c/2+4}" text-anchor="middle" class="v" fill="var(--ink)">${M[i][j]}</text>`})});
+ el.innerHTML=s+'</svg>'}
+/* ---- Paso 1 ---- */
+async function leer(f){const b=await f.arrayBuffer();let t;try{t=new TextDecoder('utf-8',{fatal:true}).decode(b)}catch{t=new TextDecoder('windows-1252').decode(b)}return t.replace(/^\uFEFF/,'')}
+const mediana=a=>{if(!a.length)return 0;a=[...a].sort((x,y)=>x-y);const m=a.length>>1;return a.length%2?a[m]:(a[m-1]+a[m])/2};
+async function cargar(files){for(const f of files){const t=await leer(f),n=f.name.replace(/\.\w+$/,'');
+  try{films[n]=/\.json$/i.test(f.name)?JSON.parse(t).map(String):aSubs(t)}catch(e){alert('No pude leer '+f.name)}}recalc()}
+function recalc(){const tam=Math.max(1,+$('#tam').value||10),sol=Math.min(tam-1,Math.max(0,+$('#sol').value||0));wins=[];
+ let h='<tr><th>Película</th><th>Subtítulos</th><th>Palabras</th><th>Vocabulario</th><th>Mediana/subt.</th><th>Ventanas</th></tr>';
+ for(const[n,subs]of Object.entries(films)){const tk=subs.flatMap(s=>s.split(/\s+/)),vs=ventanas(subs,tam,sol);vs.forEach((v,i)=>wins.push({id:`${n}_${String(i).padStart(4,'0')}`,pelicula:n,...v}));
+  h+=`<tr><td>${esc(n)}</td><td>${subs.length}</td><td>${tk.length}</td><td>${new Set(tk).size}</td><td>${mediana(subs.map(nt))}</td><td>${vs.length}</td></tr>`}
+ $('#st').innerHTML=wins.length?h:'';
+ const tk=wins.map(w=>w.n_tokens),bins=Array(Math.max(1,Math.ceil((Math.max(0,...tk)+1)/10))).fill(0);tk.forEach(x=>bins[Math.floor(x/10)]++);
+ $('#k1').innerHTML=wins.length?`<div><b>${wins.length}</b>ventanas</div><div><b>${mediana(tk)}</b>palabras (mediana)</div><div><b>${Math.min(...tk)}–${Math.max(...tk)}</b>rango</div>`:'<span class="mut">Cargá archivos para ver las ventanas.</span>';
+ if(wins.length)bars($('#h1'),bins.map((_,i)=>`${i*10}-${i*10+9}`),[{n:'ventanas',c:'#14b8a6',v:bins}]);else $('#h1').innerHTML=''}
+const EJ=`1
+00:01:31,486 --> 00:01:33,523
+<i>En octubre es tiempo inventario...</i>
+
+2
+00:01:33,610 --> 00:01:37,190
+<i>...y Statler Toyota está haciendo
+el mejor negocio del año...</i>
+
+3
+00:01:37,277 --> 00:01:39,398
+<i>...en todos los modelos Toyota
+de 1985...</i>
+
+4
+00:01:39,485 --> 00:01:41,227
+<i>...no va a encontrar un auto mejor...</i>
+
+5
+00:01:50,776 --> 00:01:53,609
+<i>El senado espera votar
+sobre esto hoy.</i>
+
+6
+00:01:53,692 --> 00:01:58,017
+<i>En otras noticias, voceros del Centro
+de Investigación Nuclear del Pacífico...</i>`;
+/* ---- Paso 2: léxico ---- */
+const LEX={
+MX:`güey;3\nwey;3\nórale;3\nándale;3\nchamba;3\nchido;3\nchida;3\nahorita;2\nneta;2\nplaticar;2\nno manches;3\nqué onda;2\nqué padre;3\nhíjole;3\nmande;2\ntantito;2\nchavo;1`,
+AR:`che;3\nvos;3\nboludo;3\npibe;3\nlaburo;3\nguita;3\nquilombo;3\ntenés;3\nquerés;3\npodés;3\nsabés;3\nsos;2\nvení;3\ndecime;3\nmirá;2\nfijate;3\nme hace acordar;2\ndale;1\nbárbaro;1`,
+CO:`parce;3\nparcero;3\nbacano;3\nvaina;2\nmijo;2\nqué pena;2\na la orden;2\nya mismo;1\nchévere;1\ntinto;1\npues;1`};
+for(const k in LEX)$('#l'+k).value=LEX[k];
+const parseLex=t=>t.split('\n').map(l=>l.trim()).filter(l=>l&&l[0]!='#').map(l=>{const[a,b]=l.split(';');let s=a.trim().toLowerCase(),star=s.endsWith('*');s=s.replace(/[^\p{L}\p{N}\s]/gu,' ').trim();return{t:s.split(/\s+/),w:+b||1,star,raw:s+(star?'*':'')}});
+function classify(texto,lex,um,ma){const tk=texto.split(/\s+/).filter(Boolean),sc={MX:0,AR:0,CO:0},hits=[];
+ for(const p of['MX','AR','CO'])for(const e of lex[p])for(let i=0;i+e.t.length<=tk.length;i++){let ok=true;for(let j=0;j<e.t.length&&ok;j++)ok=(e.star&&e.t.length==1)?tk[i].startsWith(e.t[0]):tk[i+j]===e.t[j];if(ok){sc[p]+=e.w;hits.push({p,term:e.raw})}}
+ const o=Object.entries(sc).sort((a,b)=>b[1]-a[1]);
+ return{cls:(o[0][1]>=um&&o[0][1]-o[1][1]>=ma)?o[0][0]:'NEUTRO',sc,hits}}
+const getLex=()=>({MX:parseLex($('#lMX').value),AR:parseLex($('#lAR').value),CO:parseLex($('#lCO').value)});
+function clasificar(){if(!wins.length){$('#r2').innerHTML='<div class="card">Primero cargá subtítulos en el paso 1.</div>';return}
+ const lex=getLex(),um=+$('#um').value||1,ma=+$('#ma').value||0,rows={},mk={},hitWins=[];
+ for(const w of wins){const r=classify(w.texto,lex,um,ma);w.cls=r.cls;rows[w.pelicula]??={l:w.pelicula,v:{MX:0,AR:0,CO:0,NEUTRO:0},tok:0,h:0};rows[w.pelicula].v[r.cls]++;rows[w.pelicula].tok+=w.n_tokens;rows[w.pelicula].h+=r.hits.length;
+  r.hits.forEach(x=>{const k=x.p+'·'+x.term;mk[k]=(mk[k]||0)+1});if(r.hits.length)hitWins.push({w,r})}
+ const R=Object.values(rows),top=Object.entries(mk).sort((a,b)=>b[1]-a[1]).slice(0,12);
+ let h='<div class="card"><h2>Distribución de ventanas por película</h2><div id="c1"></div><table><tr><th>Película</th>'+K.map(k=>`<th>${k}</th>`).join('')+'<th>Marcadores / 1000 palabras</th></tr>'
+  +R.map(r=>{const t=K.reduce((a,k)=>a+r.v[k],0);return`<tr><td>${esc(r.l)}</td>`+K.map(k=>`<td>${(100*r.v[k]/t).toFixed(1)}%</td>`).join('')+`<td>${(1000*r.h/r.tok).toFixed(2)}</td></tr>`}).join('')+'</table></div>'
+  +'<div class="card"><h2>Marcadores más frecuentes</h2><div id="c2"></div></div>'
+  +`<div class="card"><h2>Ventanas con marcadores (${hitWins.length})</h2>`+hitWins.slice(0,25).map(({w,r})=>`<p><b style="color:${C[w.cls]}">${w.cls}</b> <span class="mut">${w.id}</span><br>${esc(w.texto.replace(/\n/g,' / ').slice(0,180))}<br>`+[...new Set(r.hits.map(x=>x.p+'·'+x.term))].map(x=>`<mark>${esc(x)}</mark>`).join(' ')+'</p>').join('')||'<p class="mut">Ninguna ventana contiene marcadores: justamente el problema de falsos negativos que motiva el uso del LLM.</p>';
+ $('#r2').innerHTML=h+'</div>';stack($('#c1'),R);
+ if(top.length)bars($('#c2'),top.map(x=>x[0]),[{n:'veces',c:top.map(x=>C[x[0].slice(0,2)]),v:top.map(x=>x[1])}]);else $('#c2').innerHTML='<p class="mut">Sin coincidencias.</p>'}
+/* ---- Paso 3: métricas ---- */
+function metrics(g,p){const M=K.map(()=>K.map(()=>0));g.forEach((x,i)=>{const a=K.indexOf(x),b=K.indexOf(p[i]);if(a>=0&&b>=0)M[a][b]++});
+ const r=K.map((k,i)=>{const tp=M[i][i],fp=M.reduce((s,row)=>s+row[i],0)-tp,fn=M[i].reduce((a,b)=>a+b,0)-tp,P=tp+fp?tp/(tp+fp):0,Rc=tp+fn?tp/(tp+fn):0;return{k,p:P,r:Rc,f:P+Rc?2*P*Rc/(P+Rc):0,s:tp+fn}});
+ const rs=r.filter(x=>x.s>0),n=r.reduce((a,x)=>a+x.s,0)||1;
+ return{M,r,macro:rs.reduce((a,x)=>a+x.f,0)/(rs.length||1),weighted:r.reduce((a,x)=>a+x.f*x.s,0)/n,acc:M.reduce((s,row,i)=>s+row[i],0)/n}}
+const norm=v=>{v=String(v||'').toUpperCase();return K.includes(v)?v:'NEUTRO'};
+function evaluar(){if(!gold){$('#r3').innerHTML='<div class="card">Cargá un gold standard o usá la demo.</div>';return}
+ const lex=getLex(),um=+$('#um').value||1,ma=+$('#ma').value||0,G=gold.map(x=>norm(x.etiqueta));
+ const mL=metrics(G,gold.map(x=>classify(x.texto,lex,um,ma).cls)),mods=[{n:'Léxico',c:'#14b8a6',m:mL}];
+ if(pred){const pm=Object.fromEntries(pred.map(x=>[x.id,norm(x.variante||x.prediccion)]));mods.push({n:'LLM',c:'#0b7f78',m:metrics(G,gold.map(x=>pm[x.id]||'NEUTRO'))})}
+ const f=v=>(100*v).toFixed(1)+'%';
+ let h=`<div class="card"><h2>Resumen (${gold.length} ventanas)</h2><div class="kpi">`+mods.map(x=>`<div><b>${f(x.m.macro)}</b>Macro-F1 ${x.n}</div><div><b>${f(x.m.weighted)}</b>Weighted-F1 ${x.n}</div><div><b>${f(x.m.acc)}</b>Accuracy ${x.n}</div>`).join('')+'</div></div>'
+  +'<div class="card"><h2>F1 por clase</h2><div id="c3"></div></div>';
+ for(const x of mods)h+=`<div class="card"><h2>${x.n}: precisión, recall y matriz de confusión</h2><table><tr><th>Clase</th><th>Precisión</th><th>Recall</th><th>F1</th><th>Soporte</th></tr>`+x.m.r.map(c=>`<tr><td>${c.k}</td><td>${f(c.p)}</td><td>${f(c.r)}</td><td>${f(c.f)}</td><td>${c.s}</td></tr>`).join('')+`</table><div id="hm${x.n}"></div></div>`;
+ $('#r3').innerHTML=h;
+ bars($('#c3'),K,mods.map(x=>({n:x.n,c:x.c,v:x.m.r.map(c=>c.f)})),{max:1,fmt:v=>Math.round(v*100)+'%'});
+ mods.forEach(x=>heat($('#hm'+x.n),x.m.M))}
+const DEMO=[["che boludo qué hacés tenés que venir vení para acá decime qué querés","AR"],["mirá vos sos un pibe loco fijate que laburo todo el día","AR"],["órale güey qué onda ahorita voy a la chamba no manches está bien chido","MX"],["qué padre neta platícame tantito ándale","MX"],["parce qué más pues esa vaina está muy bacano","CO"],["mijo qué pena con usted ya mismo le traigo el tinto","CO"],["tú eres muy amable ustedes saben que no puedo ir hoy a la reunión","NEUTRO"],["el senado espera votar sobre esto hoy en otras noticias","NEUTRO"]].map(([texto,etiqueta],i)=>({id:'demo_'+i,texto,etiqueta}));
+/* ---- eventos ---- */
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{document.querySelectorAll('nav button,section').forEach(e=>e.classList.remove('on'));b.classList.add('on');$('#'+b.dataset.t).classList.add('on')});
+$('#f1').onchange=e=>cargar(e.target.files);$('#ej').onclick=()=>{films['back_to_the_future_ejemplo']=aSubs(EJ);recalc()};
+$('#tam').oninput=$('#sol').oninput=recalc;$('#cl').onclick=clasificar;$('#ev').onclick=evaluar;
+$('#fg').onchange=async e=>{gold=JSON.parse(await leer(e.target.files[0]))};$('#fp').onchange=async e=>{pred=JSON.parse(await leer(e.target.files[0]))};
+$('#demo').onclick=()=>{gold=DEMO;evaluar()};
+$('#dl1').onclick=()=>{if(!wins.length)return;const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(wins.map(({cls,...w})=>w),null,2)],{type:'application/json'}));a.download='ventanas.json';a.click()};
+/* ---- Resultados del proyecto ---- */
+const PROY={res:[["Cazados por la Ley (MX)",61,12,27,211],["The Eternaut (AR)",2,50,1,6],["Uno Más (CO)",29,15,23,32]],
+met:[["MX",.663,.1961,.3027,311],["AR",.6494,.8475,.7353,59],["CO",.451,.2323,.3067,99],["NEUTRO",0,0,0,0]],
+M:[[61,12,27,211],[2,50,1,6],[29,15,23,32],[0,0,0,0]],
+top:[["México","diminutivos",120],["Colombia","usted",83],["Argentina","voseo verbal",63],["Argentina","imperativos voseantes",38],["Colombia","voseo colombiano",28],["Argentina","vos",21],["Argentina","dale",18],["Argentina","che",17],["México","compa",10],["México","ahorita",9],["Argentina","viste",7],["Colombia","qué pena",6]]};
+const PC={México:'MX',Argentina:'AR',Colombia:'CO'};
+function renderProy(){const P=PROY,f=v=>(100*v).toFixed(1)+'%',ms=P.met.filter(x=>x[4]>0),macro=ms.reduce((a,x)=>a+x[3],0)/(ms.length||1),n=P.met.reduce((a,x)=>a+x[4],0),acc=P.M.reduce((s,r,i)=>s+r[i],0)/(n||1);
+ $('#k4').innerHTML=`<div><b>${n}</b>ventanas</div><div><b>${f(macro)}</b>Macro-F1 (clases con soporte)</div><div><b>${f(acc)}</b>Accuracy</div>`;
+ stack($('#c4a'),P.res.map(r=>({l:r[0],v:{MX:r[1],AR:r[2],CO:r[3],NEUTRO:r[4]}})));
+ bars($('#c4b'),P.met.map(x=>x[0]),[{n:'Precisión',c:'#7fe9d3',v:P.met.map(x=>x[1])},{n:'Recall',c:'#14b8a6',v:P.met.map(x=>x[2])},{n:'F1',c:'#0b7f78',v:P.met.map(x=>x[3])}],{max:1,fmt:v=>Math.round(v*100)+'%'});
+ heat($('#c4c'),P.M);
+ bars($('#c4d'),P.top.map(x=>`${x[1]} (${PC[x[0]]||x[0]})`),[{n:'veces',c:P.top.map(x=>C[PC[x[0]]]||C.NEUTRO),v:P.top.map(x=>x[2])}])}
+const csv=t=>t.replace(/^\uFEFF/,'').trim().split(/\r?\n/).map(l=>l.split(','));
+$('#f4').onchange=async e=>{for(const f of e.target.files){const r=csv(await leer(f)),h=r[0],b=r.slice(1),n=f.name;
+ if(/resumen_por_pelicula/.test(n))PROY.res=b.map(x=>[x[0],...K.map(k=>+x[h.indexOf('cantidad_'+k)])]);
+ else if(/metricas_evaluacion/.test(n))PROY.met=b.map(x=>[x[0],+x[1],+x[2],+x[3],+x[4]]);
+ else if(/matriz_confusion/.test(n))PROY.M=b.map(x=>x.slice(1).map(Number));
+ else if(/frecuencias_marcadores/.test(n)){const c={};b.forEach(x=>{const k=x[h.indexOf('pais')]+'|'+x[h.indexOf('marcador')];c[k]=(c[k]||0)+1});PROY.top=Object.entries(c).sort((a,b)=>b[1]-a[1]).slice(0,12).map(([k,v])=>[...k.split('|'),v])}}
+ renderProy()};
+renderProy();
+recalc();
+</script>
+</body>
+</html>

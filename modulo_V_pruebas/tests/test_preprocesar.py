@@ -65,3 +65,19 @@ def test_lee_latin1(tmp_path):
     (datos / "a.txt").write_bytes("Mañana vení".encode("latin-1"))
     main(datos, salida)
     assert json.loads((salida / "a.json").read_text(encoding="utf-8")) == ["mañana vení"]
+
+
+NOTEGPT = """00:00:03 - 00:00:05
+[música]
+
+00:00:30 - 00:00:32
+Ah.
+
+00:01:41 - 00:01:43
+Ya vieron
+qué pasó
+"""
+
+
+def test_formato_notegpt_sin_indice_ni_milisegundos():
+    assert texto_a_subtitulos(NOTEGPT) == ["ah", "ya vieron qué pasó"]
