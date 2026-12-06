@@ -106,10 +106,10 @@ function ventanas(subs,tam,sol){const paso=tam-sol,R=[];let i=0;while(i<subs.len
  if(R.length>1&&R[R.length-1][1]-R[R.length-1][0]<tam/2){const r=R.pop();R[R.length-1][1]=r[1]}
  return R.map(([d,h])=>({desde:d,hasta:h,n_subtitulos:h-d,n_tokens:subs.slice(d,h).reduce((a,s)=>a+nt(s),0),texto:subs.slice(d,h).join('\n')}))}
 /* ---- gráficos SVG ---- */
-function bars(el,labels,series,o={}){const W=640,H=250,m={l:42,b:48,t:12,r:8},pw=W-m.l-m.r,ph=H-m.t-m.b,fmt=o.fmt||(v=>Number.isInteger(v)?v:v.toFixed(2));
+function bars(el,labels,series,o={}){const W=640,H=o.height??250,m={l:o.plotLeft??42,b:o.bottom??48,t:12,r:8},pw=W-m.l-m.r,ph=H-m.t-m.b,fmt=o.fmt||(v=>Number.isInteger(v)?v:v.toFixed(2));
  const mx=o.max||Math.max(1,...series.flatMap(s=>s.v)),g=pw/labels.length,bw=Math.min(38,g*.8/series.length);
  let s=series.length>1?'<div class="leg">'+series.map(x=>`<span><i style="background:${x.c}"></i>${x.n}</span>`).join('')+'</div>':'';
- s+=`<svg viewBox="-10 0 ${W} ${H}">`;
+ s+=`<svg viewBox="${o.viewBoxLeft??-10} 0 ${W} ${H}">`;
  for(let i=0;i<=4;i++){const y=m.t+ph*(1-i/4);s+=`<line x1="${m.l}" x2="${W-m.r}" y1="${y}" y2="${y}" stroke="var(--line)"/><text x="${m.l-6}" y="${y+4}" text-anchor="end" class="t">${fmt(mx*i/4)}</text>`}
  labels.forEach((l,i)=>{const x0=m.l+g*i+(g-bw*series.length)/2,cx=m.l+g*i+g/2;
   series.forEach((se,j)=>{const v=se.v[i],h=ph*v/mx,c=Array.isArray(se.c)?se.c[i]:se.c;s+=`<rect x="${x0+bw*j}" y="${m.t+ph-h}" width="${bw-2}" height="${h}" rx="3" fill="${c}"><title>${esc(l)}: ${fmt(v)}</title></rect>`});
@@ -223,7 +223,7 @@ function renderProy(){const P=PROY,f=v=>(100*v).toFixed(1)+'%',ms=P.met.filter(x
  stack($('#c4a'),P.res.map(r=>({l:r[0],v:{MX:r[1],AR:r[2],CO:r[3],NEUTRO:r[4]}})));
  bars($('#c4b'),P.met.map(x=>x[0]),[{n:'Precisión',c:'#7fe9d3',v:P.met.map(x=>x[1])},{n:'Recall',c:'#14b8a6',v:P.met.map(x=>x[2])},{n:'F1',c:'#0b7f78',v:P.met.map(x=>x[3])}],{max:1,fmt:v=>Math.round(v*100)+'%'});
  heat($('#c4c'),P.M);
- bars($('#c4d'),P.top.map(x=>`${x[1]} (${PC[x[0]]||x[0]})`),[{n:'veces',c:P.top.map(x=>C[PC[x[0]]]||C.NEUTRO),v:P.top.map(x=>x[2])}])}
+ bars($('#c4d'),P.top.map(x=>`${x[1]} (${PC[x[0]]||x[0]})`),[{n:'veces',c:P.top.map(x=>C[PC[x[0]]]||C.NEUTRO),v:P.top.map(x=>x[2])}],{height:350,plotLeft:62,bottom:120,viewBoxLeft:-10})}
 const csv=t=>{t=t.replace(/^\uFEFF/,'').trim();const R=[];let r=[],c='',q=false;for(let i=0;i<t.length;i++){const ch=t[i];if(q){if(ch=='"'){if(t[i+1]=='"'){c+='"';i++}else q=false}else c+=ch}else if(ch=='"')q=true;else if(ch==','){r.push(c);c=''}else if(ch=='\n'||ch=='\r'){if(ch=='\r'&&t[i+1]=='\n')i++;r.push(c);R.push(r);r=[];c=''}else c+=ch}r.push(c);R.push(r);return R};
 const obj=(h,b)=>b.map(x=>Object.fromEntries(h.map((k,i)=>[k,x[i]])));
 const LLM={ver:null,comp:null,met:{},mat:{}};
