@@ -41,10 +41,13 @@ def test_parametros_invalidos():
 
 
 def test_procesar_genera_archivos(tmp_path):
-    entrada, salida = tmp_path / "json", tmp_path / "out"
+    entrada, salida, datos = tmp_path / "json", tmp_path / "out", tmp_path / "data"
     entrada.mkdir()
     (entrada / "peli.json").write_text(json.dumps(SUBS), encoding="utf-8")
-    todas = procesar(entrada, salida, tam=10)
+    todas = procesar(entrada, salida, tam=10, dir_data=datos)
     assert todas[0]["id"] == "peli_0000" and todas[0]["pelicula"] == "peli"
     assert (salida / "ventanas.json").exists()
     assert (salida / "ventanas_resumen.csv").exists()
+    # subtitulos.json (entrada de main.py) es idéntico a ventanas.json
+    assert (datos / "subtitulos.json").read_text(encoding="utf-8") == \
+        (salida / "ventanas.json").read_text(encoding="utf-8")

@@ -142,7 +142,7 @@ Ejecutar desde `modulo_V_pruebas/`. Cada paso usa lo generado por el anterior.
 
 ## 5. La interfaz (`index.html`)
 
-Es una página estática. **Todo se calcula en el navegador** (no se suben archivos a ningún servidor) y **no se llama al LLM**. La llamada al LLM se ejecuta solo desde Python.
+Es una página estática, que se puede probar acá [https://ma-ivana.github.io/duct-2026-actividades/](https://ma-ivana.github.io/duct-2026-actividades/). **Todo se calcula en el navegador** (no se suben archivos a ningún servidor) y **no se llama al LLM**. La llamada al LLM se ejecuta solo desde Python.
 
 ### Pestañas
 
@@ -230,3 +230,7 @@ Los prompts viven en `src/prompts.py`. Cuando hay cambios, cada versión nueva s
 
 - La clave de API vive solo en `.env` (ignorado por Git); la página `index.html` es pública y nunca contiene claves.
 - Se usó un asistente de IA para planificar el proyecto y generar código base, revisado, ejecutado y probado por la autora.
+
+## 11. Configuración
+
+- Configuración validada en modulo_V_pruebas y aplicada sin cambios en modulo_V: prompt v1, modelo gemini-3.5-flash, umbral 50 %, margen 15, mínimo 5
