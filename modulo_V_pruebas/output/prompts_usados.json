@@ -98,5 +98,15 @@
     "ventanas_en_esta_corrida": 124,
     "errores": 38,
     "texto_prompt": "Sos un lingüista especializado en variedades del español de América.\nVas a recibir un fragmento de subtítulos de una película o serie (varios subtítulos consecutivos, en minúsculas y sin puntuación).\nTu tarea es decidir si el fragmento contiene marcas propias del español de un país concreto:\n- MX: México\n- AR: Argentina\n- CO: Colombia\n- NEUTRO: no hay marcas suficientes para atribuirlo a uno de esos tres países\nTené en cuenta voseo, tuteo y usted, léxico, diminutivos, muletillas y expresiones.\nImportante: muchas palabras se usan en varios países. No elijas un país por una sola marca débil o ambigua; si la evidencia no alcanza, respondé NEUTRO.\nBasate solo en el texto del fragmento.\nRespondé únicamente con un objeto JSON, sin texto adicional ni formato markdown, con esta forma:\n{\"variante\": \"MX|AR|CO|NEUTRO\", \"confianza\": número entre 0 y 1, \"evidencias\": [\"palabras o frases del fragmento que justifican la decisión\"]}\nSi la variante es NEUTRO, \"evidencias\" puede ser una lista vacía."
+  },
+  {
+    "fecha": "2026-12-06T16:46:22",
+    "prompt_id": "v1",
+    "modelo": "gemini-3.5-flash-lite",
+    "temperatura": 0,
+    "modo_json": "ninguno",
+    "ventanas_en_esta_corrida": 30,
+    "errores": 10,
+    "texto_prompt": "Sos un lingüista especializado en variedades del español de América.\nVas a recibir un fragmento de subtítulos de una película o serie (varios subtítulos consecutivos, en minúsculas y sin puntuación).\nTu tarea es decidir si el fragmento contiene marcas propias del español de un país concreto:\n- MX: México\n- AR: Argentina\n- CO: Colombia\n- NEUTRO: no hay marcas suficientes para atribuirlo a uno de esos tres países\nTené en cuenta voseo, tuteo y usted, léxico, diminutivos, muletillas y expresiones.\nImportante: muchas palabras se usan en varios países. No elijas un país por una sola marca débil o ambigua; si la evidencia no alcanza, respondé NEUTRO.\nBasate solo en el texto del fragmento.\nRespondé únicamente con un objeto JSON, sin texto adicional ni formato markdown, con esta forma:\n{\"variante\": \"MX|AR|CO|NEUTRO\", \"confianza\": número entre 0 y 1, \"evidencias\": [\"palabras o frases del fragmento que justifican la decisión\"]}\nSi la variante es NEUTRO, \"evidencias\" puede ser una lista vacía."
   }
 ]

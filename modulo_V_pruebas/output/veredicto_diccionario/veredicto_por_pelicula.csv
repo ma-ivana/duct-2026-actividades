@@ -1,0 +1,4 @@
+﻿pelicula,ventanas,MX,AR,CO,NEUTRO,pct_MX,pct_AR,pct_CO,pct_NEUTRO,pct_con_marcas,errores,bajadas_a_neutro_por_confianza,veredicto,proporcion_lider,motivo,esperado,acierta
+NoteGPT_Subtitles_Cazados por la Ley_mexicano,150,50,10,19,71,33.3,6.7,12.7,47.3,52.7,0,0,MX,0.633,ok,MX,si
+The Eternaut S01E01_Argentina,59,2,50,1,6,3.4,84.7,1.7,10.2,89.8,0,0,AR,0.943,ok,AR,si
+Uno Más_Colombia,99,21,15,23,40,21.2,15.2,23.2,40.4,59.6,0,0,INDETERMINADO,0.39,"líder CO con 39%, segunda 36%: no cumple umbral/margen",CO,no

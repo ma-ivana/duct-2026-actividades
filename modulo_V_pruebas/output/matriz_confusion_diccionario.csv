@@ -1,5 +1,5 @@
 real\predicho,MX,AR,CO,NEUTRO
-MX,6,2,1,14
+MX,6,0,1,16
 AR,0,33,1,2
-CO,7,4,9,11
-NEUTRO,4,4,3,19
+CO,5,4,9,13
+NEUTRO,5,4,3,18
