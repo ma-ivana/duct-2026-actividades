@@ -22,8 +22,8 @@
 
 | Módulo | Para qué sirve |
 |---|---|
-| `modulo_V_pruebas/` | Películas de **país conocido** (AR, CO, MX). Funciona como banco de pruebas: acá se calibra y se **valida** el proceso. |
-| `modulo_V/` | Películas de **país desconocido**. Se usa el proceso ya validado para obtener un veredicto. No hay gold standard. | 
+| [modulo_V_pruebas](modulo_V_pruebas) | Películas de **país conocido** (AR, CO, MX). Funciona como banco de pruebas: acá se calibra y se **valida** el proceso. |
+| [modulo_V](modulo_V) | Películas de **país desconocido**. Se usa el proceso ya validado para obtener un veredicto. No hay gold standard. | 
 
 - En la [versión live](https://ma-ivana.github.io/duct-2026-actividades/) de la página `index.html`, se puede probar el proceso y ver los resultados. **Todo se calcula en el navegador** (no se suben archivos a ningún servidor) y **no se llama al LLM**. La llamada al LLM se ejecuta solo desde Python.
 
