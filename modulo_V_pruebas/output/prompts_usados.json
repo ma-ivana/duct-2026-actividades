@@ -1,0 +1,92 @@
+[
+  {
+    "fecha": "2026-12-06T10:02:18",
+    "prompt_id": "v1",
+    "modelo": "gemini-3.8-flash",
+    "temperatura": 0,
+    "modo_json": "ninguno",
+    "ventanas_en_esta_corrida": 20,
+    "errores": 20,
+    "texto_prompt": "Sos un lingüista especializado en variedades del español de América.\nVas a recibir un fragmento de subtítulos de una película o serie (varios subtítulos consecutivos, en minúsculas y sin puntuación).\nTu tarea es decidir si el fragmento contiene marcas propias del español de un país concreto:\n- MX: México\n- AR: Argentina\n- CO: Colombia\n- NEUTRO: no hay marcas suficientes para atribuirlo a uno de esos tres países\nTené en cuenta voseo, tuteo y usted, léxico, diminutivos, muletillas y expresiones.\nImportante: muchas palabras se usan en varios países. No elijas un país por una sola marca débil o ambigua; si la evidencia no alcanza, respondé NEUTRO.\nBasate solo en el texto del fragmento.\nRespondé únicamente con un objeto JSON, sin texto adicional ni formato markdown, con esta forma:\n{\"variante\": \"MX|AR|CO|NEUTRO\", \"confianza\": número entre 0 y 1, \"evidencias\": [\"palabras o frases del fragmento que justifican la decisión\"]}\nSi la variante es NEUTRO, \"evidencias\" puede ser una lista vacía."
+  },
+  {
+    "fecha": "2026-12-06T10:14:09",
+    "prompt_id": "v1",
+    "modelo": "gemini-3.8-flash",
+    "temperatura": 0,
+    "modo_json": "ninguno",
+    "ventanas_en_esta_corrida": 1,
+    "errores": 1,
+    "texto_prompt": "Sos un lingüista especializado en variedades del español de América.\nVas a recibir un fragmento de subtítulos de una película o serie (varios subtítulos consecutivos, en minúsculas y sin puntuación).\nTu tarea es decidir si el fragmento contiene marcas propias del español de un país concreto:\n- MX: México\n- AR: Argentina\n- CO: Colombia\n- NEUTRO: no hay marcas suficientes para atribuirlo a uno de esos tres países\nTené en cuenta voseo, tuteo y usted, léxico, diminutivos, muletillas y expresiones.\nImportante: muchas palabras se usan en varios países. No elijas un país por una sola marca débil o ambigua; si la evidencia no alcanza, respondé NEUTRO.\nBasate solo en el texto del fragmento.\nRespondé únicamente con un objeto JSON, sin texto adicional ni formato markdown, con esta forma:\n{\"variante\": \"MX|AR|CO|NEUTRO\", \"confianza\": número entre 0 y 1, \"evidencias\": [\"palabras o frases del fragmento que justifican la decisión\"]}\nSi la variante es NEUTRO, \"evidencias\" puede ser una lista vacía."
+  },
+  {
+    "fecha": "2026-12-06T10:25:03",
+    "prompt_id": "v1",
+    "modelo": "gemini-3.6-flash",
+    "temperatura": 0,
+    "modo_json": "ninguno",
+    "ventanas_en_esta_corrida": 1,
+    "errores": 1,
+    "texto_prompt": "Sos un lingüista especializado en variedades del español de América.\nVas a recibir un fragmento de subtítulos de una película o serie (varios subtítulos consecutivos, en minúsculas y sin puntuación).\nTu tarea es decidir si el fragmento contiene marcas propias del español de un país concreto:\n- MX: México\n- AR: Argentina\n- CO: Colombia\n- NEUTRO: no hay marcas suficientes para atribuirlo a uno de esos tres países\nTené en cuenta voseo, tuteo y usted, léxico, diminutivos, muletillas y expresiones.\nImportante: muchas palabras se usan en varios países. No elijas un país por una sola marca débil o ambigua; si la evidencia no alcanza, respondé NEUTRO.\nBasate solo en el texto del fragmento.\nRespondé únicamente con un objeto JSON, sin texto adicional ni formato markdown, con esta forma:\n{\"variante\": \"MX|AR|CO|NEUTRO\", \"confianza\": número entre 0 y 1, \"evidencias\": [\"palabras o frases del fragmento que justifican la decisión\"]}\nSi la variante es NEUTRO, \"evidencias\" puede ser una lista vacía."
+  },
+  {
+    "fecha": "2026-12-06T10:26:18",
+    "prompt_id": "v1",
+    "modelo": "gemini-2.5-flash",
+    "temperatura": 0,
+    "modo_json": "ninguno",
+    "ventanas_en_esta_corrida": 1,
+    "errores": 1,
+    "texto_prompt": "Sos un lingüista especializado en variedades del español de América.\nVas a recibir un fragmento de subtítulos de una película o serie (varios subtítulos consecutivos, en minúsculas y sin puntuación).\nTu tarea es decidir si el fragmento contiene marcas propias del español de un país concreto:\n- MX: México\n- AR: Argentina\n- CO: Colombia\n- NEUTRO: no hay marcas suficientes para atribuirlo a uno de esos tres países\nTené en cuenta voseo, tuteo y usted, léxico, diminutivos, muletillas y expresiones.\nImportante: muchas palabras se usan en varios países. No elijas un país por una sola marca débil o ambigua; si la evidencia no alcanza, respondé NEUTRO.\nBasate solo en el texto del fragmento.\nRespondé únicamente con un objeto JSON, sin texto adicional ni formato markdown, con esta forma:\n{\"variante\": \"MX|AR|CO|NEUTRO\", \"confianza\": número entre 0 y 1, \"evidencias\": [\"palabras o frases del fragmento que justifican la decisión\"]}\nSi la variante es NEUTRO, \"evidencias\" puede ser una lista vacía."
+  },
+  {
+    "fecha": "2026-12-06T10:29:21",
+    "prompt_id": "v1",
+    "modelo": "gemini-2.5-flash",
+    "temperatura": 0,
+    "modo_json": "ninguno",
+    "ventanas_en_esta_corrida": 1,
+    "errores": 1,
+    "texto_prompt": "Sos un lingüista especializado en variedades del español de América.\nVas a recibir un fragmento de subtítulos de una película o serie (varios subtítulos consecutivos, en minúsculas y sin puntuación).\nTu tarea es decidir si el fragmento contiene marcas propias del español de un país concreto:\n- MX: México\n- AR: Argentina\n- CO: Colombia\n- NEUTRO: no hay marcas suficientes para atribuirlo a uno de esos tres países\nTené en cuenta voseo, tuteo y usted, léxico, diminutivos, muletillas y expresiones.\nImportante: muchas palabras se usan en varios países. No elijas un país por una sola marca débil o ambigua; si la evidencia no alcanza, respondé NEUTRO.\nBasate solo en el texto del fragmento.\nRespondé únicamente con un objeto JSON, sin texto adicional ni formato markdown, con esta forma:\n{\"variante\": \"MX|AR|CO|NEUTRO\", \"confianza\": número entre 0 y 1, \"evidencias\": [\"palabras o frases del fragmento que justifican la decisión\"]}\nSi la variante es NEUTRO, \"evidencias\" puede ser una lista vacía."
+  },
+  {
+    "fecha": "2026-12-06T10:31:32",
+    "prompt_id": "v1",
+    "modelo": "gemini-2.5-flash",
+    "temperatura": 0,
+    "modo_json": "ninguno",
+    "ventanas_en_esta_corrida": 1,
+    "errores": 1,
+    "texto_prompt": "Sos un lingüista especializado en variedades del español de América.\nVas a recibir un fragmento de subtítulos de una película o serie (varios subtítulos consecutivos, en minúsculas y sin puntuación).\nTu tarea es decidir si el fragmento contiene marcas propias del español de un país concreto:\n- MX: México\n- AR: Argentina\n- CO: Colombia\n- NEUTRO: no hay marcas suficientes para atribuirlo a uno de esos tres países\nTené en cuenta voseo, tuteo y usted, léxico, diminutivos, muletillas y expresiones.\nImportante: muchas palabras se usan en varios países. No elijas un país por una sola marca débil o ambigua; si la evidencia no alcanza, respondé NEUTRO.\nBasate solo en el texto del fragmento.\nRespondé únicamente con un objeto JSON, sin texto adicional ni formato markdown, con esta forma:\n{\"variante\": \"MX|AR|CO|NEUTRO\", \"confianza\": número entre 0 y 1, \"evidencias\": [\"palabras o frases del fragmento que justifican la decisión\"]}\nSi la variante es NEUTRO, \"evidencias\" puede ser una lista vacía."
+  },
+  {
+    "fecha": "2026-12-06T10:33:57",
+    "prompt_id": "v1",
+    "modelo": "gemini-3.5-flash-lite",
+    "temperatura": 0,
+    "modo_json": "ninguno",
+    "ventanas_en_esta_corrida": 1,
+    "errores": 0,
+    "texto_prompt": "Sos un lingüista especializado en variedades del español de América.\nVas a recibir un fragmento de subtítulos de una película o serie (varios subtítulos consecutivos, en minúsculas y sin puntuación).\nTu tarea es decidir si el fragmento contiene marcas propias del español de un país concreto:\n- MX: México\n- AR: Argentina\n- CO: Colombia\n- NEUTRO: no hay marcas suficientes para atribuirlo a uno de esos tres países\nTené en cuenta voseo, tuteo y usted, léxico, diminutivos, muletillas y expresiones.\nImportante: muchas palabras se usan en varios países. No elijas un país por una sola marca débil o ambigua; si la evidencia no alcanza, respondé NEUTRO.\nBasate solo en el texto del fragmento.\nRespondé únicamente con un objeto JSON, sin texto adicional ni formato markdown, con esta forma:\n{\"variante\": \"MX|AR|CO|NEUTRO\", \"confianza\": número entre 0 y 1, \"evidencias\": [\"palabras o frases del fragmento que justifican la decisión\"]}\nSi la variante es NEUTRO, \"evidencias\" puede ser una lista vacía."
+  },
+  {
+    "fecha": "2026-12-06T10:36:44",
+    "prompt_id": "v1",
+    "modelo": "gemini-3.5-flash-lite",
+    "temperatura": 0,
+    "modo_json": "ninguno",
+    "ventanas_en_esta_corrida": 20,
+    "errores": 1,
+    "texto_prompt": "Sos un lingüista especializado en variedades del español de América.\nVas a recibir un fragmento de subtítulos de una película o serie (varios subtítulos consecutivos, en minúsculas y sin puntuación).\nTu tarea es decidir si el fragmento contiene marcas propias del español de un país concreto:\n- MX: México\n- AR: Argentina\n- CO: Colombia\n- NEUTRO: no hay marcas suficientes para atribuirlo a uno de esos tres países\nTené en cuenta voseo, tuteo y usted, léxico, diminutivos, muletillas y expresiones.\nImportante: muchas palabras se usan en varios países. No elijas un país por una sola marca débil o ambigua; si la evidencia no alcanza, respondé NEUTRO.\nBasate solo en el texto del fragmento.\nRespondé únicamente con un objeto JSON, sin texto adicional ni formato markdown, con esta forma:\n{\"variante\": \"MX|AR|CO|NEUTRO\", \"confianza\": número entre 0 y 1, \"evidencias\": [\"palabras o frases del fragmento que justifican la decisión\"]}\nSi la variante es NEUTRO, \"evidencias\" puede ser una lista vacía."
+  },
+  {
+    "fecha": "2026-12-06T10:53:05",
+    "prompt_id": "v1",
+    "modelo": "gemini-3.5-flash-lite",
+    "temperatura": 0,
+    "modo_json": "ninguno",
+    "ventanas_en_esta_corrida": 449,
+    "errores": 124,
+    "texto_prompt": "Sos un lingüista especializado en variedades del español de América.\nVas a recibir un fragmento de subtítulos de una película o serie (varios subtítulos consecutivos, en minúsculas y sin puntuación).\nTu tarea es decidir si el fragmento contiene marcas propias del español de un país concreto:\n- MX: México\n- AR: Argentina\n- CO: Colombia\n- NEUTRO: no hay marcas suficientes para atribuirlo a uno de esos tres países\nTené en cuenta voseo, tuteo y usted, léxico, diminutivos, muletillas y expresiones.\nImportante: muchas palabras se usan en varios países. No elijas un país por una sola marca débil o ambigua; si la evidencia no alcanza, respondé NEUTRO.\nBasate solo en el texto del fragmento.\nRespondé únicamente con un objeto JSON, sin texto adicional ni formato markdown, con esta forma:\n{\"variante\": \"MX|AR|CO|NEUTRO\", \"confianza\": número entre 0 y 1, \"evidencias\": [\"palabras o frases del fragmento que justifican la decisión\"]}\nSi la variante es NEUTRO, \"evidencias\" puede ser una lista vacía."
+  }
+]
