@@ -33,13 +33,14 @@ section{display:none}section.on{display:block}
 </style>
 </head>
 <body>
-<header><h1>Marcadores dialectales en subtítulos</h1><p>Módulo V · México · Argentina · Colombia · todo se calcula en el navegador</p></header>
+<header><h1>Marcadores dialectales en subtítulos</h1><p>Módulo V · México · Argentina · Colombia · todo se calcula en tu navegador</p></header>
 <main>
 <nav>
  <button data-t="t4" class="on">Resultados del proyecto</button>
  <button data-t="t1">1 · Datos y ventanas</button>
  <button data-t="t2">2 · Léxico</button>
  <button data-t="t3">3 · Evaluación</button>
+ <button data-t="t5">Probar texto</button>
 </nav>
 
 <section id="t1">
@@ -58,6 +59,7 @@ section{display:none}section.on{display:block}
   <p class="mut">Una línea por marcador: <code>término ; peso</code> (1 débil · 3 fuerte). Frases permitidas, <code>*</code> al final = prefijo. Editá libremente y volvé a clasificar.</p>
   <div class="g3"><div><b>🇲🇽 MX</b><textarea id="lMX"></textarea></div><div><b>🇦🇷 AR</b><textarea id="lAR"></textarea></div><div><b>🇨🇴 CO</b><textarea id="lCO"></textarea></div></div>
   <div class="row">Umbral mínimo <input id="um" type="number" value="2" min="1"> Margen sobre el 2.º <input id="ma" type="number" value="1" min="0">
+  Veredicto: mín. ventanas con marcas <input id="mm" type="number" value="5" min="1"> umbral % <input id="uv" type="number" value="50" min="1" max="100"> margen % <input id="mv" type="number" value="15" min="0" max="100">
   <button class="b" id="cl">Clasificar ventanas</button></div>
   <p class="mut">Si ningún país llega al umbral, o la diferencia con el segundo es menor al margen, la ventana queda como NEUTRO.</p></div>
  <div id="r2"></div>
@@ -72,7 +74,7 @@ section{display:none}section.on{display:block}
 </section>
 <section id="t4" class="on">
  <div class="card"><h2>Resultados del pipeline (Python)</h2>
-  <p class="mut">Datos de tu última corrida de <code>main.py</code> y <code>evaluar_modelo.py</code>. Para actualizarlos, subí los CSV correspondientes desde <code>modulo_V_pruebas/output/</code>: <code>resumen_por_pelicula</code>, <code>metricas_evaluacion</code>, <code>matriz_confusion</code> y <code>frecuencias_marcadores</code>.</p>
+  <p class="mut">La página lee automáticamente los CSV de <code>modulo_V_pruebas/output/</code> del repositorio: <code>resumen_por_pelicula</code>, <code>metricas_evaluacion</code>, <code>matriz_confusion</code>, <code>frecuencias_marcadores</code> y los del LLM (<code>veredicto_por_pelicula</code>, <code>comparacion_sistemas</code>, <code>metricas_&lt;sistema&gt;</code>, <code>matriz_confusion_&lt;sistema&gt;</code>). Si algo no aparece, hacé commit y push de esos archivos o subilos a mano.</p><details class="mut" id="dt4"><summary>Estado de carga</summary><div id="st4"></div></details>
   <div class="row"><input id="f4" type="file" multiple accept=".csv"></div><div class="kpi" id="k4"></div></div>
  <div class="card"><h2>Ventanas por variedad detectada</h2><div id="c4a"></div></div>
  <div class="card"><h2>Precisión, recall y F1 por clase</h2><div id="c4b"></div>
@@ -86,6 +88,13 @@ section{display:none}section.on{display:block}
   <p class="mut">Salida de <code>evaluar_llm.py</code>: <code>comparacion_sistemas.csv</code>, <code>metricas_&lt;sistema&gt;.csv</code> y <code>matriz_confusion_&lt;sistema&gt;.csv</code>.</p>
   <div id="c5b"></div><div style="overflow-x:auto"><table id="tb5b"></table></div>
   <h2 style="margin-top:16px">F1 por clase</h2><div id="c5c"></div><div id="c5d" class="g3"></div></div>
+</section>
+<section id="t5">
+ <div class="card"><h2>Probar texto</h2>
+  <p class="mut">Escribí o pegá subtítulos u oraciones, una por línea. Se clasifican con el léxico y los parámetros de la pestaña 2. Todo ocurre en tu navegador: no se envía nada a ningún servidor.</p>
+  <textarea id="tx" placeholder="che, vení que tenés que ver esto&#10;órale güey, ahorita voy a la chamba"></textarea>
+  <div class="row"><button class="b" id="ct">Clasificar texto</button></div></div>
+ <div id="r5"></div>
 </section>
 </main>
 <script>
@@ -106,14 +115,18 @@ function ventanas(subs,tam,sol){const paso=tam-sol,R=[];let i=0;while(i<subs.len
  if(R.length>1&&R[R.length-1][1]-R[R.length-1][0]<tam/2){const r=R.pop();R[R.length-1][1]=r[1]}
  return R.map(([d,h])=>({desde:d,hasta:h,n_subtitulos:h-d,n_tokens:subs.slice(d,h).reduce((a,s)=>a+nt(s),0),texto:subs.slice(d,h).join('\n')}))}
 /* ---- gráficos SVG ---- */
-function bars(el,labels,series,o={}){const W=640,H=o.height??250,m={l:o.plotLeft??42,b:o.bottom??48,t:12,r:8},pw=W-m.l-m.r,ph=H-m.t-m.b,fmt=o.fmt||(v=>Number.isInteger(v)?v:v.toFixed(2));
+function bars(el,labels,series,o={}){const W=640,H=250,m={l:42,b:48,t:12,r:8},pw=W-m.l-m.r,ph=H-m.t-m.b,fmt=o.fmt||(v=>Number.isInteger(v)?v:v.toFixed(2));
  const mx=o.max||Math.max(1,...series.flatMap(s=>s.v)),g=pw/labels.length,bw=Math.min(38,g*.8/series.length);
  let s=series.length>1?'<div class="leg">'+series.map(x=>`<span><i style="background:${x.c}"></i>${x.n}</span>`).join('')+'</div>':'';
- s+=`<svg viewBox="${o.viewBoxLeft??-10} 0 ${W} ${H}">`;
+ s+=`<svg viewBox="0 0 ${W} ${H}">`;
  for(let i=0;i<=4;i++){const y=m.t+ph*(1-i/4);s+=`<line x1="${m.l}" x2="${W-m.r}" y1="${y}" y2="${y}" stroke="var(--line)"/><text x="${m.l-6}" y="${y+4}" text-anchor="end" class="t">${fmt(mx*i/4)}</text>`}
  labels.forEach((l,i)=>{const x0=m.l+g*i+(g-bw*series.length)/2,cx=m.l+g*i+g/2;
   series.forEach((se,j)=>{const v=se.v[i],h=ph*v/mx,c=Array.isArray(se.c)?se.c[i]:se.c;s+=`<rect x="${x0+bw*j}" y="${m.t+ph-h}" width="${bw-2}" height="${h}" rx="3" fill="${c}"><title>${esc(l)}: ${fmt(v)}</title></rect>`});
   s+=`<text x="${cx}" y="${H-m.b+15}" text-anchor="${labels.length>7?'end':'middle'}" class="t" transform="rotate(${labels.length>7?-30:0} ${cx} ${H-m.b+15})">${esc(l)}</text>`});
+ el.innerHTML=s+'</svg>'}
+function hbars(el,labels,vals,cols,fmt=v=>v){const W=640,L=210,rh=26,H=labels.length*rh+8,mx=Math.max(1,...vals),pw=W-L-48;let s=`<svg viewBox="0 0 ${W} ${H}">`;
+ labels.forEach((l,i)=>{const y=i*rh+4,w=pw*vals[i]/mx,t=l.length>36?l.slice(0,35)+'…':l;
+  s+=`<text x="${L-8}" y="${y+16}" text-anchor="end" class="t"><title>${esc(l)}</title>${esc(t)}</text><rect x="${L}" y="${y+3}" width="${w}" height="18" rx="4" fill="${cols[i]}"><title>${esc(l)}: ${fmt(vals[i])}</title></rect><text x="${L+w+6}" y="${y+16}" class="v" fill="var(--ink)">${fmt(vals[i])}</text>`});
  el.innerHTML=s+'</svg>'}
 function stack(el,rows){const W=640,rh=34,H=rows.length*rh+10,x0=150,pw=W-x0-10;
  let s='<div class="leg">'+K.map(k=>`<span><i style="background:${C[k]}"></i>${k}</span>`).join('')+`</div><svg viewBox="0 0 ${W} ${H}">`;
@@ -181,12 +194,12 @@ function clasificar(){if(!wins.length){$('#r2').innerHTML='<div class="card">Pri
  for(const w of wins){const r=classify(w.texto,lex,um,ma);w.cls=r.cls;rows[w.pelicula]??={l:w.pelicula,v:{MX:0,AR:0,CO:0,NEUTRO:0},tok:0,h:0};rows[w.pelicula].v[r.cls]++;rows[w.pelicula].tok+=w.n_tokens;rows[w.pelicula].h+=r.hits.length;
   r.hits.forEach(x=>{const k=x.p+'·'+x.term;mk[k]=(mk[k]||0)+1});if(r.hits.length)hitWins.push({w,r})}
  const R=Object.values(rows),top=Object.entries(mk).sort((a,b)=>b[1]-a[1]).slice(0,12);
- let h='<div class="card"><h2>Distribución de ventanas por película</h2><div id="c1"></div><table><tr><th>Película</th>'+K.map(k=>`<th>${k}</th>`).join('')+'<th>Marcadores / 1000 palabras</th></tr>'
-  +R.map(r=>{const t=K.reduce((a,k)=>a+r.v[k],0);return`<tr><td>${esc(r.l)}</td>`+K.map(k=>`<td>${(100*r.v[k]/t).toFixed(1)}%</td>`).join('')+`<td>${(1000*r.h/r.tok).toFixed(2)}</td></tr>`}).join('')+'</table></div>'
+ let h='<div class="card"><h2>Distribución de ventanas por película</h2><div id="c1"></div><table><tr><th>Película</th>'+K.map(k=>`<th>${k}</th>`).join('')+'<th>Marcadores / 1000 palabras</th><th>Veredicto</th></tr>'
+  +R.map(r=>{const t=K.reduce((a,k)=>a+r.v[k],0);return`<tr><td>${esc(r.l)}</td>`+K.map(k=>`<td>${(100*r.v[k]/t).toFixed(1)}%</td>`).join('')+`<td>${(1000*r.h/r.tok).toFixed(2)}</td>${vdTd(r.v)}</tr>`}).join('')+'</table></div>'
   +'<div class="card"><h2>Marcadores más frecuentes</h2><div id="c2"></div></div>'
   +`<div class="card"><h2>Ventanas con marcadores (${hitWins.length})</h2>`+hitWins.slice(0,25).map(({w,r})=>`<p><b style="color:${C[w.cls]}">${w.cls}</b> <span class="mut">${w.id}</span><br>${esc(w.texto.replace(/\n/g,' / ').slice(0,180))}<br>`+[...new Set(r.hits.map(x=>x.p+'·'+x.term))].map(x=>`<mark>${esc(x)}</mark>`).join(' ')+'</p>').join('')||'<p class="mut">Ninguna ventana contiene marcadores: justamente el problema de falsos negativos que motiva el uso del LLM.</p>';
  $('#r2').innerHTML=h+'</div>';stack($('#c1'),R);
- if(top.length)bars($('#c2'),top.map(x=>x[0]),[{n:'veces',c:top.map(x=>C[x[0].slice(0,2)]),v:top.map(x=>x[1])}]);else $('#c2').innerHTML='<p class="mut">Sin coincidencias.</p>'}
+ if(top.length)hbars($('#c2'),top.map(x=>x[0]),top.map(x=>x[1]),top.map(x=>C[x[0].slice(0,2)]));else $('#c2').innerHTML='<p class="mut">Sin coincidencias.</p>'}
 /* ---- Paso 3: métricas ---- */
 function metrics(g,p){const M=K.map(()=>K.map(()=>0));g.forEach((x,i)=>{const a=K.indexOf(x),b=K.indexOf(p[i]);if(a>=0&&b>=0)M[a][b]++});
  const r=K.map((k,i)=>{const tp=M[i][i],fp=M.reduce((s,row)=>s+row[i],0)-tp,fn=M[i].reduce((a,b)=>a+b,0)-tp,P=tp+fp?tp/(tp+fp):0,Rc=tp+fn?tp/(tp+fn):0;return{k,p:P,r:Rc,f:P+Rc?2*P*Rc/(P+Rc):0,s:tp+fn}});
@@ -213,17 +226,15 @@ $('#fg').onchange=async e=>{gold=JSON.parse(await leer(e.target.files[0]))};$('#
 $('#demo').onclick=()=>{gold=DEMO;evaluar()};
 $('#dl1').onclick=()=>{if(!wins.length)return;const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(wins.map(({cls,...w})=>w),null,2)],{type:'application/json'}));a.download='ventanas.json';a.click()};
 /* ---- Resultados del proyecto ---- */
-const PROY={res:[["Cazados por la Ley (MX)",61,12,27,211],["The Eternaut (AR)",2,50,1,6],["Uno Más (CO)",29,15,23,32]],
-met:[["MX",.663,.1961,.3027,311],["AR",.6494,.8475,.7353,59],["CO",.451,.2323,.3067,99],["NEUTRO",0,0,0,0]],
-M:[[61,12,27,211],[2,50,1,6],[29,15,23,32],[0,0,0,0]],
-top:[["México","diminutivos",120],["Colombia","usted",83],["Argentina","voseo verbal",63],["Argentina","imperativos voseantes",38],["Colombia","voseo colombiano",28],["Argentina","vos",21],["Argentina","dale",18],["Argentina","che",17],["México","compa",10],["México","ahorita",9],["Argentina","viste",7],["Colombia","qué pena",6]]};
+const PROY={res:[],met:[],M:[[0,0,0,0],[0,0,0,0],[0,0,0,0],[0,0,0,0]],top:[]};
 const PC={México:'MX',Argentina:'AR',Colombia:'CO'};
-function renderProy(){const P=PROY,f=v=>(100*v).toFixed(1)+'%',ms=P.met.filter(x=>x[4]>0),macro=ms.reduce((a,x)=>a+x[3],0)/(ms.length||1),n=P.met.reduce((a,x)=>a+x[4],0),acc=P.M.reduce((s,r,i)=>s+r[i],0)/(n||1);
+function renderProy(){const P=PROY;if(!P.res.length&&!P.met.length){$('#k4').innerHTML='<span class="mut">Sin datos todavía: mirá el estado de carga o subí los CSV.</span>';['c4a','c4b','c4c','c4d'].forEach(x=>$('#'+x).innerHTML='');return}
+ const f=v=>(100*v).toFixed(1)+'%',ms=P.met.filter(x=>x[4]>0),macro=ms.reduce((a,x)=>a+x[3],0)/(ms.length||1),n=P.met.reduce((a,x)=>a+x[4],0),acc=P.M.reduce((s,r,i)=>s+r[i],0)/(n||1);
  $('#k4').innerHTML=`<div><b>${n}</b>ventanas</div><div><b>${f(macro)}</b>Macro-F1 (clases con soporte)</div><div><b>${f(acc)}</b>Accuracy</div>`;
  stack($('#c4a'),P.res.map(r=>({l:r[0],v:{MX:r[1],AR:r[2],CO:r[3],NEUTRO:r[4]}})));
  bars($('#c4b'),P.met.map(x=>x[0]),[{n:'Precisión',c:'#7fe9d3',v:P.met.map(x=>x[1])},{n:'Recall',c:'#14b8a6',v:P.met.map(x=>x[2])},{n:'F1',c:'#0b7f78',v:P.met.map(x=>x[3])}],{max:1,fmt:v=>Math.round(v*100)+'%'});
  heat($('#c4c'),P.M);
- bars($('#c4d'),P.top.map(x=>`${x[1]} (${PC[x[0]]||x[0]})`),[{n:'veces',c:P.top.map(x=>C[PC[x[0]]]||C.NEUTRO),v:P.top.map(x=>x[2])}],{height:350,plotLeft:62,bottom:120,viewBoxLeft:-10})}
+ hbars($('#c4d'),P.top.map(x=>`${x[1]} (${PC[x[0]]||x[0]})`),P.top.map(x=>x[2]),P.top.map(x=>C[PC[x[0]]]||C.NEUTRO))}
 const csv=t=>{t=t.replace(/^\uFEFF/,'').trim();const R=[];let r=[],c='',q=false;for(let i=0;i<t.length;i++){const ch=t[i];if(q){if(ch=='"'){if(t[i+1]=='"'){c+='"';i++}else q=false}else c+=ch}else if(ch=='"')q=true;else if(ch==','){r.push(c);c=''}else if(ch=='\n'||ch=='\r'){if(ch=='\r'&&t[i+1]=='\n')i++;r.push(c);R.push(r);r=[];c=''}else c+=ch}r.push(c);R.push(r);return R};
 const obj=(h,b)=>b.map(x=>Object.fromEntries(h.map((k,i)=>[k,x[i]])));
 const LLM={ver:null,comp:null,met:{},mat:{}};
@@ -248,9 +259,25 @@ function renderLLM(){const v=LLM.ver;
   $('#tb5b').innerHTML='<tr><th>Sistema</th><th>Macro-F1</th><th>IC 95 %</th><th>Weighted-F1</th><th>Accuracy</th><th>Kappa</th><th>Sin predicción</th></tr>'+LLM.comp.map(r=>`<tr><td>${esc(r.sistema)}</td><td>${(100*r.macro_f1).toFixed(1)}%</td><td>${(100*r.ic95_bajo).toFixed(1)}–${(100*r.ic95_alto).toFixed(1)}%</td><td>${(100*r.weighted_f1).toFixed(1)}%</td><td>${(100*r.accuracy).toFixed(1)}%</td><td>${(+r.kappa).toFixed(2)}</td><td>${r.sin_prediccion}</td></tr>`).join('')}
  if(sys.length)bars($('#c5c'),K,sys.map((s,i)=>({n:nm(s),c:SC[i%4],v:K.map(k=>+((LLM.met[s].find(x=>x.clase==k)||{}).f1)||0)})),{max:1,fmt:pc});
  const ms=Object.keys(LLM.mat).sort();$('#c5d').innerHTML=ms.map((s,i)=>`<div><b>${esc(nm(s))}</b><div id="hm5_${i}"></div></div>`).join('');ms.forEach((s,i)=>heat($('#hm5_'+i),LLM.mat[s]))}
-async function autoCargar(){const F=['resumen_por_pelicula','metricas_evaluacion','matriz_confusion','frecuencias_marcadores','veredicto_por_pelicula','comparacion_sistemas','metricas_llm','metricas_diccionario','matriz_confusion_llm','matriz_confusion_diccionario'];let n=0;
- for(const base of['output/','modulo_V_pruebas/output/'])for(const f of F){try{const r=await fetch(base+f+'.csv');if(r.ok&&!(r.headers.get('content-type')||'').includes('html')){ingest(f+'.csv',await r.text());n++}}catch(e){}}
- if(n){renderProy();renderLLM()}}
+async function autoCargar(){const F=['resumen_por_pelicula','metricas_evaluacion','matriz_confusion','frecuencias_marcadores','veredicto_por_pelicula','comparacion_sistemas','metricas_llm','metricas_diccionario','matriz_confusion_llm','matriz_confusion_diccionario'],bases=['modulo_V_pruebas/output/','output/'],est=[];let n=0;
+ for(const f of F){let ok=false;
+  for(const base of bases){try{const r=await fetch(base+f+'.csv?v='+Date.now(),{cache:'no-store'});
+   if(r.ok&&!(r.headers.get('content-type')||'').includes('html')){ingest(f+'.csv',await r.text());n++;ok=true;const lm=r.headers.get('last-modified');
+    est.push(`✔ ${f}.csv <span class="mut">(${base}${lm?' · modificado '+new Date(lm).toLocaleString('es-AR'):''})</span>`);break}}catch(e){}}
+  if(!ok)est.push(`✘ <span class="mut">${f}.csv no encontrado</span>`)}
+ $('#st4').innerHTML=est.join('<br>')+(n?'':'<br><b>No se cargó ningún CSV.</b> Verificá que estén en <code>modulo_V_pruebas/output/</code> del repo (con commit y push). Si abriste el archivo con doble clic, el navegador bloquea la lectura: usá GitHub Pages o subí los CSV a mano.');
+ $('#dt4').querySelector('summary').textContent=`Estado de carga (${n} de ${F.length} archivos)`;if(!n)$('#dt4').open=true;
+ renderProy();renderLLM()}
+/* ---- veredicto por película y prueba de texto ---- */
+function vdTd(v){const m=v.MX+v.AR+v.CO,mm=+$('#mm').value||5,uv=(+$('#uv').value||50)/100,mv=(+$('#mv').value||15)/100;let r;
+ if(m<mm)r=['INDETERMINADO',`solo ${m} ventanas con marcas`];
+ else{const o=['MX','AR','CO'].sort((a,b)=>v[b]-v[a]),p1=v[o[0]]/m,p2=v[o[1]]/m;r=p1>=uv&&p1-p2>=mv?[o[0],`${Math.round(100*p1)}% de las marcadas`]:['INDETERMINADO','sin predominio claro']}
+ return `<td><b>${r[0]}</b> <span class="mut">${r[1]}</span></td>`}
+$('#ct').onclick=()=>{const L=$('#tx').value.split(/\n+/).map(limpiar).filter(Boolean);if(!L.length){$('#r5').innerHTML='';return}
+ const lex=getLex(),um=+$('#um').value||1,ma=+$('#ma').value||0,T=classify(L.join(' '),lex,um,ma);
+ $('#r5').innerHTML=`<div class="card"><h2>Texto completo</h2><div class="kpi"><div><b style="color:${C[T.cls]}">${T.cls}</b>variante</div>`+['MX','AR','CO'].map(p=>`<div><b>${T.sc[p]}</b>puntos ${p}</div>`).join('')+'</div></div><div class="card"><h2>Línea por línea</h2>'
+  +L.map(l=>{const r=classify(l,lex,um,ma);return`<p><b style="color:${C[r.cls]}">${r.cls}</b> ${esc(l)}<br>`+[...new Set(r.hits.map(x=>x.p+'·'+x.term))].map(x=>`<mark>${esc(x)}</mark>`).join(' ')+'</p>'}).join('')
+  +'<p class="mut">Una línea corta rara vez alcanza el umbral; mirá el resultado del texto completo.</p></div>'};
 renderProy();renderLLM();autoCargar();
 recalc();
 </script>
