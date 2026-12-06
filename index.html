@@ -109,7 +109,7 @@ function ventanas(subs,tam,sol){const paso=tam-sol,R=[];let i=0;while(i<subs.len
 function bars(el,labels,series,o={}){const W=640,H=250,m={l:42,b:48,t:12,r:8},pw=W-m.l-m.r,ph=H-m.t-m.b,fmt=o.fmt||(v=>Number.isInteger(v)?v:v.toFixed(2));
  const mx=o.max||Math.max(1,...series.flatMap(s=>s.v)),g=pw/labels.length,bw=Math.min(38,g*.8/series.length);
  let s=series.length>1?'<div class="leg">'+series.map(x=>`<span><i style="background:${x.c}"></i>${x.n}</span>`).join('')+'</div>':'';
- s+=`<svg viewBox="0 0 ${W} ${H}">`;
+ s+=`<svg viewBox="-10 0 ${W} ${H}">`;
  for(let i=0;i<=4;i++){const y=m.t+ph*(1-i/4);s+=`<line x1="${m.l}" x2="${W-m.r}" y1="${y}" y2="${y}" stroke="var(--line)"/><text x="${m.l-6}" y="${y+4}" text-anchor="end" class="t">${fmt(mx*i/4)}</text>`}
  labels.forEach((l,i)=>{const x0=m.l+g*i+(g-bw*series.length)/2,cx=m.l+g*i+g/2;
   series.forEach((se,j)=>{const v=se.v[i],h=ph*v/mx,c=Array.isArray(se.c)?se.c[i]:se.c;s+=`<rect x="${x0+bw*j}" y="${m.t+ph-h}" width="${bw-2}" height="${h}" rx="3" fill="${c}"><title>${esc(l)}: ${fmt(v)}</title></rect>`});

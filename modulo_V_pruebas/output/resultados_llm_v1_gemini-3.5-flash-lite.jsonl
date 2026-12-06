@@ -468,3 +468,127 @@
 {"id": "Uno Más_Colombia_0096", "variante": "NEUTRO", "confianza": 0.4, "evidencias": [], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
 {"id": "Uno Más_Colombia_0097", "variante": "NEUTRO", "confianza": 0.0, "evidencias": [], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
 {"id": "Uno Más_Colombia_0098", "variante": "NEUTRO", "confianza": 1.0, "evidencias": [], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0041", "variante": "MX", "confianza": 0.95, "evidencias": ["ahorita", "mi compadre", "a lo mejor"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0021", "variante": "MX", "confianza": 0.85, "evidencias": ["son muy perros"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0040", "variante": "NEUTRO", "confianza": 0.6, "evidencias": [], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0036", "variante": "NEUTRO", "confianza": 0.6, "evidencias": [], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0043", "variante": "MX", "confianza": 0.95, "evidencias": ["compadre", "no tenía de otra", "desmadre"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0046", "variante": "MX", "confianza": 0.85, "evidencias": ["cabrón", "capitán"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0048", "variante": "CO", "confianza": 0.85, "evidencias": ["de una vez", "se la voy a poner más"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0045", "variante": "MX", "confianza": 0.95, "evidencias": ["cabrón", "madriza"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0049", "variante": "MX", "confianza": 0.95, "evidencias": ["orita", "cabrón", "cabroncito"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0068", "variante": "MX", "confianza": 0.95, "evidencias": ["romper su madre", "don aurelio"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0070", "variante": "MX", "confianza": 0.95, "evidencias": ["cabrón"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0074", "variante": "NEUTRO", "confianza": 0.8, "evidencias": [], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0073", "variante": "NEUTRO", "confianza": 0.8, "evidencias": [], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0044", "variante": "CO", "confianza": 0.85, "evidencias": ["compadre", "jc", "avísale", "dile"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0075", "variante": "CO", "confianza": 0.85, "evidencias": ["capitán", "usted cree", "si usted me usted", "se va conmigo", "tú quieres"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0076", "variante": "MX", "confianza": 0.9, "evidencias": ["chíngate"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0099", "variante": "MX", "confianza": 0.95, "evidencias": ["ahorita"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0077", "variante": "MX", "confianza": 0.85, "evidencias": ["cabrón", "mi capitán", "echarle a perder su fiesta"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0098", "variante": "MX", "confianza": 0.85, "evidencias": ["patrón", "echarnos a la bolsa"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0100", "variante": "NEUTRO", "confianza": 1.0, "evidencias": [], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0103", "variante": "MX", "confianza": 0.95, "evidencias": ["madre ya me está aburriendo", "ah cabrón"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0078", "error": "RateLimitError", "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0102", "error": "RateLimitError", "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0104", "error": "RateLimitError", "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0105", "error": "RateLimitError", "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0106", "error": "RateLimitError", "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0108", "error": "RateLimitError", "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0128", "error": "RateLimitError", "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0130", "error": "RateLimitError", "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0134", "variante": "MX", "confianza": 0.95, "evidencias": ["darles en su madre", "primo"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0155", "variante": "MX", "confianza": 0.99, "evidencias": ["órale", "échenle ganas", "cabrón", "a toda madre"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0158", "variante": "MX", "confianza": 0.95, "evidencias": ["ya valió madre", "se nos pelaron de aquí"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0131", "error": "RateLimitError", "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0159", "variante": "NEUTRO", "confianza": 0.8, "evidencias": [], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0160", "variante": "MX", "confianza": 0.85, "evidencias": ["profos"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0162", "variante": "NEUTRO", "confianza": 0.4, "evidencias": [], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0163", "variante": "MX", "confianza": 0.95, "evidencias": ["mañosos", "compadre"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0165", "variante": "NEUTRO", "confianza": 0.8, "evidencias": [], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0184", "variante": "MX", "confianza": 0.85, "evidencias": ["compa", "comandante", "federación"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0132", "error": "RateLimitError", "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0187", "variante": "MX", "confianza": 0.95, "evidencias": ["cabrones", "jalamos", "compadre"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0189", "variante": "MX", "confianza": 0.95, "evidencias": ["chingada", "compadre"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0133", "error": "RateLimitError", "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0190", "variante": "NEUTRO", "confianza": 0.6, "evidencias": [], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0191", "variante": "NEUTRO", "confianza": 0.6, "evidencias": [], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0210", "variante": "MX", "confianza": 0.95, "evidencias": ["cabroncito", "la chingada", "cabrón"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0214", "variante": "MX", "confianza": 0.85, "evidencias": ["cabrones", "teniente"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0192", "variante": "MX", "confianza": 0.9, "evidencias": ["cabrón", "compadre"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0215", "variante": "CO", "confianza": 0.85, "evidencias": ["don ricardo", "qué noticias me tiene", "tengo una chica que puede confiar en ella"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0161", "variante": "CO", "confianza": 0.85, "evidencias": ["patrón", "comandante", "capitán reyes", "lo comunico con el"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0216", "variante": "MX", "confianza": 0.95, "evidencias": ["don ricardo", "a chingar a la mafia le entras o no"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0212", "error": "RateLimitError", "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0217", "error": "RateLimitError", "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0238", "error": "RateLimitError", "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0240", "error": "RateLimitError", "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0241", "error": "RateLimitError", "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0242", "error": "RateLimitError", "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0243", "error": "RateLimitError", "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0244", "error": "RateLimitError", "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0266", "variante": "NEUTRO", "confianza": 0.0, "evidencias": [], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0269", "variante": "MX", "confianza": 0.85, "evidencias": ["el pedo que dice"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0246", "variante": "MX", "confianza": 0.85, "evidencias": ["cabrones", "mentado"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0270", "variante": "MX", "confianza": 0.95, "evidencias": ["démoslos en la madre", "cabrón"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0272", "variante": "NEUTRO", "confianza": 0.8, "evidencias": [], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0271", "variante": "MX", "confianza": 0.85, "evidencias": ["gabino", "pues no lo sé", "por lo pronto"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0296", "variante": "MX", "confianza": 0.85, "evidencias": ["pues échale", "hija"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0297", "variante": "MX", "confianza": 0.85, "evidencias": ["méndigo"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0298", "variante": "NEUTRO", "confianza": 0.0, "evidencias": [], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0300", "variante": "CO", "confianza": 0.85, "evidencias": ["mija"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0264", "variante": "NEUTRO", "confianza": 0.8, "evidencias": [], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0268", "variante": "MX", "confianza": 0.95, "evidencias": ["compadre", "cabrón", "pedo"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0301", "variante": "MX", "confianza": 0.95, "evidencias": ["hija de tigre pintita", "chamaca", "ántele pues"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0302", "variante": "MX", "confianza": 0.95, "evidencias": ["mija", "ándele", "échale ganas", "méndigo"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0303", "variante": "MX", "confianza": 0.85, "evidencias": ["a poco", "hija de pintito"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "NoteGPT_Subtitles_Cazados por la Ley_mexicano_0304", "variante": "NEUTRO", "confianza": 0.8, "evidencias": [], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "The Eternaut S01E01_Argentina_0016", "variante": "AR", "confianza": 0.95, "evidencias": ["vení", "tano", "vosé", "poroto"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "The Eternaut S01E01_Argentina_0013", "variante": "AR", "confianza": 0.95, "evidencias": ["mirá", "tano", "san telmo", "callate", "atorrante"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "The Eternaut S01E01_Argentina_0020", "variante": "AR", "confianza": 0.95, "evidencias": ["hacé", "mala mía", "che", "avisá"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "The Eternaut S01E01_Argentina_0019", "variante": "AR", "confianza": 0.99, "evidencias": ["qué cagada che", "boludo", "dejate de joder", "al mazo", "che es buenísima esta"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "The Eternaut S01E01_Argentina_0022", "variante": "AR", "confianza": 0.95, "evidencias": ["fijás", "fijate", "che", "luquitas"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "The Eternaut S01E01_Argentina_0025", "variante": "AR", "confianza": 0.95, "evidencias": ["querés", "luqui", "vos", "dale"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "The Eternaut S01E01_Argentina_0021", "error": "RateLimitError", "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "The Eternaut S01E01_Argentina_0023", "error": "RateLimitError", "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "The Eternaut S01E01_Argentina_0030", "error": "RateLimitError", "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "The Eternaut S01E01_Argentina_0024", "error": "RateLimitError", "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "The Eternaut S01E01_Argentina_0046", "error": "RateLimitError", "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "The Eternaut S01E01_Argentina_0048", "error": "RateLimitError", "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "The Eternaut S01E01_Argentina_0049", "error": "RateLimitError", "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "The Eternaut S01E01_Argentina_0050", "error": "RateLimitError", "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "The Eternaut S01E01_Argentina_0052", "variante": "AR", "confianza": 0.95, "evidencias": ["a lo de elena", "podés", "armemos"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "The Eternaut S01E01_Argentina_0054", "variante": "AR", "confianza": 0.95, "evidencias": ["qué hacés", "tano", "vos", "te la colgás", "no te jode", "quilombo"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "Uno Más_Colombia_0017", "variante": "NEUTRO", "confianza": 0.2, "evidencias": [], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "The Eternaut S01E01_Argentina_0053", "variante": "AR", "confianza": 0.95, "evidencias": ["tenés", "ponete"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "Uno Más_Colombia_0015", "variante": "CO", "confianza": 0.85, "evidencias": ["patrón", "muchachos de la mina", "bueno señor"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "Uno Más_Colombia_0020", "variante": "NEUTRO", "confianza": 0.0, "evidencias": [], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "Uno Más_Colombia_0018", "variante": "CO", "confianza": 0.95, "evidencias": ["bogotá", "mire", "ustedes"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "Uno Más_Colombia_0022", "variante": "CO", "confianza": 0.85, "evidencias": ["bogotá", "hermano", "oiga", "miguel"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "Uno Más_Colombia_0021", "variante": "CO", "confianza": 0.85, "evidencias": ["muestre la maleta", "az el miso que"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "Uno Más_Colombia_0019", "variante": "CO", "confianza": 0.85, "evidencias": ["patrón", "no le haan abrir la puerta"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "Uno Más_Colombia_0023", "variante": "AR", "confianza": 0.85, "evidencias": ["decírtelo"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "Uno Más_Colombia_0024", "variante": "CO", "confianza": 0.98, "evidencias": ["bogotá", "pana", "la vaina", "venezolano", "colombiano", "chontaduro"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "Uno Más_Colombia_0025", "variante": "CO", "confianza": 0.95, "evidencias": ["chocó", "compadre", "mi hermano", "desde venezuela"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "Uno Más_Colombia_0026", "variante": "NEUTRO", "confianza": 0.4, "evidencias": [], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "Uno Más_Colombia_0027", "variante": "CO", "confianza": 0.95, "evidencias": ["bogotá", "coge", "compadre", "mi hermano"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "Uno Más_Colombia_0039", "variante": "CO", "confianza": 0.85, "evidencias": ["recoja", "reportando la novedad", "solicito una patrulla"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "Uno Más_Colombia_0043", "variante": "CO", "confianza": 0.95, "evidencias": ["papi", "dos cuadras no más", "allí no más", "de una", "ve cómo es que es"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "Uno Más_Colombia_0046", "variante": "CO", "confianza": 0.95, "evidencias": ["de pronto", "un man", "morocho", "doñita", "hij de"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "The Eternaut S01E01_Argentina_0051", "error": "RateLimitError", "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "Uno Más_Colombia_0049", "variante": "CO", "confianza": 0.95, "evidencias": ["papi", "mi rey", "biscocho", "vení", "regálame", "candelita", "bizcocho", "negro bello"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "Uno Más_Colombia_0047", "error": "RateLimitError", "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "Uno Más_Colombia_0048", "error": "RateLimitError", "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "Uno Más_Colombia_0050", "error": "RateLimitError", "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "Uno Más_Colombia_0053", "error": "RateLimitError", "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "Uno Más_Colombia_0070", "error": "RateLimitError", "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "Uno Más_Colombia_0073", "error": "RateLimitError", "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "Uno Más_Colombia_0076", "error": "RateLimitError", "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "Uno Más_Colombia_0078", "error": "RateLimitError", "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "Uno Más_Colombia_0080", "variante": "CO", "confianza": 0.95, "evidencias": ["parcero", "hágale", "acordate", "papito", "papá"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "Uno Más_Colombia_0083", "variante": "CO", "confianza": 0.85, "evidencias": ["pues", "mijo"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "Uno Más_Colombia_0084", "variante": "CO", "confianza": 0.85, "evidencias": ["mijo", "qué cosa tan terrible", "sírveme uno un de las rocas", "la tensión a 1"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "Uno Más_Colombia_0085", "variante": "CO", "confianza": 0.85, "evidencias": ["me hace el favor te", "soliendo"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "Uno Más_Colombia_0082", "variante": "CO", "confianza": 0.85, "evidencias": ["mijo", "cierto", "con base"], "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "Uno Más_Colombia_0079", "error": "RateLimitError", "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}
+{"id": "Uno Más_Colombia_0081", "error": "ValueError: Extra data: line 1 column 83 (char 82)", "modelo": "gemini-3.5-flash-lite", "prompt_id": "v1"}

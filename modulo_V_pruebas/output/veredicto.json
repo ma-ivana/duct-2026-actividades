@@ -1,0 +1,71 @@
+{
+  "parametros": {
+    "umbral": 0.5,
+    "margen": 0.15,
+    "min_marcadas": 5,
+    "conf_min": 0.0,
+    "entrada": "resultados_llm_v1_gemini-3.5-flash-lite.json"
+  },
+  "peliculas": [
+    {
+      "pelicula": "NoteGPT_Subtitles_Cazados por la Ley_mexicano",
+      "ventanas": 292,
+      "MX": 170,
+      "AR": 0,
+      "CO": 22,
+      "NEUTRO": 100,
+      "pct_MX": 58.2,
+      "pct_AR": 0.0,
+      "pct_CO": 7.5,
+      "pct_NEUTRO": 34.2,
+      "pct_con_marcas": 65.8,
+      "errores": 19,
+      "bajadas_a_neutro_por_confianza": 0,
+      "veredicto": "MX",
+      "proporcion_lider": 0.885,
+      "motivo": "ok",
+      "esperado": "",
+      "acierta": ""
+    },
+    {
+      "pelicula": "The Eternaut S01E01_Argentina",
+      "ventanas": 50,
+      "MX": 0,
+      "AR": 49,
+      "CO": 0,
+      "NEUTRO": 1,
+      "pct_MX": 0.0,
+      "pct_AR": 98.0,
+      "pct_CO": 0.0,
+      "pct_NEUTRO": 2.0,
+      "pct_con_marcas": 98.0,
+      "errores": 9,
+      "bajadas_a_neutro_por_confianza": 0,
+      "veredicto": "AR",
+      "proporcion_lider": 1.0,
+      "motivo": "ok",
+      "esperado": "",
+      "acierta": ""
+    },
+    {
+      "pelicula": "Uno Más_Colombia",
+      "ventanas": 89,
+      "MX": 2,
+      "AR": 4,
+      "CO": 67,
+      "NEUTRO": 16,
+      "pct_MX": 2.2,
+      "pct_AR": 4.5,
+      "pct_CO": 75.3,
+      "pct_NEUTRO": 18.0,
+      "pct_con_marcas": 82.0,
+      "errores": 10,
+      "bajadas_a_neutro_por_confianza": 0,
+      "veredicto": "CO",
+      "proporcion_lider": 0.918,
+      "motivo": "ok",
+      "esperado": "",
+      "acierta": ""
+    }
+  ]
+}
