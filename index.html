@@ -79,6 +79,13 @@ section{display:none}section.on{display:block}
   <p class="mut">⚠ <code>pais_real</code> es el país de la película, así que todas sus ventanas cuentan como MX, AR o CO y NEUTRO queda con soporte 0. Los resultados miden "detectar el origen de la película", no "la ventana tiene marcas". Para métricas por ventana hace falta anotar a mano una muestra con NEUTRO incluido.</p></div>
  <div class="card"><h2>Matriz de confusión</h2><div id="c4c"></div></div>
  <div class="card"><h2>Marcadores más frecuentes</h2><div id="c4d"></div></div>
+ <div class="card"><h2>LLM · veredicto por película</h2>
+  <p class="mut" id="n5">Todavía no hay resultados del LLM. Corré <code>clasificador_llm.py</code> y <code>veredicto.py</code> y subí <code>veredicto_por_pelicula.csv</code>. Si publicás los CSV de <code>output/</code> en el repo, la página los busca sola.</p>
+  <div id="c5a"></div><div style="overflow-x:auto"><table id="tb5"></table></div></div>
+ <div class="card"><h2>Diccionario vs LLM · contra el gold anotado</h2>
+  <p class="mut">Salida de <code>evaluar_llm.py</code>: <code>comparacion_sistemas.csv</code>, <code>metricas_&lt;sistema&gt;.csv</code> y <code>matriz_confusion_&lt;sistema&gt;.csv</code>.</p>
+  <div id="c5b"></div><div style="overflow-x:auto"><table id="tb5b"></table></div>
+  <h2 style="margin-top:16px">F1 por clase</h2><div id="c5c"></div><div id="c5d" class="g3"></div></div>
 </section>
 </main>
 <script>
@@ -217,14 +224,34 @@ function renderProy(){const P=PROY,f=v=>(100*v).toFixed(1)+'%',ms=P.met.filter(x
  bars($('#c4b'),P.met.map(x=>x[0]),[{n:'Precisión',c:'#7fe9d3',v:P.met.map(x=>x[1])},{n:'Recall',c:'#14b8a6',v:P.met.map(x=>x[2])},{n:'F1',c:'#0b7f78',v:P.met.map(x=>x[3])}],{max:1,fmt:v=>Math.round(v*100)+'%'});
  heat($('#c4c'),P.M);
  bars($('#c4d'),P.top.map(x=>`${x[1]} (${PC[x[0]]||x[0]})`),[{n:'veces',c:P.top.map(x=>C[PC[x[0]]]||C.NEUTRO),v:P.top.map(x=>x[2])}])}
-const csv=t=>t.replace(/^\uFEFF/,'').trim().split(/\r?\n/).map(l=>l.split(','));
-$('#f4').onchange=async e=>{for(const f of e.target.files){const r=csv(await leer(f)),h=r[0],b=r.slice(1),n=f.name;
- if(/resumen_por_pelicula/.test(n))PROY.res=b.map(x=>[x[0],...K.map(k=>+x[h.indexOf('cantidad_'+k)])]);
+const csv=t=>{t=t.replace(/^\uFEFF/,'').trim();const R=[];let r=[],c='',q=false;for(let i=0;i<t.length;i++){const ch=t[i];if(q){if(ch=='"'){if(t[i+1]=='"'){c+='"';i++}else q=false}else c+=ch}else if(ch=='"')q=true;else if(ch==','){r.push(c);c=''}else if(ch=='\n'||ch=='\r'){if(ch=='\r'&&t[i+1]=='\n')i++;r.push(c);R.push(r);r=[];c=''}else c+=ch}r.push(c);R.push(r);return R};
+const obj=(h,b)=>b.map(x=>Object.fromEntries(h.map((k,i)=>[k,x[i]])));
+const LLM={ver:null,comp:null,met:{},mat:{}};
+function ingest(n,t){const r=csv(t),h=r[0],b=r.slice(1).filter(x=>x.length>1);let m;
+ if(/^veredicto_por_pelicula\.csv$/i.test(n))LLM.ver=obj(h,b);
+ else if(/^comparacion_sistemas\.csv$/i.test(n))LLM.comp=obj(h,b);
+ else if(m=n.match(/^metricas_(?!evaluacion)(.+)\.csv$/i))LLM.met[m[1].toLowerCase()]=obj(h,b);
+ else if(m=n.match(/^matriz_confusion_(.+)\.csv$/i))LLM.mat[m[1].toLowerCase()]=K.map(k=>{const x=b.find(y=>y[0]==k);return x?x.slice(1,5).map(Number):[0,0,0,0]});
+ else if(/resumen_por_pelicula/.test(n))PROY.res=b.map(x=>[x[0],...K.map(k=>+x[h.indexOf('cantidad_'+k)])]);
  else if(/metricas_evaluacion/.test(n))PROY.met=b.map(x=>[x[0],+x[1],+x[2],+x[3],+x[4]]);
  else if(/matriz_confusion/.test(n))PROY.M=b.map(x=>x.slice(1).map(Number));
  else if(/frecuencias_marcadores/.test(n)){const c={};b.forEach(x=>{const k=x[h.indexOf('pais')]+'|'+x[h.indexOf('marcador')];c[k]=(c[k]||0)+1});PROY.top=Object.entries(c).sort((a,b)=>b[1]-a[1]).slice(0,12).map(([k,v])=>[...k.split('|'),v])}}
- renderProy()};
-renderProy();
+$('#f4').onchange=async e=>{for(const f of e.target.files)ingest(f.name,await leer(f));renderProy();renderLLM()};
+/* ---- LLM ---- */
+const SC=['#7fe9d3','#0b7f78','#38bdf8','#f4b740'],pc=v=>Math.round(v*100)+'%';
+function renderLLM(){const v=LLM.ver;
+ if(v&&v.length){$('#n5').style.display='none';
+  stack($('#c5a'),v.map(r=>({l:r.pelicula,v:{MX:+r.MX,AR:+r.AR,CO:+r.CO,NEUTRO:+r.NEUTRO}})));
+  $('#tb5').innerHTML='<tr><th>Película</th><th>Ventanas</th><th>% con marcas</th><th>Veredicto</th><th>Esperado</th><th></th></tr>'+v.map(r=>`<tr><td>${esc(r.pelicula)}</td><td>${r.ventanas}</td><td>${r.pct_con_marcas}%</td><td><b>${esc(r.veredicto)}</b></td><td>${esc(r.esperado||'—')}</td><td>${r.acierta=='si'?'✔':r.acierta=='no'?'✘':''}</td></tr>`).join('')}
+ const nom=Object.fromEntries((LLM.comp||[]).map(r=>[r.sistema.toLowerCase().replace(/ /g,'_'),r.sistema])),sys=Object.keys(LLM.met).sort(),nm=s=>nom[s]||(s=='llm'?'LLM':s.charAt(0).toUpperCase()+s.slice(1));
+ if(LLM.comp&&LLM.comp.length){bars($('#c5b'),['Macro-F1','Weighted-F1','Accuracy'],LLM.comp.map((r,i)=>({n:r.sistema,c:SC[i%4],v:[+r.macro_f1,+r.weighted_f1,+r.accuracy]})),{max:1,fmt:pc});
+  $('#tb5b').innerHTML='<tr><th>Sistema</th><th>Macro-F1</th><th>IC 95 %</th><th>Weighted-F1</th><th>Accuracy</th><th>Kappa</th><th>Sin predicción</th></tr>'+LLM.comp.map(r=>`<tr><td>${esc(r.sistema)}</td><td>${(100*r.macro_f1).toFixed(1)}%</td><td>${(100*r.ic95_bajo).toFixed(1)}–${(100*r.ic95_alto).toFixed(1)}%</td><td>${(100*r.weighted_f1).toFixed(1)}%</td><td>${(100*r.accuracy).toFixed(1)}%</td><td>${(+r.kappa).toFixed(2)}</td><td>${r.sin_prediccion}</td></tr>`).join('')}
+ if(sys.length)bars($('#c5c'),K,sys.map((s,i)=>({n:nm(s),c:SC[i%4],v:K.map(k=>+((LLM.met[s].find(x=>x.clase==k)||{}).f1)||0)})),{max:1,fmt:pc});
+ const ms=Object.keys(LLM.mat).sort();$('#c5d').innerHTML=ms.map((s,i)=>`<div><b>${esc(nm(s))}</b><div id="hm5_${i}"></div></div>`).join('');ms.forEach((s,i)=>heat($('#hm5_'+i),LLM.mat[s]))}
+async function autoCargar(){const F=['resumen_por_pelicula','metricas_evaluacion','matriz_confusion','frecuencias_marcadores','veredicto_por_pelicula','comparacion_sistemas','metricas_llm','metricas_diccionario','matriz_confusion_llm','matriz_confusion_diccionario'];let n=0;
+ for(const base of['output/','modulo_V_pruebas/output/'])for(const f of F){try{const r=await fetch(base+f+'.csv');if(r.ok&&!(r.headers.get('content-type')||'').includes('html')){ingest(f+'.csv',await r.text());n++}}catch(e){}}
+ if(n){renderProy();renderLLM()}}
+renderProy();renderLLM();autoCargar();
 recalc();
 </script>
 </body>
