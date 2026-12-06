@@ -6,3 +6,4 @@ __pycache__/
 .env
 .env.*
 !.env.example
+files_en_modulo_V.txt
