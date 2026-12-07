@@ -118,18 +118,18 @@ Ejecutar desde `modulo_V_pruebas/`. Cada paso usa lo generado por el anterior.
 |---|---|---|---|
 | 0 | `pytest` | Verifica que el código funciona | – |
 | 1 | `python src/preprocesar.py` | Limpia cada `.txt` | `output/json/*.json`, `resumen_preprocesamiento.csv` |
-| 2 | `python src/ventanas.py` | Arma las ventanas (`--tam 10 --solape 0` por defecto) | `output/ventanas.json`, `data/subtitulos.json`, `ventanas_resumen.csv` |
-| 3 | `python src/main.py` | Clasifica con el diccionario | `resultados_dialectales.json`, `resumen_dialectal.csv`, `frecuencias_marcadores.csv`, `resumen_por_pelicula.csv` |
-| 3b | `python src/agregar_pais_real.py` | Completa la columna `pais_real` de `resumen_dialectal.csv` deduciéndola del nombre de la película (`main.py` la borra en cada corrida) | `resumen_dialectal.csv` actualizado |
+| 2 | `python src/ventanas.py` | Arma las ventanas (`--tam 10 --solape 0` por defecto) | `output/ventanas.json`, `data/subtitulos.json`, `output/ventanas_resumen.csv` |
+| 3 | `python src/main.py` | Clasifica con el diccionario | `output/resultados_dialectales.json`, `output/resumen_dialectal.csv`, `output/frecuencias_marcadores.csv`, `output/resumen_por_pelicula.csv` |
+| 3a | `python src/agregar_pais_real.py` | Completa la columna `pais_real` de `resumen_dialectal.csv` deduciéndola del nombre de la película (`main.py` la borra en cada ejecución) | `output/resumen_dialectal.csv` actualizado |
+| 3b | `python src/evaluar_modelo.py` | Evaluación original del diccionario contra `pais_real` (país de la película) | `output/metricas_evaluacion.csv`, `output/matriz_confusion.csv`|
 | 4 | `python src/exportar_pred_diccionario.py` | Convierte el resultado del diccionario al formato común | `output/pred_diccionario.json` |
 | 5a | `python src/clasificador_llm.py --prompt v1 --limite 20` | **Prueba piloto** con 20 ventanas (se debe revisar el resultado) | `output/resultados_llm_v1_<modelo>.json/.jsonl`, `prompts_usados.json` |
 | 5b | `python src/clasificador_llm.py --prompt v1` | Todas las ventanas (volver a ejecutar reanuda el proceso si se interrumpe) | ídem |
-| 6 | `python src/veredicto.py --esperado-del-nombre` | Veredicto del LLM por película y comparación con el país conocido | `veredicto_por_pelicula.csv/.png`, `veredicto.json` |
+| 6 | `python src/veredicto.py --esperado-del-nombre` | Veredicto del LLM por película y comparación con el país conocido | `output/veredicto_por_pelicula.csv/.png`, `output/veredicto.json` |
 | 6b | `python src/veredicto.py --entrada output/pred_diccionario.json --esperado-del-nombre --salida output/veredicto_diccionario` | Lo mismo para el diccionario | `output/veredicto_diccionario/` |
 | 7 | `python src/preparar_muestra.py --n 40` | Muestra para anotar (40 por película) | `data/muestra_para_anotar.csv` |
 | – | *Anotar la columna `etiqueta` (MX / AR / CO / NEUTRO) y guardar como `data/gold_anotado.csv`* | Gold standard | – |
-| 8 | `python src/evaluar_llm.py --gold data/gold_anotado.csv --pred Diccionario=output/pred_diccionario.json --pred LLM=output/resultados_llm_v1_<modelo>.json` | Métricas por ventana, comparando ambos sistemas | `comparacion_sistemas.csv`, `metricas_<sistema>.csv`, `matriz_confusion_<sistema>.csv`, `gold_anotado.json` |
-| 9 | `python src/evaluar_modelo.py` | Evaluación original del diccionario contra `pais_real` (país de la película) | `metricas_evaluacion.csv`, `matriz_confusion.csv` |
+| 8 | `python src/evaluar_llm.py --gold data/gold_anotado.csv --pred Diccionario=output/pred_diccionario.json --pred LLM=output/resultados_llm_v1_<modelo>.json` | Métricas por ventana, comparando ambos sistemas | `output/comparacion_sistemas.csv`, `output/metricas_<sistema>.csv`, `output/matriz_confusion_<sistema>.csv`, `output/gold_anotado.json` |
 
 **Notas**
 

@@ -45,7 +45,7 @@ section{display:none}section.on{display:block}
 
 <section id="t1">
  <div class="card"><h2>Cargar subtítulos</h2>
-  <p class="mut">Subí tus .srt / .txt (mismo preprocesamiento que <code>preprocesar.py</code>) o los .json ya limpios (lista de strings).</p>
+  <p class="mut">Subir los .srt / .txt (mismo preprocesamiento que <code>preprocesar.py</code>) o los .json ya limpios (lista de strings).</p>
   <div class="row"><input id="f1" type="file" multiple accept=".srt,.txt,.json"><button class="b s" id="ej">Cargar ejemplo</button></div>
   <table id="st"></table></div>
  <div class="card"><h2>Ventanas</h2>
@@ -56,7 +56,7 @@ section{display:none}section.on{display:block}
 
 <section id="t2">
  <div class="card"><h2>Léxico por país</h2>
-  <p class="mut">Una línea por marcador: <code>término ; peso</code> (1 débil · 3 fuerte). Frases permitidas, <code>*</code> al final = prefijo. Editá libremente y volvé a clasificar.</p>
+  <p class="mut">Una línea por marcador: <code>término ; peso</code> (1 débil · 3 fuerte). Frases permitidas, <code>*</code> al final = prefijo. Editar libremente y volver a clasificar.</p>
   <div class="g3"><div><b>🇲🇽 MX</b><textarea id="lMX"></textarea></div><div><b>🇦🇷 AR</b><textarea id="lAR"></textarea></div><div><b>🇨🇴 CO</b><textarea id="lCO"></textarea></div></div>
   <div class="row">Umbral mínimo <input id="um" type="number" value="2" min="1"> Margen sobre el 2.º <input id="ma" type="number" value="1" min="0">
   Veredicto: mín. ventanas con marcas <input id="mm" type="number" value="5" min="1"> umbral % <input id="uv" type="number" value="50" min="1" max="100"> margen % <input id="mv" type="number" value="15" min="0" max="100">
@@ -74,15 +74,15 @@ section{display:none}section.on{display:block}
 </section>
 <section id="t4" class="on">
  <div class="card"><h2>Resultados del pipeline (Python)</h2>
-  <p class="mut">La página lee automáticamente los CSV de <code>modulo_V_pruebas/output/</code> del repositorio: <code>resumen_por_pelicula</code>, <code>metricas_evaluacion</code>, <code>matriz_confusion</code>, <code>frecuencias_marcadores</code> y los del LLM (<code>veredicto_por_pelicula</code>, <code>comparacion_sistemas</code>, <code>metricas_&lt;sistema&gt;</code>, <code>matriz_confusion_&lt;sistema&gt;</code>). Si algo no aparece, hacé commit y push de esos archivos o subilos a mano.</p><details class="mut" id="dt4"><summary>Estado de carga</summary><div id="st4"></div></details>
+  <p class="mut">La página lee automáticamente los CSV de <code>modulo_V_pruebas/output/</code> del repositorio: <code>resumen_por_pelicula</code>, <code>metricas_evaluacion</code>, <code>matriz_confusion</code>, <code>frecuencias_marcadores</code> y los del LLM (<code>veredicto_por_pelicula</code>, <code>comparacion_sistemas</code>, <code>metricas_&lt;sistema&gt;</code>, <code>matriz_confusion_&lt;sistema&gt;</code>). Si algo no aparece, hacer commit y push de esos archivos o subirlos manualmente.</p><details class="mut" id="dt4"><summary>Estado de carga</summary><div id="st4"></div></details>
   <div class="row"><input id="f4" type="file" multiple accept=".csv"></div><div class="kpi" id="k4"></div></div>
  <div class="card"><h2>Ventanas por variedad detectada</h2><div id="c4a"></div></div>
  <div class="card"><h2>Precisión, recall y F1 por clase</h2><div id="c4b"></div>
-  <p class="mut">⚠ <code>pais_real</code> es el país de la película, así que todas sus ventanas cuentan como MX, AR o CO y NEUTRO queda con soporte 0. Los resultados miden "detectar el origen de la película", no "la ventana tiene marcas". Para métricas por ventana hace falta anotar a mano una muestra con NEUTRO incluido.</p></div>
+  <p class="mut">⚠ <code>pais_real</code> es el país de la película, así que todas sus ventanas cuentan como MX, AR o CO y NEUTRO queda con soporte 0. Los resultados muestran el origen detectado de la película, no si las ventanas tienen marcadores dialectales. Para métricas por ventana, habría que anotar a mano una muestra que distinga los segmentos con marcas de los NEUTRO (los que no tienen marcas dialectales aunque se conozca el origen de la película).</p></div>
  <div class="card"><h2>Matriz de confusión</h2><div id="c4c"></div></div>
  <div class="card"><h2>Marcadores más frecuentes</h2><div id="c4d"></div></div>
  <div class="card"><h2>LLM · veredicto por película</h2>
-  <p class="mut" id="n5">Todavía no hay resultados del LLM. Corré <code>clasificador_llm.py</code> y <code>veredicto.py</code> y subí <code>veredicto_por_pelicula.csv</code>. Si publicás los CSV de <code>output/</code> en el repo, la página los busca sola.</p>
+  <p class="mut" id="n5">Todavía no hay resultados del LLM. Ejecutar <code>clasificador_llm.py</code> y <code>veredicto.py</code> y subir <code>veredicto_por_pelicula.csv</code>. Si se publican los CSV de <code>output/</code> en el repositorio, la página los busca automáticamente.</p>
   <div id="c5a"></div><div style="overflow-x:auto"><table id="tb5"></table></div></div>
  <div class="card"><h2>Diccionario vs LLM · contra el gold anotado</h2>
   <p class="mut">Salida de <code>evaluar_llm.py</code>: <code>comparacion_sistemas.csv</code>, <code>metricas_&lt;sistema&gt;.csv</code> y <code>matriz_confusion_&lt;sistema&gt;.csv</code>.</p>
@@ -91,7 +91,7 @@ section{display:none}section.on{display:block}
 </section>
 <section id="t5">
  <div class="card"><h2>Probar texto</h2>
-  <p class="mut">Escribí o pegá subtítulos u oraciones, una por línea. Se clasifican con el léxico y los parámetros de la pestaña 2. Todo ocurre en tu navegador: no se envía nada a ningún servidor.</p>
+  <p class="mut">Escribir o pegar subtítulos u oraciones, una por línea. Se clasifican con el léxico y los parámetros de la pestaña 2. Todo ocurre en el navegador: no se envía nada a ningún servidor.</p>
   <textarea id="tx" placeholder="che, vení que tenés que ver esto&#10;órale güey, ahorita voy a la chamba"></textarea>
   <div class="row"><button class="b" id="ct">Clasificar texto</button></div></div>
  <div id="r5"></div>
@@ -228,7 +228,7 @@ $('#dl1').onclick=()=>{if(!wins.length)return;const a=document.createElement('a'
 /* ---- Resultados del proyecto ---- */
 const PROY={res:[],met:[],M:[[0,0,0,0],[0,0,0,0],[0,0,0,0],[0,0,0,0]],top:[]};
 const PC={México:'MX',Argentina:'AR',Colombia:'CO'};
-function renderProy(){const P=PROY;if(!P.res.length&&!P.met.length){$('#k4').innerHTML='<span class="mut">Sin datos todavía: mirá el estado de carga o subí los CSV.</span>';['c4a','c4b','c4c','c4d'].forEach(x=>$('#'+x).innerHTML='');return}
+function renderProy(){const P=PROY;if(!P.res.length&&!P.met.length){$('#k4').innerHTML='<span class="mut">Sin datos todavía: ver el estado de carga o subir los CSV.</span>';['c4a','c4b','c4c','c4d'].forEach(x=>$('#'+x).innerHTML='');return}
  const f=v=>(100*v).toFixed(1)+'%',ms=P.met.filter(x=>x[4]>0),macro=ms.reduce((a,x)=>a+x[3],0)/(ms.length||1),n=P.met.reduce((a,x)=>a+x[4],0),acc=P.M.reduce((s,r,i)=>s+r[i],0)/(n||1);
  $('#k4').innerHTML=`<div><b>${n}</b>ventanas</div><div><b>${f(macro)}</b>Macro-F1 (clases con soporte)</div><div><b>${f(acc)}</b>Accuracy</div>`;
  stack($('#c4a'),P.res.map(r=>({l:r[0],v:{MX:r[1],AR:r[2],CO:r[3],NEUTRO:r[4]}})));
@@ -265,7 +265,7 @@ async function autoCargar(){const F=['resumen_por_pelicula','metricas_evaluacion
    if(r.ok&&!(r.headers.get('content-type')||'').includes('html')){ingest(f+'.csv',await r.text());n++;ok=true;const lm=r.headers.get('last-modified');
     est.push(`✔ ${f}.csv <span class="mut">(${base}${lm?' · modificado '+new Date(lm).toLocaleString('es-AR'):''})</span>`);break}}catch(e){}}
   if(!ok)est.push(`✘ <span class="mut">${f}.csv no encontrado</span>`)}
- $('#st4').innerHTML=est.join('<br>')+(n?'':'<br><b>No se cargó ningún CSV.</b> Verificá que estén en <code>modulo_V_pruebas/output/</code> del repo (con commit y push). Si abriste el archivo con doble clic, el navegador bloquea la lectura: usá GitHub Pages o subí los CSV a mano.');
+ $('#st4').innerHTML=est.join('<br>')+(n?'':'<br><b>No se cargó ningún CSV.</b> Verificar que estén en <code>modulo_V_pruebas/output/</code> del repo (con commit y push). Si se abre el archivo con doble clic, el navegador bloquea la lectura: subir los CSV a mano.');
  $('#dt4').querySelector('summary').textContent=`Estado de carga (${n} de ${F.length} archivos)`;if(!n)$('#dt4').open=true;
  renderProy();renderLLM()}
 /* ---- veredicto por película y prueba de texto ---- */
@@ -277,7 +277,7 @@ $('#ct').onclick=()=>{const L=$('#tx').value.split(/\n+/).map(limpiar).filter(Bo
  const lex=getLex(),um=+$('#um').value||1,ma=+$('#ma').value||0,T=classify(L.join(' '),lex,um,ma);
  $('#r5').innerHTML=`<div class="card"><h2>Texto completo</h2><div class="kpi"><div><b style="color:${C[T.cls]}">${T.cls}</b>variante</div>`+['MX','AR','CO'].map(p=>`<div><b>${T.sc[p]}</b>puntos ${p}</div>`).join('')+'</div></div><div class="card"><h2>Línea por línea</h2>'
   +L.map(l=>{const r=classify(l,lex,um,ma);return`<p><b style="color:${C[r.cls]}">${r.cls}</b> ${esc(l)}<br>`+[...new Set(r.hits.map(x=>x.p+'·'+x.term))].map(x=>`<mark>${esc(x)}</mark>`).join(' ')+'</p>'}).join('')
-  +'<p class="mut">Una línea corta rara vez alcanza el umbral; mirá el resultado del texto completo.</p></div>'};
+  +'<p class="mut">Una línea corta rara vez alcanza el umbral; ver el resultado del texto completo.</p></div>'};
 renderProy();renderLLM();autoCargar();
 recalc();
 </script>
