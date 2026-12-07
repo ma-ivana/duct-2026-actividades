@@ -135,8 +135,8 @@ Ejecutar desde `modulo_V_pruebas/`. Cada paso usa lo generado por el anterior.
 
 - `resumen_dialectal.csv` necesita la columna `pais_real` (país conocido de cada película) para el paso 9. `main.py` no la genera: el paso 3b la completa a partir del nombre de la película (Argentina, Colombia, México). Si algún nombre no lo permite, usar `--mapa "Nombre exacto=AR"`. Repetir el paso 3b cada vez que se ejecute `main.py`.
 - Después de regenerar las ventanas (paso 2), **volver a ejecutar 3 y 5**, porque los `id` de ventana tienen que coincidir entre gold, diccionario y LLM.
-- Probar primero `v1` y luego `v2` (con ejemplos) sobre el mismo gold para ver cuál rinde mejor. Anotar cada corrida en la tabla de prompts (sección 8).
-- Cada corrida del LLM queda registrada con el prompt completo en `output/prompts_usados.json`.
+- Probar primero `v1` y luego `v2` (con ejemplos) sobre el mismo gold para ver cuál rinde mejor. Anotar cada ejecución en la tabla de prompts (sección 8).
+- Cada ejecución del LLM queda registrada con el prompt completo en `output/prompts_usados.json`.
 
 ---
 
@@ -208,7 +208,7 @@ Para explorar películas o frases desconocidas sin ejecutar Python, usar `index.
 
 ## 8. Registro de prompts
 
-El texto completo de cada corrida se guarda automáticamente en `output/prompts_usados.json`. Resumen:
+El texto completo de cada ejecución se guarda automáticamente en `output/prompts_usados.json`. Resumen:
 
 | ID | Fecha | Modelo | Temp. | Tipo | Observaciones |
 |---|---|---|---|---|---|
