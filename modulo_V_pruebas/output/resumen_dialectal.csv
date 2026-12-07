@@ -1,309 +1,309 @@
-﻿id,pelicula,desde,hasta,clasificacion,empate,paises_empatados,n_tokens,puntos_argentina,puntos_méxico,puntos_colombia,voseo_detectado
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0000,NoteGPT_Subtitles_Cazados por la Ley_mexicano,0,10,NEUTRO,False,,42,0,0,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0001,NoteGPT_Subtitles_Cazados por la Ley_mexicano,10,20,NEUTRO,False,,48,0,0,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0002,NoteGPT_Subtitles_Cazados por la Ley_mexicano,20,30,NEUTRO,False,,61,0,0,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0003,NoteGPT_Subtitles_Cazados por la Ley_mexicano,30,40,NEUTRO,False,,57,0,0,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0004,NoteGPT_Subtitles_Cazados por la Ley_mexicano,40,50,NEUTRO,False,,45,0,0,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0005,NoteGPT_Subtitles_Cazados por la Ley_mexicano,50,60,CO,False,,52,0,0,1,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0006,NoteGPT_Subtitles_Cazados por la Ley_mexicano,60,70,NEUTRO,False,,71,0,0,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0007,NoteGPT_Subtitles_Cazados por la Ley_mexicano,70,80,MX,False,,45,0,1,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0008,NoteGPT_Subtitles_Cazados por la Ley_mexicano,80,90,NEUTRO,False,,56,0,0,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0009,NoteGPT_Subtitles_Cazados por la Ley_mexicano,90,100,NEUTRO,False,,68,0,0,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0010,NoteGPT_Subtitles_Cazados por la Ley_mexicano,100,110,CO,False,,57,0,0,1,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0011,NoteGPT_Subtitles_Cazados por la Ley_mexicano,110,120,MX,False,,48,0,4,1,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0012,NoteGPT_Subtitles_Cazados por la Ley_mexicano,120,130,MX,False,,66,0,1,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0013,NoteGPT_Subtitles_Cazados por la Ley_mexicano,130,140,MX,False,,49,0,1,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0014,NoteGPT_Subtitles_Cazados por la Ley_mexicano,140,150,MX,True,"MX,CO",54,0,1,1,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0015,NoteGPT_Subtitles_Cazados por la Ley_mexicano,150,160,NEUTRO,False,,43,0,0,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0016,NoteGPT_Subtitles_Cazados por la Ley_mexicano,160,170,CO,False,,50,0,0,1,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0017,NoteGPT_Subtitles_Cazados por la Ley_mexicano,170,180,NEUTRO,False,,46,0,0,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0018,NoteGPT_Subtitles_Cazados por la Ley_mexicano,180,190,CO,False,,51,0,0,1,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0019,NoteGPT_Subtitles_Cazados por la Ley_mexicano,190,200,CO,False,,64,0,0,1,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0020,NoteGPT_Subtitles_Cazados por la Ley_mexicano,200,210,MX,False,,40,0,4,1,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0021,NoteGPT_Subtitles_Cazados por la Ley_mexicano,210,220,MX,False,,62,0,2,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0022,NoteGPT_Subtitles_Cazados por la Ley_mexicano,220,230,NEUTRO,False,,59,0,0,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0023,NoteGPT_Subtitles_Cazados por la Ley_mexicano,230,240,AR,True,"AR,CO",56,1,0,1,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0024,NoteGPT_Subtitles_Cazados por la Ley_mexicano,240,250,MX,False,,72,0,4,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0025,NoteGPT_Subtitles_Cazados por la Ley_mexicano,250,260,MX,False,,46,0,1,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0026,NoteGPT_Subtitles_Cazados por la Ley_mexicano,260,270,NEUTRO,False,,70,0,0,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0027,NoteGPT_Subtitles_Cazados por la Ley_mexicano,270,280,AR,True,"AR,CO",59,1,0,1,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0028,NoteGPT_Subtitles_Cazados por la Ley_mexicano,280,290,MX,False,,64,0,3,1,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0029,NoteGPT_Subtitles_Cazados por la Ley_mexicano,290,300,MX,False,,47,0,2,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0030,NoteGPT_Subtitles_Cazados por la Ley_mexicano,300,310,NEUTRO,False,,70,0,0,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0031,NoteGPT_Subtitles_Cazados por la Ley_mexicano,310,320,NEUTRO,False,,59,0,0,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0032,NoteGPT_Subtitles_Cazados por la Ley_mexicano,320,330,CO,False,,59,0,0,1,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0033,NoteGPT_Subtitles_Cazados por la Ley_mexicano,330,340,NEUTRO,False,,47,0,0,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0034,NoteGPT_Subtitles_Cazados por la Ley_mexicano,340,350,AR,False,,56,1,0,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0035,NoteGPT_Subtitles_Cazados por la Ley_mexicano,350,360,AR,False,,64,2,0,1,1
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0036,NoteGPT_Subtitles_Cazados por la Ley_mexicano,360,370,CO,False,,63,0,0,1,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0037,NoteGPT_Subtitles_Cazados por la Ley_mexicano,370,380,NEUTRO,False,,70,0,0,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0038,NoteGPT_Subtitles_Cazados por la Ley_mexicano,380,390,CO,False,,43,0,0,1,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0039,NoteGPT_Subtitles_Cazados por la Ley_mexicano,390,400,NEUTRO,False,,61,0,0,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0040,NoteGPT_Subtitles_Cazados por la Ley_mexicano,400,410,MX,False,,52,0,1,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0041,NoteGPT_Subtitles_Cazados por la Ley_mexicano,410,420,AR,False,,57,2,0,0,1
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0042,NoteGPT_Subtitles_Cazados por la Ley_mexicano,420,430,CO,False,,51,0,0,1,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0043,NoteGPT_Subtitles_Cazados por la Ley_mexicano,430,440,NEUTRO,False,,67,0,0,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0044,NoteGPT_Subtitles_Cazados por la Ley_mexicano,440,450,NEUTRO,False,,67,0,0,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0045,NoteGPT_Subtitles_Cazados por la Ley_mexicano,450,460,MX,False,,54,0,4,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0046,NoteGPT_Subtitles_Cazados por la Ley_mexicano,460,470,MX,False,,60,0,1,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0047,NoteGPT_Subtitles_Cazados por la Ley_mexicano,470,480,MX,False,,46,0,1,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0048,NoteGPT_Subtitles_Cazados por la Ley_mexicano,480,490,MX,False,,65,0,4,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0049,NoteGPT_Subtitles_Cazados por la Ley_mexicano,490,500,MX,False,,40,0,1,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0050,NoteGPT_Subtitles_Cazados por la Ley_mexicano,500,510,NEUTRO,False,,42,0,0,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0051,NoteGPT_Subtitles_Cazados por la Ley_mexicano,510,520,MX,False,,60,0,4,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0052,NoteGPT_Subtitles_Cazados por la Ley_mexicano,520,530,AR,False,,57,1,0,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0053,NoteGPT_Subtitles_Cazados por la Ley_mexicano,530,540,MX,False,,54,0,1,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0054,NoteGPT_Subtitles_Cazados por la Ley_mexicano,540,550,NEUTRO,False,,53,0,0,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0055,NoteGPT_Subtitles_Cazados por la Ley_mexicano,550,560,AR,False,,48,2,0,0,1
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0056,NoteGPT_Subtitles_Cazados por la Ley_mexicano,560,570,NEUTRO,False,,59,0,0,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0057,NoteGPT_Subtitles_Cazados por la Ley_mexicano,570,580,MX,False,,66,0,2,1,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0058,NoteGPT_Subtitles_Cazados por la Ley_mexicano,580,590,MX,False,,41,0,1,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0059,NoteGPT_Subtitles_Cazados por la Ley_mexicano,590,600,CO,False,,58,0,1,3,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0060,NoteGPT_Subtitles_Cazados por la Ley_mexicano,600,610,CO,False,,53,0,0,1,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0061,NoteGPT_Subtitles_Cazados por la Ley_mexicano,610,620,MX,False,,64,0,2,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0062,NoteGPT_Subtitles_Cazados por la Ley_mexicano,620,630,MX,False,,58,0,1,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0063,NoteGPT_Subtitles_Cazados por la Ley_mexicano,630,640,MX,False,,53,0,1,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0064,NoteGPT_Subtitles_Cazados por la Ley_mexicano,640,650,MX,False,,50,0,4,1,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0065,NoteGPT_Subtitles_Cazados por la Ley_mexicano,650,660,MX,False,,47,0,1,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0066,NoteGPT_Subtitles_Cazados por la Ley_mexicano,660,670,NEUTRO,False,,55,0,0,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0067,NoteGPT_Subtitles_Cazados por la Ley_mexicano,670,680,AR,False,,56,1,0,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0068,NoteGPT_Subtitles_Cazados por la Ley_mexicano,680,690,MX,False,,67,1,5,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0069,NoteGPT_Subtitles_Cazados por la Ley_mexicano,690,700,MX,False,,52,0,1,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0070,NoteGPT_Subtitles_Cazados por la Ley_mexicano,700,710,NEUTRO,False,,49,0,0,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0071,NoteGPT_Subtitles_Cazados por la Ley_mexicano,710,720,MX,False,,42,0,1,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0072,NoteGPT_Subtitles_Cazados por la Ley_mexicano,720,730,MX,False,,49,0,1,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0073,NoteGPT_Subtitles_Cazados por la Ley_mexicano,730,740,AR,False,,54,2,0,1,1
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0074,NoteGPT_Subtitles_Cazados por la Ley_mexicano,740,750,MX,False,,53,0,3,1,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0075,NoteGPT_Subtitles_Cazados por la Ley_mexicano,750,760,NEUTRO,False,,57,0,0,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0076,NoteGPT_Subtitles_Cazados por la Ley_mexicano,760,770,CO,False,,54,0,0,1,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0077,NoteGPT_Subtitles_Cazados por la Ley_mexicano,770,780,NEUTRO,False,,61,0,0,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0078,NoteGPT_Subtitles_Cazados por la Ley_mexicano,780,790,AR,False,,53,2,1,0,1
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0079,NoteGPT_Subtitles_Cazados por la Ley_mexicano,790,800,NEUTRO,False,,54,0,0,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0080,NoteGPT_Subtitles_Cazados por la Ley_mexicano,800,810,NEUTRO,False,,42,0,0,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0081,NoteGPT_Subtitles_Cazados por la Ley_mexicano,810,820,NEUTRO,False,,57,0,0,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0082,NoteGPT_Subtitles_Cazados por la Ley_mexicano,820,830,NEUTRO,False,,52,0,0,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0083,NoteGPT_Subtitles_Cazados por la Ley_mexicano,830,840,MX,False,,55,0,1,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0084,NoteGPT_Subtitles_Cazados por la Ley_mexicano,840,850,MX,False,,51,0,1,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0085,NoteGPT_Subtitles_Cazados por la Ley_mexicano,850,860,MX,True,"MX,CO",51,0,1,1,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0086,NoteGPT_Subtitles_Cazados por la Ley_mexicano,860,870,MX,False,,48,0,1,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0087,NoteGPT_Subtitles_Cazados por la Ley_mexicano,870,880,CO,False,,47,0,0,1,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0088,NoteGPT_Subtitles_Cazados por la Ley_mexicano,880,890,MX,False,,65,0,4,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0089,NoteGPT_Subtitles_Cazados por la Ley_mexicano,890,900,MX,False,,56,0,1,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0090,NoteGPT_Subtitles_Cazados por la Ley_mexicano,900,910,NEUTRO,False,,55,0,0,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0091,NoteGPT_Subtitles_Cazados por la Ley_mexicano,910,920,AR,False,,54,2,1,0,1
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0092,NoteGPT_Subtitles_Cazados por la Ley_mexicano,920,930,CO,False,,65,0,0,1,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0093,NoteGPT_Subtitles_Cazados por la Ley_mexicano,930,940,MX,True,"MX,CO",48,0,1,1,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0094,NoteGPT_Subtitles_Cazados por la Ley_mexicano,940,950,NEUTRO,False,,60,0,0,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0095,NoteGPT_Subtitles_Cazados por la Ley_mexicano,950,960,CO,False,,50,0,0,1,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0096,NoteGPT_Subtitles_Cazados por la Ley_mexicano,960,970,NEUTRO,False,,59,0,0,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0097,NoteGPT_Subtitles_Cazados por la Ley_mexicano,970,980,NEUTRO,False,,43,0,0,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0098,NoteGPT_Subtitles_Cazados por la Ley_mexicano,980,990,NEUTRO,False,,52,0,0,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0099,NoteGPT_Subtitles_Cazados por la Ley_mexicano,990,1000,CO,False,,54,0,0,1,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0100,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1000,1010,CO,False,,65,0,0,1,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0101,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1010,1020,MX,False,,62,0,1,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0102,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1020,1030,MX,False,,64,0,1,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0103,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1030,1040,NEUTRO,False,,58,0,0,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0104,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1040,1050,MX,False,,50,0,2,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0105,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1050,1060,AR,False,,57,2,0,0,1
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0106,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1060,1070,NEUTRO,False,,66,0,0,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0107,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1070,1080,MX,True,"MX,CO",54,0,1,1,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0108,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1080,1090,NEUTRO,False,,58,0,0,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0109,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1090,1100,NEUTRO,False,,60,0,0,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0110,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1100,1110,NEUTRO,False,,52,0,0,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0111,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1110,1120,NEUTRO,False,,53,0,0,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0112,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1120,1130,NEUTRO,False,,71,0,0,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0113,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1130,1140,NEUTRO,False,,54,0,0,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0114,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1140,1150,NEUTRO,False,,56,0,0,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0115,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1150,1160,NEUTRO,False,,45,0,0,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0116,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1160,1170,CO,False,,55,0,0,1,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0117,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1170,1180,MX,True,"MX,CO",46,0,1,1,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0118,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1180,1190,MX,True,"MX,CO",66,0,1,1,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0119,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1190,1200,NEUTRO,False,,42,0,0,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0120,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1200,1210,NEUTRO,False,,53,0,0,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0121,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1210,1220,NEUTRO,False,,57,0,0,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0122,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1220,1230,NEUTRO,False,,62,0,0,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0123,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1230,1240,MX,False,,57,0,1,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0124,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1240,1250,MX,False,,57,0,1,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0125,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1250,1260,MX,False,,69,0,1,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0126,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1260,1270,NEUTRO,False,,52,0,0,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0127,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1270,1280,MX,False,,59,0,3,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0128,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1280,1290,NEUTRO,False,,42,0,0,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0129,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1290,1300,NEUTRO,False,,60,0,0,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0130,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1300,1310,MX,False,,60,0,1,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0131,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1310,1320,NEUTRO,False,,47,0,0,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0132,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1320,1330,NEUTRO,False,,52,0,0,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0133,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1330,1340,NEUTRO,False,,49,0,0,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0134,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1340,1350,NEUTRO,False,,60,0,0,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0135,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1350,1360,NEUTRO,False,,59,0,0,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0136,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1360,1370,NEUTRO,False,,63,0,0,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0137,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1370,1380,NEUTRO,False,,68,0,0,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0138,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1380,1390,MX,False,,72,0,4,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0139,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1390,1400,MX,True,"MX,CO",46,0,1,1,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0140,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1400,1410,MX,False,,60,0,1,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0141,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1410,1420,CO,False,,56,0,0,1,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0142,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1420,1430,NEUTRO,False,,57,0,0,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0143,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1430,1440,NEUTRO,False,,51,0,0,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0144,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1440,1450,MX,False,,61,0,1,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0145,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1450,1460,MX,False,,43,0,3,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0146,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1460,1470,MX,False,,56,0,3,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0147,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1470,1480,MX,False,,31,0,1,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0148,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1480,1490,NEUTRO,False,,40,0,0,0,0
-NoteGPT_Subtitles_Cazados por la Ley_mexicano_0149,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1490,1501,MX,False,,31,0,1,0,0
-The Eternaut S01E01_Argentina_0000,The Eternaut S01E01_Argentina,0,10,AR,False,,42,2,1,0,1
-The Eternaut S01E01_Argentina_0001,The Eternaut S01E01_Argentina,10,20,AR,False,,45,4,0,0,1
-The Eternaut S01E01_Argentina_0002,The Eternaut S01E01_Argentina,20,30,NEUTRO,False,,54,0,0,0,0
-The Eternaut S01E01_Argentina_0003,The Eternaut S01E01_Argentina,30,40,AR,False,,44,4,0,0,0
-The Eternaut S01E01_Argentina_0004,The Eternaut S01E01_Argentina,40,50,NEUTRO,False,,35,0,0,0,0
-The Eternaut S01E01_Argentina_0005,The Eternaut S01E01_Argentina,50,60,AR,False,,68,4,1,0,0
-The Eternaut S01E01_Argentina_0006,The Eternaut S01E01_Argentina,60,70,AR,False,,76,4,0,0,1
-The Eternaut S01E01_Argentina_0007,The Eternaut S01E01_Argentina,70,80,AR,False,,66,4,0,1,1
-The Eternaut S01E01_Argentina_0008,The Eternaut S01E01_Argentina,80,90,AR,False,,67,6,0,1,1
-The Eternaut S01E01_Argentina_0009,The Eternaut S01E01_Argentina,90,100,AR,False,,51,6,0,1,2
-The Eternaut S01E01_Argentina_0010,The Eternaut S01E01_Argentina,100,110,MX,False,,57,0,1,0,0
-The Eternaut S01E01_Argentina_0011,The Eternaut S01E01_Argentina,110,120,AR,False,,60,5,0,0,1
-The Eternaut S01E01_Argentina_0012,The Eternaut S01E01_Argentina,120,130,AR,False,,48,3,0,0,0
-The Eternaut S01E01_Argentina_0013,The Eternaut S01E01_Argentina,130,140,AR,False,,49,2,0,0,1
-The Eternaut S01E01_Argentina_0014,The Eternaut S01E01_Argentina,140,150,AR,False,,44,2,0,0,1
-The Eternaut S01E01_Argentina_0015,The Eternaut S01E01_Argentina,150,160,AR,False,,64,5,0,1,3
-The Eternaut S01E01_Argentina_0016,The Eternaut S01E01_Argentina,160,170,AR,False,,51,5,0,1,4
-The Eternaut S01E01_Argentina_0017,The Eternaut S01E01_Argentina,170,180,AR,False,,36,1,0,0,0
-The Eternaut S01E01_Argentina_0018,The Eternaut S01E01_Argentina,180,190,AR,False,,47,6,0,1,4
-The Eternaut S01E01_Argentina_0019,The Eternaut S01E01_Argentina,190,200,AR,False,,55,6,0,1,3
-The Eternaut S01E01_Argentina_0020,The Eternaut S01E01_Argentina,200,210,AR,False,,62,3,0,0,0
-The Eternaut S01E01_Argentina_0021,The Eternaut S01E01_Argentina,210,220,AR,False,,60,4,0,1,1
-The Eternaut S01E01_Argentina_0022,The Eternaut S01E01_Argentina,220,230,AR,False,,56,5,1,0,1
-The Eternaut S01E01_Argentina_0023,The Eternaut S01E01_Argentina,230,240,AR,False,,43,1,0,0,0
-The Eternaut S01E01_Argentina_0024,The Eternaut S01E01_Argentina,240,250,AR,False,,56,6,1,1,5
-The Eternaut S01E01_Argentina_0025,The Eternaut S01E01_Argentina,250,260,AR,False,,45,7,0,1,2
-The Eternaut S01E01_Argentina_0026,The Eternaut S01E01_Argentina,260,270,AR,False,,56,8,1,0,1
-The Eternaut S01E01_Argentina_0027,The Eternaut S01E01_Argentina,270,280,AR,False,,63,4,1,0,1
-The Eternaut S01E01_Argentina_0028,The Eternaut S01E01_Argentina,280,290,NEUTRO,False,,45,0,0,0,0
-The Eternaut S01E01_Argentina_0029,The Eternaut S01E01_Argentina,290,300,AR,False,,49,2,0,0,1
-The Eternaut S01E01_Argentina_0030,The Eternaut S01E01_Argentina,300,310,AR,False,,43,2,0,0,0
-The Eternaut S01E01_Argentina_0031,The Eternaut S01E01_Argentina,310,320,NEUTRO,False,,49,0,0,0,0
-The Eternaut S01E01_Argentina_0032,The Eternaut S01E01_Argentina,320,330,AR,False,,77,5,0,1,6
-The Eternaut S01E01_Argentina_0033,The Eternaut S01E01_Argentina,330,340,AR,False,,81,4,0,2,2
-The Eternaut S01E01_Argentina_0034,The Eternaut S01E01_Argentina,340,350,AR,False,,57,4,0,2,5
-The Eternaut S01E01_Argentina_0035,The Eternaut S01E01_Argentina,350,360,AR,False,,63,4,0,1,1
-The Eternaut S01E01_Argentina_0036,The Eternaut S01E01_Argentina,360,370,AR,False,,42,2,0,0,1
-The Eternaut S01E01_Argentina_0037,The Eternaut S01E01_Argentina,370,380,AR,False,,62,2,0,0,0
-The Eternaut S01E01_Argentina_0038,The Eternaut S01E01_Argentina,380,390,AR,False,,50,3,0,0,1
-The Eternaut S01E01_Argentina_0039,The Eternaut S01E01_Argentina,390,400,CO,False,,50,2,0,3,1
-The Eternaut S01E01_Argentina_0040,The Eternaut S01E01_Argentina,400,410,AR,False,,75,6,0,0,1
-The Eternaut S01E01_Argentina_0041,The Eternaut S01E01_Argentina,410,420,AR,False,,72,4,0,1,2
-The Eternaut S01E01_Argentina_0042,The Eternaut S01E01_Argentina,420,430,AR,False,,23,4,0,0,7
-The Eternaut S01E01_Argentina_0043,The Eternaut S01E01_Argentina,430,440,AR,False,,58,4,0,0,2
-The Eternaut S01E01_Argentina_0044,The Eternaut S01E01_Argentina,440,450,NEUTRO,False,,76,0,0,0,0
-The Eternaut S01E01_Argentina_0045,The Eternaut S01E01_Argentina,450,460,AR,False,,60,4,0,0,2
-The Eternaut S01E01_Argentina_0046,The Eternaut S01E01_Argentina,460,470,AR,False,,48,6,0,0,2
-The Eternaut S01E01_Argentina_0047,The Eternaut S01E01_Argentina,470,480,AR,False,,58,2,0,0,0
-The Eternaut S01E01_Argentina_0048,The Eternaut S01E01_Argentina,480,490,MX,False,,61,0,1,0,0
-The Eternaut S01E01_Argentina_0049,The Eternaut S01E01_Argentina,490,500,NEUTRO,False,,51,0,0,0,0
-The Eternaut S01E01_Argentina_0050,The Eternaut S01E01_Argentina,500,510,AR,False,,54,2,0,0,1
-The Eternaut S01E01_Argentina_0051,The Eternaut S01E01_Argentina,510,520,AR,False,,55,2,0,0,2
-The Eternaut S01E01_Argentina_0052,The Eternaut S01E01_Argentina,520,530,AR,False,,59,2,0,1,1
-The Eternaut S01E01_Argentina_0053,The Eternaut S01E01_Argentina,530,540,AR,False,,46,2,0,1,1
-The Eternaut S01E01_Argentina_0054,The Eternaut S01E01_Argentina,540,550,AR,False,,59,4,0,0,1
-The Eternaut S01E01_Argentina_0055,The Eternaut S01E01_Argentina,550,560,AR,False,,41,2,0,1,2
-The Eternaut S01E01_Argentina_0056,The Eternaut S01E01_Argentina,560,570,AR,False,,40,2,0,0,1
-The Eternaut S01E01_Argentina_0057,The Eternaut S01E01_Argentina,570,580,AR,False,,49,4,0,1,1
-The Eternaut S01E01_Argentina_0058,The Eternaut S01E01_Argentina,580,585,AR,False,,22,4,0,1,1
-Uno Más_Colombia_0000,Uno Más_Colombia,0,10,MX,False,,49,0,1,0,0
-Uno Más_Colombia_0001,Uno Más_Colombia,10,20,NEUTRO,False,,59,0,0,0,0
-Uno Más_Colombia_0002,Uno Más_Colombia,20,30,MX,False,,38,0,1,0,0
-Uno Más_Colombia_0003,Uno Más_Colombia,30,40,MX,True,"AR,MX",55,1,1,0,0
-Uno Más_Colombia_0004,Uno Más_Colombia,40,50,AR,False,,65,2,0,0,2
-Uno Más_Colombia_0005,Uno Más_Colombia,50,60,AR,False,,49,2,1,0,0
-Uno Más_Colombia_0006,Uno Más_Colombia,60,70,AR,False,,62,4,1,0,2
-Uno Más_Colombia_0007,Uno Más_Colombia,70,80,NEUTRO,False,,29,0,0,0,0
-Uno Más_Colombia_0008,Uno Más_Colombia,80,90,AR,False,,70,2,1,0,1
-Uno Más_Colombia_0009,Uno Más_Colombia,90,100,MX,False,,50,0,1,0,0
-Uno Más_Colombia_0010,Uno Más_Colombia,100,110,MX,False,,69,0,1,0,0
-Uno Más_Colombia_0011,Uno Más_Colombia,110,120,NEUTRO,False,,58,0,0,0,0
-Uno Más_Colombia_0012,Uno Más_Colombia,120,130,AR,False,,39,1,0,0,0
-Uno Más_Colombia_0013,Uno Más_Colombia,130,140,CO,False,,58,0,0,1,0
-Uno Más_Colombia_0014,Uno Más_Colombia,140,150,MX,False,,47,0,1,0,0
-Uno Más_Colombia_0015,Uno Más_Colombia,150,160,NEUTRO,False,,50,0,0,0,0
-Uno Más_Colombia_0016,Uno Más_Colombia,160,170,NEUTRO,False,,48,0,0,0,0
-Uno Más_Colombia_0017,Uno Más_Colombia,170,180,NEUTRO,False,,35,0,0,0,0
-Uno Más_Colombia_0018,Uno Más_Colombia,180,190,MX,True,"MX,CO",74,0,1,1,0
-Uno Más_Colombia_0019,Uno Más_Colombia,190,200,MX,True,"MX,CO",55,0,1,1,0
-Uno Más_Colombia_0020,Uno Más_Colombia,200,210,MX,False,,38,0,1,0,0
-Uno Más_Colombia_0021,Uno Más_Colombia,210,220,MX,False,,41,0,1,0,0
-Uno Más_Colombia_0022,Uno Más_Colombia,220,230,NEUTRO,False,,31,0,0,0,0
-Uno Más_Colombia_0023,Uno Más_Colombia,230,240,AR,False,,48,2,1,0,1
-Uno Más_Colombia_0024,Uno Más_Colombia,240,250,CO,False,,56,0,1,3,0
-Uno Más_Colombia_0025,Uno Más_Colombia,250,260,NEUTRO,False,,37,0,0,0,0
-Uno Más_Colombia_0026,Uno Más_Colombia,260,270,NEUTRO,False,,39,0,0,0,0
-Uno Más_Colombia_0027,Uno Más_Colombia,270,280,NEUTRO,False,,59,0,0,0,0
-Uno Más_Colombia_0028,Uno Más_Colombia,280,290,NEUTRO,False,,60,0,0,0,0
-Uno Más_Colombia_0029,Uno Más_Colombia,290,300,MX,False,,55,0,1,0,0
-Uno Más_Colombia_0030,Uno Más_Colombia,300,310,AR,False,,46,2,1,0,1
-Uno Más_Colombia_0031,Uno Más_Colombia,310,320,NEUTRO,False,,54,0,0,0,0
-Uno Más_Colombia_0032,Uno Más_Colombia,320,330,MX,False,,65,0,1,0,0
-Uno Más_Colombia_0033,Uno Más_Colombia,330,340,CO,False,,46,0,0,8,0
-Uno Más_Colombia_0034,Uno Más_Colombia,340,350,CO,False,,41,0,0,1,0
-Uno Más_Colombia_0035,Uno Más_Colombia,350,360,CO,False,,58,0,0,1,0
-Uno Más_Colombia_0036,Uno Más_Colombia,360,370,NEUTRO,False,,52,0,0,0,0
-Uno Más_Colombia_0037,Uno Más_Colombia,370,380,NEUTRO,False,,56,0,0,0,0
-Uno Más_Colombia_0038,Uno Más_Colombia,380,390,CO,False,,67,0,0,1,0
-Uno Más_Colombia_0039,Uno Más_Colombia,390,400,MX,False,,47,0,1,0,0
-Uno Más_Colombia_0040,Uno Más_Colombia,400,410,CO,False,,42,0,0,1,0
-Uno Más_Colombia_0041,Uno Más_Colombia,410,420,CO,False,,45,0,0,1,0
-Uno Más_Colombia_0042,Uno Más_Colombia,420,430,CO,False,,69,0,0,1,0
-Uno Más_Colombia_0043,Uno Más_Colombia,430,440,AR,False,,62,1,0,0,0
-Uno Más_Colombia_0044,Uno Más_Colombia,440,450,CO,False,,73,0,0,1,0
-Uno Más_Colombia_0045,Uno Más_Colombia,450,460,MX,False,,44,0,1,0,0
-Uno Más_Colombia_0046,Uno Más_Colombia,460,470,MX,False,,57,0,1,0,0
-Uno Más_Colombia_0047,Uno Más_Colombia,470,480,NEUTRO,False,,69,0,0,0,0
-Uno Más_Colombia_0048,Uno Más_Colombia,480,490,NEUTRO,False,,78,0,0,0,0
-Uno Más_Colombia_0049,Uno Más_Colombia,490,500,AR,False,,57,2,1,0,1
-Uno Más_Colombia_0050,Uno Más_Colombia,500,510,NEUTRO,False,,42,0,0,0,0
-Uno Más_Colombia_0051,Uno Más_Colombia,510,520,CO,False,,54,0,0,1,0
-Uno Más_Colombia_0052,Uno Más_Colombia,520,530,NEUTRO,False,,31,0,0,0,0
-Uno Más_Colombia_0053,Uno Más_Colombia,530,540,CO,False,,34,0,0,1,0
-Uno Más_Colombia_0054,Uno Más_Colombia,540,550,MX,True,"MX,CO",46,0,1,1,0
-Uno Más_Colombia_0055,Uno Más_Colombia,550,560,NEUTRO,False,,30,0,0,0,0
-Uno Más_Colombia_0056,Uno Más_Colombia,560,570,AR,False,,54,1,0,0,0
-Uno Más_Colombia_0057,Uno Más_Colombia,570,580,MX,False,,40,0,1,0,0
-Uno Más_Colombia_0058,Uno Más_Colombia,580,590,NEUTRO,False,,64,0,0,0,0
-Uno Más_Colombia_0059,Uno Más_Colombia,590,600,NEUTRO,False,,60,0,0,0,0
-Uno Más_Colombia_0060,Uno Más_Colombia,600,610,CO,False,,74,0,0,1,0
-Uno Más_Colombia_0061,Uno Más_Colombia,610,620,NEUTRO,False,,60,0,0,0,0
-Uno Más_Colombia_0062,Uno Más_Colombia,620,630,AR,False,,42,2,0,0,1
-Uno Más_Colombia_0063,Uno Más_Colombia,630,640,CO,False,,81,0,1,2,0
-Uno Más_Colombia_0064,Uno Más_Colombia,640,650,MX,True,"MX,CO",62,0,1,1,0
-Uno Más_Colombia_0065,Uno Más_Colombia,650,660,MX,True,"MX,CO",67,0,1,1,0
-Uno Más_Colombia_0066,Uno Más_Colombia,660,670,MX,False,,66,0,1,0,0
-Uno Más_Colombia_0067,Uno Más_Colombia,670,680,MX,False,,42,0,1,0,0
-Uno Más_Colombia_0068,Uno Más_Colombia,680,690,CO,False,,68,0,0,1,0
-Uno Más_Colombia_0069,Uno Más_Colombia,690,700,MX,False,,57,0,1,0,0
-Uno Más_Colombia_0070,Uno Más_Colombia,700,710,AR,False,,72,2,0,0,1
-Uno Más_Colombia_0071,Uno Más_Colombia,710,720,MX,False,,65,0,1,0,0
-Uno Más_Colombia_0072,Uno Más_Colombia,720,730,CO,False,,55,0,0,2,0
-Uno Más_Colombia_0073,Uno Más_Colombia,730,740,CO,False,,57,0,0,1,0
-Uno Más_Colombia_0074,Uno Más_Colombia,740,750,CO,False,,57,0,0,1,0
-Uno Más_Colombia_0075,Uno Más_Colombia,750,760,MX,True,"MX,CO",72,0,1,1,0
-Uno Más_Colombia_0076,Uno Más_Colombia,760,770,MX,True,"MX,CO",82,0,1,1,0
-Uno Más_Colombia_0077,Uno Más_Colombia,770,780,CO,False,,64,0,0,1,0
-Uno Más_Colombia_0078,Uno Más_Colombia,780,790,CO,False,,47,0,0,1,0
-Uno Más_Colombia_0079,Uno Más_Colombia,790,800,CO,False,,58,0,1,3,0
-Uno Más_Colombia_0080,Uno Más_Colombia,800,810,CO,False,,60,0,1,5,0
-Uno Más_Colombia_0081,Uno Más_Colombia,810,820,MX,False,,38,0,1,0,0
-Uno Más_Colombia_0082,Uno Más_Colombia,820,830,AR,False,,46,2,1,0,1
-Uno Más_Colombia_0083,Uno Más_Colombia,830,840,NEUTRO,False,,58,0,0,0,0
-Uno Más_Colombia_0084,Uno Más_Colombia,840,850,NEUTRO,False,,69,0,0,0,0
-Uno Más_Colombia_0085,Uno Más_Colombia,850,860,AR,False,,54,2,1,0,2
-Uno Más_Colombia_0086,Uno Más_Colombia,860,870,CO,False,,55,0,0,1,0
-Uno Más_Colombia_0087,Uno Más_Colombia,870,880,MX,False,,51,0,1,0,0
-Uno Más_Colombia_0088,Uno Más_Colombia,880,890,NEUTRO,False,,54,0,0,0,0
-Uno Más_Colombia_0089,Uno Más_Colombia,890,900,NEUTRO,False,,28,0,0,0,0
-Uno Más_Colombia_0090,Uno Más_Colombia,900,910,NEUTRO,False,,55,0,0,0,0
-Uno Más_Colombia_0091,Uno Más_Colombia,910,920,NEUTRO,False,,32,0,0,0,0
-Uno Más_Colombia_0092,Uno Más_Colombia,920,930,MX,False,,46,0,1,0,0
-Uno Más_Colombia_0093,Uno Más_Colombia,930,940,NEUTRO,False,,67,0,0,0,0
-Uno Más_Colombia_0094,Uno Más_Colombia,940,950,MX,False,,52,0,1,0,0
-Uno Más_Colombia_0095,Uno Más_Colombia,950,960,AR,False,,50,1,0,0,0
-Uno Más_Colombia_0096,Uno Más_Colombia,960,970,NEUTRO,False,,57,0,0,0,0
-Uno Más_Colombia_0097,Uno Más_Colombia,970,980,NEUTRO,False,,49,0,0,0,0
-Uno Más_Colombia_0098,Uno Más_Colombia,980,985,NEUTRO,False,,10,0,0,0,0
+﻿id,pelicula,desde,hasta,clasificacion,empate,paises_empatados,n_tokens,puntos_argentina,puntos_méxico,puntos_colombia,voseo_detectado,pais_real
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0000,NoteGPT_Subtitles_Cazados por la Ley_mexicano,0,10,NEUTRO,False,,42,0,0,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0001,NoteGPT_Subtitles_Cazados por la Ley_mexicano,10,20,NEUTRO,False,,48,0,0,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0002,NoteGPT_Subtitles_Cazados por la Ley_mexicano,20,30,NEUTRO,False,,61,0,0,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0003,NoteGPT_Subtitles_Cazados por la Ley_mexicano,30,40,NEUTRO,False,,57,0,0,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0004,NoteGPT_Subtitles_Cazados por la Ley_mexicano,40,50,NEUTRO,False,,45,0,0,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0005,NoteGPT_Subtitles_Cazados por la Ley_mexicano,50,60,CO,False,,52,0,0,1,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0006,NoteGPT_Subtitles_Cazados por la Ley_mexicano,60,70,NEUTRO,False,,71,0,0,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0007,NoteGPT_Subtitles_Cazados por la Ley_mexicano,70,80,MX,False,,45,0,1,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0008,NoteGPT_Subtitles_Cazados por la Ley_mexicano,80,90,NEUTRO,False,,56,0,0,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0009,NoteGPT_Subtitles_Cazados por la Ley_mexicano,90,100,NEUTRO,False,,68,0,0,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0010,NoteGPT_Subtitles_Cazados por la Ley_mexicano,100,110,CO,False,,57,0,0,1,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0011,NoteGPT_Subtitles_Cazados por la Ley_mexicano,110,120,MX,False,,48,0,4,1,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0012,NoteGPT_Subtitles_Cazados por la Ley_mexicano,120,130,MX,False,,66,0,1,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0013,NoteGPT_Subtitles_Cazados por la Ley_mexicano,130,140,MX,False,,49,0,1,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0014,NoteGPT_Subtitles_Cazados por la Ley_mexicano,140,150,MX,True,"MX,CO",54,0,1,1,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0015,NoteGPT_Subtitles_Cazados por la Ley_mexicano,150,160,NEUTRO,False,,43,0,0,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0016,NoteGPT_Subtitles_Cazados por la Ley_mexicano,160,170,CO,False,,50,0,0,1,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0017,NoteGPT_Subtitles_Cazados por la Ley_mexicano,170,180,NEUTRO,False,,46,0,0,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0018,NoteGPT_Subtitles_Cazados por la Ley_mexicano,180,190,CO,False,,51,0,0,1,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0019,NoteGPT_Subtitles_Cazados por la Ley_mexicano,190,200,CO,False,,64,0,0,1,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0020,NoteGPT_Subtitles_Cazados por la Ley_mexicano,200,210,MX,False,,40,0,4,1,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0021,NoteGPT_Subtitles_Cazados por la Ley_mexicano,210,220,MX,False,,62,0,2,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0022,NoteGPT_Subtitles_Cazados por la Ley_mexicano,220,230,NEUTRO,False,,59,0,0,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0023,NoteGPT_Subtitles_Cazados por la Ley_mexicano,230,240,AR,True,"AR,CO",56,1,0,1,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0024,NoteGPT_Subtitles_Cazados por la Ley_mexicano,240,250,MX,False,,72,0,4,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0025,NoteGPT_Subtitles_Cazados por la Ley_mexicano,250,260,MX,False,,46,0,1,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0026,NoteGPT_Subtitles_Cazados por la Ley_mexicano,260,270,NEUTRO,False,,70,0,0,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0027,NoteGPT_Subtitles_Cazados por la Ley_mexicano,270,280,AR,True,"AR,CO",59,1,0,1,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0028,NoteGPT_Subtitles_Cazados por la Ley_mexicano,280,290,MX,False,,64,0,3,1,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0029,NoteGPT_Subtitles_Cazados por la Ley_mexicano,290,300,MX,False,,47,0,2,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0030,NoteGPT_Subtitles_Cazados por la Ley_mexicano,300,310,NEUTRO,False,,70,0,0,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0031,NoteGPT_Subtitles_Cazados por la Ley_mexicano,310,320,NEUTRO,False,,59,0,0,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0032,NoteGPT_Subtitles_Cazados por la Ley_mexicano,320,330,CO,False,,59,0,0,1,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0033,NoteGPT_Subtitles_Cazados por la Ley_mexicano,330,340,NEUTRO,False,,47,0,0,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0034,NoteGPT_Subtitles_Cazados por la Ley_mexicano,340,350,AR,False,,56,1,0,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0035,NoteGPT_Subtitles_Cazados por la Ley_mexicano,350,360,AR,False,,64,2,0,1,1,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0036,NoteGPT_Subtitles_Cazados por la Ley_mexicano,360,370,CO,False,,63,0,0,1,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0037,NoteGPT_Subtitles_Cazados por la Ley_mexicano,370,380,NEUTRO,False,,70,0,0,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0038,NoteGPT_Subtitles_Cazados por la Ley_mexicano,380,390,CO,False,,43,0,0,1,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0039,NoteGPT_Subtitles_Cazados por la Ley_mexicano,390,400,NEUTRO,False,,61,0,0,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0040,NoteGPT_Subtitles_Cazados por la Ley_mexicano,400,410,MX,False,,52,0,1,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0041,NoteGPT_Subtitles_Cazados por la Ley_mexicano,410,420,AR,False,,57,2,0,0,1,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0042,NoteGPT_Subtitles_Cazados por la Ley_mexicano,420,430,CO,False,,51,0,0,1,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0043,NoteGPT_Subtitles_Cazados por la Ley_mexicano,430,440,NEUTRO,False,,67,0,0,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0044,NoteGPT_Subtitles_Cazados por la Ley_mexicano,440,450,NEUTRO,False,,67,0,0,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0045,NoteGPT_Subtitles_Cazados por la Ley_mexicano,450,460,MX,False,,54,0,4,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0046,NoteGPT_Subtitles_Cazados por la Ley_mexicano,460,470,MX,False,,60,0,1,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0047,NoteGPT_Subtitles_Cazados por la Ley_mexicano,470,480,MX,False,,46,0,1,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0048,NoteGPT_Subtitles_Cazados por la Ley_mexicano,480,490,MX,False,,65,0,4,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0049,NoteGPT_Subtitles_Cazados por la Ley_mexicano,490,500,MX,False,,40,0,1,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0050,NoteGPT_Subtitles_Cazados por la Ley_mexicano,500,510,NEUTRO,False,,42,0,0,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0051,NoteGPT_Subtitles_Cazados por la Ley_mexicano,510,520,MX,False,,60,0,4,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0052,NoteGPT_Subtitles_Cazados por la Ley_mexicano,520,530,AR,False,,57,1,0,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0053,NoteGPT_Subtitles_Cazados por la Ley_mexicano,530,540,MX,False,,54,0,1,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0054,NoteGPT_Subtitles_Cazados por la Ley_mexicano,540,550,NEUTRO,False,,53,0,0,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0055,NoteGPT_Subtitles_Cazados por la Ley_mexicano,550,560,AR,False,,48,2,0,0,1,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0056,NoteGPT_Subtitles_Cazados por la Ley_mexicano,560,570,NEUTRO,False,,59,0,0,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0057,NoteGPT_Subtitles_Cazados por la Ley_mexicano,570,580,MX,False,,66,0,2,1,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0058,NoteGPT_Subtitles_Cazados por la Ley_mexicano,580,590,MX,False,,41,0,1,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0059,NoteGPT_Subtitles_Cazados por la Ley_mexicano,590,600,CO,False,,58,0,1,3,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0060,NoteGPT_Subtitles_Cazados por la Ley_mexicano,600,610,CO,False,,53,0,0,1,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0061,NoteGPT_Subtitles_Cazados por la Ley_mexicano,610,620,MX,False,,64,0,2,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0062,NoteGPT_Subtitles_Cazados por la Ley_mexicano,620,630,MX,False,,58,0,1,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0063,NoteGPT_Subtitles_Cazados por la Ley_mexicano,630,640,MX,False,,53,0,1,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0064,NoteGPT_Subtitles_Cazados por la Ley_mexicano,640,650,MX,False,,50,0,4,1,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0065,NoteGPT_Subtitles_Cazados por la Ley_mexicano,650,660,MX,False,,47,0,1,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0066,NoteGPT_Subtitles_Cazados por la Ley_mexicano,660,670,NEUTRO,False,,55,0,0,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0067,NoteGPT_Subtitles_Cazados por la Ley_mexicano,670,680,AR,False,,56,1,0,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0068,NoteGPT_Subtitles_Cazados por la Ley_mexicano,680,690,MX,False,,67,1,5,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0069,NoteGPT_Subtitles_Cazados por la Ley_mexicano,690,700,MX,False,,52,0,1,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0070,NoteGPT_Subtitles_Cazados por la Ley_mexicano,700,710,NEUTRO,False,,49,0,0,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0071,NoteGPT_Subtitles_Cazados por la Ley_mexicano,710,720,MX,False,,42,0,1,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0072,NoteGPT_Subtitles_Cazados por la Ley_mexicano,720,730,MX,False,,49,0,1,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0073,NoteGPT_Subtitles_Cazados por la Ley_mexicano,730,740,AR,False,,54,2,0,1,1,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0074,NoteGPT_Subtitles_Cazados por la Ley_mexicano,740,750,MX,False,,53,0,3,1,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0075,NoteGPT_Subtitles_Cazados por la Ley_mexicano,750,760,NEUTRO,False,,57,0,0,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0076,NoteGPT_Subtitles_Cazados por la Ley_mexicano,760,770,CO,False,,54,0,0,1,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0077,NoteGPT_Subtitles_Cazados por la Ley_mexicano,770,780,NEUTRO,False,,61,0,0,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0078,NoteGPT_Subtitles_Cazados por la Ley_mexicano,780,790,AR,False,,53,2,1,0,1,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0079,NoteGPT_Subtitles_Cazados por la Ley_mexicano,790,800,NEUTRO,False,,54,0,0,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0080,NoteGPT_Subtitles_Cazados por la Ley_mexicano,800,810,NEUTRO,False,,42,0,0,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0081,NoteGPT_Subtitles_Cazados por la Ley_mexicano,810,820,NEUTRO,False,,57,0,0,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0082,NoteGPT_Subtitles_Cazados por la Ley_mexicano,820,830,NEUTRO,False,,52,0,0,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0083,NoteGPT_Subtitles_Cazados por la Ley_mexicano,830,840,MX,False,,55,0,1,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0084,NoteGPT_Subtitles_Cazados por la Ley_mexicano,840,850,MX,False,,51,0,1,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0085,NoteGPT_Subtitles_Cazados por la Ley_mexicano,850,860,MX,True,"MX,CO",51,0,1,1,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0086,NoteGPT_Subtitles_Cazados por la Ley_mexicano,860,870,MX,False,,48,0,1,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0087,NoteGPT_Subtitles_Cazados por la Ley_mexicano,870,880,CO,False,,47,0,0,1,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0088,NoteGPT_Subtitles_Cazados por la Ley_mexicano,880,890,MX,False,,65,0,4,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0089,NoteGPT_Subtitles_Cazados por la Ley_mexicano,890,900,MX,False,,56,0,1,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0090,NoteGPT_Subtitles_Cazados por la Ley_mexicano,900,910,NEUTRO,False,,55,0,0,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0091,NoteGPT_Subtitles_Cazados por la Ley_mexicano,910,920,AR,False,,54,2,1,0,1,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0092,NoteGPT_Subtitles_Cazados por la Ley_mexicano,920,930,CO,False,,65,0,0,1,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0093,NoteGPT_Subtitles_Cazados por la Ley_mexicano,930,940,MX,True,"MX,CO",48,0,1,1,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0094,NoteGPT_Subtitles_Cazados por la Ley_mexicano,940,950,NEUTRO,False,,60,0,0,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0095,NoteGPT_Subtitles_Cazados por la Ley_mexicano,950,960,CO,False,,50,0,0,1,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0096,NoteGPT_Subtitles_Cazados por la Ley_mexicano,960,970,NEUTRO,False,,59,0,0,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0097,NoteGPT_Subtitles_Cazados por la Ley_mexicano,970,980,NEUTRO,False,,43,0,0,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0098,NoteGPT_Subtitles_Cazados por la Ley_mexicano,980,990,NEUTRO,False,,52,0,0,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0099,NoteGPT_Subtitles_Cazados por la Ley_mexicano,990,1000,CO,False,,54,0,0,1,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0100,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1000,1010,CO,False,,65,0,0,1,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0101,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1010,1020,MX,False,,62,0,1,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0102,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1020,1030,MX,False,,64,0,1,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0103,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1030,1040,NEUTRO,False,,58,0,0,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0104,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1040,1050,MX,False,,50,0,2,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0105,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1050,1060,AR,False,,57,2,0,0,1,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0106,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1060,1070,NEUTRO,False,,66,0,0,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0107,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1070,1080,MX,True,"MX,CO",54,0,1,1,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0108,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1080,1090,NEUTRO,False,,58,0,0,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0109,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1090,1100,NEUTRO,False,,60,0,0,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0110,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1100,1110,NEUTRO,False,,52,0,0,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0111,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1110,1120,NEUTRO,False,,53,0,0,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0112,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1120,1130,NEUTRO,False,,71,0,0,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0113,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1130,1140,NEUTRO,False,,54,0,0,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0114,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1140,1150,NEUTRO,False,,56,0,0,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0115,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1150,1160,NEUTRO,False,,45,0,0,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0116,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1160,1170,CO,False,,55,0,0,1,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0117,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1170,1180,MX,True,"MX,CO",46,0,1,1,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0118,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1180,1190,MX,True,"MX,CO",66,0,1,1,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0119,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1190,1200,NEUTRO,False,,42,0,0,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0120,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1200,1210,NEUTRO,False,,53,0,0,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0121,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1210,1220,NEUTRO,False,,57,0,0,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0122,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1220,1230,NEUTRO,False,,62,0,0,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0123,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1230,1240,MX,False,,57,0,1,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0124,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1240,1250,MX,False,,57,0,1,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0125,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1250,1260,MX,False,,69,0,1,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0126,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1260,1270,NEUTRO,False,,52,0,0,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0127,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1270,1280,MX,False,,59,0,3,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0128,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1280,1290,NEUTRO,False,,42,0,0,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0129,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1290,1300,NEUTRO,False,,60,0,0,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0130,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1300,1310,MX,False,,60,0,1,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0131,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1310,1320,NEUTRO,False,,47,0,0,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0132,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1320,1330,NEUTRO,False,,52,0,0,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0133,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1330,1340,NEUTRO,False,,49,0,0,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0134,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1340,1350,NEUTRO,False,,60,0,0,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0135,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1350,1360,NEUTRO,False,,59,0,0,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0136,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1360,1370,NEUTRO,False,,63,0,0,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0137,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1370,1380,NEUTRO,False,,68,0,0,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0138,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1380,1390,MX,False,,72,0,4,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0139,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1390,1400,MX,True,"MX,CO",46,0,1,1,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0140,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1400,1410,MX,False,,60,0,1,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0141,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1410,1420,CO,False,,56,0,0,1,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0142,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1420,1430,NEUTRO,False,,57,0,0,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0143,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1430,1440,NEUTRO,False,,51,0,0,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0144,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1440,1450,MX,False,,61,0,1,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0145,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1450,1460,MX,False,,43,0,3,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0146,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1460,1470,MX,False,,56,0,3,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0147,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1470,1480,MX,False,,31,0,1,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0148,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1480,1490,NEUTRO,False,,40,0,0,0,0,MX
+NoteGPT_Subtitles_Cazados por la Ley_mexicano_0149,NoteGPT_Subtitles_Cazados por la Ley_mexicano,1490,1501,MX,False,,31,0,1,0,0,MX
+The Eternaut S01E01_Argentina_0000,The Eternaut S01E01_Argentina,0,10,AR,False,,42,2,1,0,1,AR
+The Eternaut S01E01_Argentina_0001,The Eternaut S01E01_Argentina,10,20,AR,False,,45,4,0,0,1,AR
+The Eternaut S01E01_Argentina_0002,The Eternaut S01E01_Argentina,20,30,NEUTRO,False,,54,0,0,0,0,AR
+The Eternaut S01E01_Argentina_0003,The Eternaut S01E01_Argentina,30,40,AR,False,,44,4,0,0,0,AR
+The Eternaut S01E01_Argentina_0004,The Eternaut S01E01_Argentina,40,50,NEUTRO,False,,35,0,0,0,0,AR
+The Eternaut S01E01_Argentina_0005,The Eternaut S01E01_Argentina,50,60,AR,False,,68,4,1,0,0,AR
+The Eternaut S01E01_Argentina_0006,The Eternaut S01E01_Argentina,60,70,AR,False,,76,4,0,0,1,AR
+The Eternaut S01E01_Argentina_0007,The Eternaut S01E01_Argentina,70,80,AR,False,,66,4,0,1,1,AR
+The Eternaut S01E01_Argentina_0008,The Eternaut S01E01_Argentina,80,90,AR,False,,67,6,0,1,1,AR
+The Eternaut S01E01_Argentina_0009,The Eternaut S01E01_Argentina,90,100,AR,False,,51,6,0,1,2,AR
+The Eternaut S01E01_Argentina_0010,The Eternaut S01E01_Argentina,100,110,MX,False,,57,0,1,0,0,AR
+The Eternaut S01E01_Argentina_0011,The Eternaut S01E01_Argentina,110,120,AR,False,,60,5,0,0,1,AR
+The Eternaut S01E01_Argentina_0012,The Eternaut S01E01_Argentina,120,130,AR,False,,48,3,0,0,0,AR
+The Eternaut S01E01_Argentina_0013,The Eternaut S01E01_Argentina,130,140,AR,False,,49,2,0,0,1,AR
+The Eternaut S01E01_Argentina_0014,The Eternaut S01E01_Argentina,140,150,AR,False,,44,2,0,0,1,AR
+The Eternaut S01E01_Argentina_0015,The Eternaut S01E01_Argentina,150,160,AR,False,,64,5,0,1,3,AR
+The Eternaut S01E01_Argentina_0016,The Eternaut S01E01_Argentina,160,170,AR,False,,51,5,0,1,4,AR
+The Eternaut S01E01_Argentina_0017,The Eternaut S01E01_Argentina,170,180,AR,False,,36,1,0,0,0,AR
+The Eternaut S01E01_Argentina_0018,The Eternaut S01E01_Argentina,180,190,AR,False,,47,6,0,1,4,AR
+The Eternaut S01E01_Argentina_0019,The Eternaut S01E01_Argentina,190,200,AR,False,,55,6,0,1,3,AR
+The Eternaut S01E01_Argentina_0020,The Eternaut S01E01_Argentina,200,210,AR,False,,62,3,0,0,0,AR
+The Eternaut S01E01_Argentina_0021,The Eternaut S01E01_Argentina,210,220,AR,False,,60,4,0,1,1,AR
+The Eternaut S01E01_Argentina_0022,The Eternaut S01E01_Argentina,220,230,AR,False,,56,5,1,0,1,AR
+The Eternaut S01E01_Argentina_0023,The Eternaut S01E01_Argentina,230,240,AR,False,,43,1,0,0,0,AR
+The Eternaut S01E01_Argentina_0024,The Eternaut S01E01_Argentina,240,250,AR,False,,56,6,1,1,5,AR
+The Eternaut S01E01_Argentina_0025,The Eternaut S01E01_Argentina,250,260,AR,False,,45,7,0,1,2,AR
+The Eternaut S01E01_Argentina_0026,The Eternaut S01E01_Argentina,260,270,AR,False,,56,8,1,0,1,AR
+The Eternaut S01E01_Argentina_0027,The Eternaut S01E01_Argentina,270,280,AR,False,,63,4,1,0,1,AR
+The Eternaut S01E01_Argentina_0028,The Eternaut S01E01_Argentina,280,290,NEUTRO,False,,45,0,0,0,0,AR
+The Eternaut S01E01_Argentina_0029,The Eternaut S01E01_Argentina,290,300,AR,False,,49,2,0,0,1,AR
+The Eternaut S01E01_Argentina_0030,The Eternaut S01E01_Argentina,300,310,AR,False,,43,2,0,0,0,AR
+The Eternaut S01E01_Argentina_0031,The Eternaut S01E01_Argentina,310,320,NEUTRO,False,,49,0,0,0,0,AR
+The Eternaut S01E01_Argentina_0032,The Eternaut S01E01_Argentina,320,330,AR,False,,77,5,0,1,6,AR
+The Eternaut S01E01_Argentina_0033,The Eternaut S01E01_Argentina,330,340,AR,False,,81,4,0,2,2,AR
+The Eternaut S01E01_Argentina_0034,The Eternaut S01E01_Argentina,340,350,AR,False,,57,4,0,2,5,AR
+The Eternaut S01E01_Argentina_0035,The Eternaut S01E01_Argentina,350,360,AR,False,,63,4,0,1,1,AR
+The Eternaut S01E01_Argentina_0036,The Eternaut S01E01_Argentina,360,370,AR,False,,42,2,0,0,1,AR
+The Eternaut S01E01_Argentina_0037,The Eternaut S01E01_Argentina,370,380,AR,False,,62,2,0,0,0,AR
+The Eternaut S01E01_Argentina_0038,The Eternaut S01E01_Argentina,380,390,AR,False,,50,3,0,0,1,AR
+The Eternaut S01E01_Argentina_0039,The Eternaut S01E01_Argentina,390,400,CO,False,,50,2,0,3,1,AR
+The Eternaut S01E01_Argentina_0040,The Eternaut S01E01_Argentina,400,410,AR,False,,75,6,0,0,1,AR
+The Eternaut S01E01_Argentina_0041,The Eternaut S01E01_Argentina,410,420,AR,False,,72,4,0,1,2,AR
+The Eternaut S01E01_Argentina_0042,The Eternaut S01E01_Argentina,420,430,AR,False,,23,4,0,0,7,AR
+The Eternaut S01E01_Argentina_0043,The Eternaut S01E01_Argentina,430,440,AR,False,,58,4,0,0,2,AR
+The Eternaut S01E01_Argentina_0044,The Eternaut S01E01_Argentina,440,450,NEUTRO,False,,76,0,0,0,0,AR
+The Eternaut S01E01_Argentina_0045,The Eternaut S01E01_Argentina,450,460,AR,False,,60,4,0,0,2,AR
+The Eternaut S01E01_Argentina_0046,The Eternaut S01E01_Argentina,460,470,AR,False,,48,6,0,0,2,AR
+The Eternaut S01E01_Argentina_0047,The Eternaut S01E01_Argentina,470,480,AR,False,,58,2,0,0,0,AR
+The Eternaut S01E01_Argentina_0048,The Eternaut S01E01_Argentina,480,490,MX,False,,61,0,1,0,0,AR
+The Eternaut S01E01_Argentina_0049,The Eternaut S01E01_Argentina,490,500,NEUTRO,False,,51,0,0,0,0,AR
+The Eternaut S01E01_Argentina_0050,The Eternaut S01E01_Argentina,500,510,AR,False,,54,2,0,0,1,AR
+The Eternaut S01E01_Argentina_0051,The Eternaut S01E01_Argentina,510,520,AR,False,,55,2,0,0,2,AR
+The Eternaut S01E01_Argentina_0052,The Eternaut S01E01_Argentina,520,530,AR,False,,59,2,0,1,1,AR
+The Eternaut S01E01_Argentina_0053,The Eternaut S01E01_Argentina,530,540,AR,False,,46,2,0,1,1,AR
+The Eternaut S01E01_Argentina_0054,The Eternaut S01E01_Argentina,540,550,AR,False,,59,4,0,0,1,AR
+The Eternaut S01E01_Argentina_0055,The Eternaut S01E01_Argentina,550,560,AR,False,,41,2,0,1,2,AR
+The Eternaut S01E01_Argentina_0056,The Eternaut S01E01_Argentina,560,570,AR,False,,40,2,0,0,1,AR
+The Eternaut S01E01_Argentina_0057,The Eternaut S01E01_Argentina,570,580,AR,False,,49,4,0,1,1,AR
+The Eternaut S01E01_Argentina_0058,The Eternaut S01E01_Argentina,580,585,AR,False,,22,4,0,1,1,AR
+Uno Más_Colombia_0000,Uno Más_Colombia,0,10,MX,False,,49,0,1,0,0,CO
+Uno Más_Colombia_0001,Uno Más_Colombia,10,20,NEUTRO,False,,59,0,0,0,0,CO
+Uno Más_Colombia_0002,Uno Más_Colombia,20,30,MX,False,,38,0,1,0,0,CO
+Uno Más_Colombia_0003,Uno Más_Colombia,30,40,MX,True,"AR,MX",55,1,1,0,0,CO
+Uno Más_Colombia_0004,Uno Más_Colombia,40,50,AR,False,,65,2,0,0,2,CO
+Uno Más_Colombia_0005,Uno Más_Colombia,50,60,AR,False,,49,2,1,0,0,CO
+Uno Más_Colombia_0006,Uno Más_Colombia,60,70,AR,False,,62,4,1,0,2,CO
+Uno Más_Colombia_0007,Uno Más_Colombia,70,80,NEUTRO,False,,29,0,0,0,0,CO
+Uno Más_Colombia_0008,Uno Más_Colombia,80,90,AR,False,,70,2,1,0,1,CO
+Uno Más_Colombia_0009,Uno Más_Colombia,90,100,MX,False,,50,0,1,0,0,CO
+Uno Más_Colombia_0010,Uno Más_Colombia,100,110,MX,False,,69,0,1,0,0,CO
+Uno Más_Colombia_0011,Uno Más_Colombia,110,120,NEUTRO,False,,58,0,0,0,0,CO
+Uno Más_Colombia_0012,Uno Más_Colombia,120,130,AR,False,,39,1,0,0,0,CO
+Uno Más_Colombia_0013,Uno Más_Colombia,130,140,CO,False,,58,0,0,1,0,CO
+Uno Más_Colombia_0014,Uno Más_Colombia,140,150,MX,False,,47,0,1,0,0,CO
+Uno Más_Colombia_0015,Uno Más_Colombia,150,160,NEUTRO,False,,50,0,0,0,0,CO
+Uno Más_Colombia_0016,Uno Más_Colombia,160,170,NEUTRO,False,,48,0,0,0,0,CO
+Uno Más_Colombia_0017,Uno Más_Colombia,170,180,NEUTRO,False,,35,0,0,0,0,CO
+Uno Más_Colombia_0018,Uno Más_Colombia,180,190,MX,True,"MX,CO",74,0,1,1,0,CO
+Uno Más_Colombia_0019,Uno Más_Colombia,190,200,MX,True,"MX,CO",55,0,1,1,0,CO
+Uno Más_Colombia_0020,Uno Más_Colombia,200,210,MX,False,,38,0,1,0,0,CO
+Uno Más_Colombia_0021,Uno Más_Colombia,210,220,MX,False,,41,0,1,0,0,CO
+Uno Más_Colombia_0022,Uno Más_Colombia,220,230,NEUTRO,False,,31,0,0,0,0,CO
+Uno Más_Colombia_0023,Uno Más_Colombia,230,240,AR,False,,48,2,1,0,1,CO
+Uno Más_Colombia_0024,Uno Más_Colombia,240,250,CO,False,,56,0,1,3,0,CO
+Uno Más_Colombia_0025,Uno Más_Colombia,250,260,NEUTRO,False,,37,0,0,0,0,CO
+Uno Más_Colombia_0026,Uno Más_Colombia,260,270,NEUTRO,False,,39,0,0,0,0,CO
+Uno Más_Colombia_0027,Uno Más_Colombia,270,280,NEUTRO,False,,59,0,0,0,0,CO
+Uno Más_Colombia_0028,Uno Más_Colombia,280,290,NEUTRO,False,,60,0,0,0,0,CO
+Uno Más_Colombia_0029,Uno Más_Colombia,290,300,MX,False,,55,0,1,0,0,CO
+Uno Más_Colombia_0030,Uno Más_Colombia,300,310,AR,False,,46,2,1,0,1,CO
+Uno Más_Colombia_0031,Uno Más_Colombia,310,320,NEUTRO,False,,54,0,0,0,0,CO
+Uno Más_Colombia_0032,Uno Más_Colombia,320,330,MX,False,,65,0,1,0,0,CO
+Uno Más_Colombia_0033,Uno Más_Colombia,330,340,CO,False,,46,0,0,8,0,CO
+Uno Más_Colombia_0034,Uno Más_Colombia,340,350,CO,False,,41,0,0,1,0,CO
+Uno Más_Colombia_0035,Uno Más_Colombia,350,360,CO,False,,58,0,0,1,0,CO
+Uno Más_Colombia_0036,Uno Más_Colombia,360,370,NEUTRO,False,,52,0,0,0,0,CO
+Uno Más_Colombia_0037,Uno Más_Colombia,370,380,NEUTRO,False,,56,0,0,0,0,CO
+Uno Más_Colombia_0038,Uno Más_Colombia,380,390,CO,False,,67,0,0,1,0,CO
+Uno Más_Colombia_0039,Uno Más_Colombia,390,400,MX,False,,47,0,1,0,0,CO
+Uno Más_Colombia_0040,Uno Más_Colombia,400,410,CO,False,,42,0,0,1,0,CO
+Uno Más_Colombia_0041,Uno Más_Colombia,410,420,CO,False,,45,0,0,1,0,CO
+Uno Más_Colombia_0042,Uno Más_Colombia,420,430,CO,False,,69,0,0,1,0,CO
+Uno Más_Colombia_0043,Uno Más_Colombia,430,440,AR,False,,62,1,0,0,0,CO
+Uno Más_Colombia_0044,Uno Más_Colombia,440,450,CO,False,,73,0,0,1,0,CO
+Uno Más_Colombia_0045,Uno Más_Colombia,450,460,MX,False,,44,0,1,0,0,CO
+Uno Más_Colombia_0046,Uno Más_Colombia,460,470,MX,False,,57,0,1,0,0,CO
+Uno Más_Colombia_0047,Uno Más_Colombia,470,480,NEUTRO,False,,69,0,0,0,0,CO
+Uno Más_Colombia_0048,Uno Más_Colombia,480,490,NEUTRO,False,,78,0,0,0,0,CO
+Uno Más_Colombia_0049,Uno Más_Colombia,490,500,AR,False,,57,2,1,0,1,CO
+Uno Más_Colombia_0050,Uno Más_Colombia,500,510,NEUTRO,False,,42,0,0,0,0,CO
+Uno Más_Colombia_0051,Uno Más_Colombia,510,520,CO,False,,54,0,0,1,0,CO
+Uno Más_Colombia_0052,Uno Más_Colombia,520,530,NEUTRO,False,,31,0,0,0,0,CO
+Uno Más_Colombia_0053,Uno Más_Colombia,530,540,CO,False,,34,0,0,1,0,CO
+Uno Más_Colombia_0054,Uno Más_Colombia,540,550,MX,True,"MX,CO",46,0,1,1,0,CO
+Uno Más_Colombia_0055,Uno Más_Colombia,550,560,NEUTRO,False,,30,0,0,0,0,CO
+Uno Más_Colombia_0056,Uno Más_Colombia,560,570,AR,False,,54,1,0,0,0,CO
+Uno Más_Colombia_0057,Uno Más_Colombia,570,580,MX,False,,40,0,1,0,0,CO
+Uno Más_Colombia_0058,Uno Más_Colombia,580,590,NEUTRO,False,,64,0,0,0,0,CO
+Uno Más_Colombia_0059,Uno Más_Colombia,590,600,NEUTRO,False,,60,0,0,0,0,CO
+Uno Más_Colombia_0060,Uno Más_Colombia,600,610,CO,False,,74,0,0,1,0,CO
+Uno Más_Colombia_0061,Uno Más_Colombia,610,620,NEUTRO,False,,60,0,0,0,0,CO
+Uno Más_Colombia_0062,Uno Más_Colombia,620,630,AR,False,,42,2,0,0,1,CO
+Uno Más_Colombia_0063,Uno Más_Colombia,630,640,CO,False,,81,0,1,2,0,CO
+Uno Más_Colombia_0064,Uno Más_Colombia,640,650,MX,True,"MX,CO",62,0,1,1,0,CO
+Uno Más_Colombia_0065,Uno Más_Colombia,650,660,MX,True,"MX,CO",67,0,1,1,0,CO
+Uno Más_Colombia_0066,Uno Más_Colombia,660,670,MX,False,,66,0,1,0,0,CO
+Uno Más_Colombia_0067,Uno Más_Colombia,670,680,MX,False,,42,0,1,0,0,CO
+Uno Más_Colombia_0068,Uno Más_Colombia,680,690,CO,False,,68,0,0,1,0,CO
+Uno Más_Colombia_0069,Uno Más_Colombia,690,700,MX,False,,57,0,1,0,0,CO
+Uno Más_Colombia_0070,Uno Más_Colombia,700,710,AR,False,,72,2,0,0,1,CO
+Uno Más_Colombia_0071,Uno Más_Colombia,710,720,MX,False,,65,0,1,0,0,CO
+Uno Más_Colombia_0072,Uno Más_Colombia,720,730,CO,False,,55,0,0,2,0,CO
+Uno Más_Colombia_0073,Uno Más_Colombia,730,740,CO,False,,57,0,0,1,0,CO
+Uno Más_Colombia_0074,Uno Más_Colombia,740,750,CO,False,,57,0,0,1,0,CO
+Uno Más_Colombia_0075,Uno Más_Colombia,750,760,MX,True,"MX,CO",72,0,1,1,0,CO
+Uno Más_Colombia_0076,Uno Más_Colombia,760,770,MX,True,"MX,CO",82,0,1,1,0,CO
+Uno Más_Colombia_0077,Uno Más_Colombia,770,780,CO,False,,64,0,0,1,0,CO
+Uno Más_Colombia_0078,Uno Más_Colombia,780,790,CO,False,,47,0,0,1,0,CO
+Uno Más_Colombia_0079,Uno Más_Colombia,790,800,CO,False,,58,0,1,3,0,CO
+Uno Más_Colombia_0080,Uno Más_Colombia,800,810,CO,False,,60,0,1,5,0,CO
+Uno Más_Colombia_0081,Uno Más_Colombia,810,820,MX,False,,38,0,1,0,0,CO
+Uno Más_Colombia_0082,Uno Más_Colombia,820,830,AR,False,,46,2,1,0,1,CO
+Uno Más_Colombia_0083,Uno Más_Colombia,830,840,NEUTRO,False,,58,0,0,0,0,CO
+Uno Más_Colombia_0084,Uno Más_Colombia,840,850,NEUTRO,False,,69,0,0,0,0,CO
+Uno Más_Colombia_0085,Uno Más_Colombia,850,860,AR,False,,54,2,1,0,2,CO
+Uno Más_Colombia_0086,Uno Más_Colombia,860,870,CO,False,,55,0,0,1,0,CO
+Uno Más_Colombia_0087,Uno Más_Colombia,870,880,MX,False,,51,0,1,0,0,CO
+Uno Más_Colombia_0088,Uno Más_Colombia,880,890,NEUTRO,False,,54,0,0,0,0,CO
+Uno Más_Colombia_0089,Uno Más_Colombia,890,900,NEUTRO,False,,28,0,0,0,0,CO
+Uno Más_Colombia_0090,Uno Más_Colombia,900,910,NEUTRO,False,,55,0,0,0,0,CO
+Uno Más_Colombia_0091,Uno Más_Colombia,910,920,NEUTRO,False,,32,0,0,0,0,CO
+Uno Más_Colombia_0092,Uno Más_Colombia,920,930,MX,False,,46,0,1,0,0,CO
+Uno Más_Colombia_0093,Uno Más_Colombia,930,940,NEUTRO,False,,67,0,0,0,0,CO
+Uno Más_Colombia_0094,Uno Más_Colombia,940,950,MX,False,,52,0,1,0,0,CO
+Uno Más_Colombia_0095,Uno Más_Colombia,950,960,AR,False,,50,1,0,0,0,CO
+Uno Más_Colombia_0096,Uno Más_Colombia,960,970,NEUTRO,False,,57,0,0,0,0,CO
+Uno Más_Colombia_0097,Uno Más_Colombia,970,980,NEUTRO,False,,49,0,0,0,0,CO
+Uno Más_Colombia_0098,Uno Más_Colombia,980,985,NEUTRO,False,,10,0,0,0,0,CO
